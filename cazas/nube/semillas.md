@@ -299,3 +299,40 @@ palabras.** «Exploración» = motor 5; «vecino» = motor 2 (estudio para exám
 > En Brasil, «planilha» y «apostila» son las palabras del material digital; en Portugal, «folha de cálculo». Si una
 > keyword da cero, probá la variante sin tilde y anotalo en `log-nube.md`. «concorso infermieri» reemplaza al «esame di
 > stato», que el revisor marcó para verificar.
+
+**Segunda tanda (2026-11-29, Carlos: «Sí, armala»).** Agrega español, alemán, neerlandés y el Este; con esto los
+11 idiomas tienen lista. Se usaron 20 consultas a Trends. El revisor hizo dos pasadas y sacó 62 de 222: en estos
+idiomas, las keywords de trámites, alquileres, emigrar, genealogía, apps y tests oficiales gratis traían gestorías,
+agencias, ofertas de empleo o la propia plataforma. Las banderas marcan las variantes que valen solo en ese país.
+
+**Español (ES: CO, MX, ES, CL, PE)**
+- *exploración* (26): `códigos error lavadora` · 🇲🇽 `códigos error minisplit` · 🇪🇸 `códigos error caldera` · 🇨🇴 `formato cuenta de cobro` · `formatos jurídicos` · 🇲🇽 `precios unitarios` · 🇲🇽 `formatos NOM-035` · `preguntas entrevista visa` · `vender en Mercado Libre` · `curso Airbnb` · `abrir guardería` · 🇪🇸 `abrir escuela infantil` · `negocio de limpieza` · `abrir cafetería` · 🇪🇸 `montar cafetería` · `plan de negocios` · 🇪🇸 `plan de negocio` · `negocio food truck` · `control de la ira` · `disciplina positiva` · `bitácora de mantenimiento` · `crianza de codornices` · `cría de conejos` · `curso uñas acrílicas` · `coctelería profesional` · `llamadas en frío`
+- *vecino* (19): 🇲🇽 `examen UNAM` · 🇲🇽 `examen EXANI` · 🇲🇽 `examen EGEL` · 🇲🇽 `examen ENARM` · 🇲🇽 `simulacro ENARM` · 🇲🇽 `admisión UDG` · 🇪🇸 `oposiciones auxiliar administrativo` · 🇪🇸 `oposiciones Correos` · 🇪🇸 `auxilio judicial` · 🇪🇸 `oposiciones Policía Nacional` · 🇪🇸 `oposiciones Guardia Civil` · 🇪🇸 `oposiciones magisterio` · 🇪🇸 `oposiciones TCAE` · 🇪🇸 `examen CCSE` · 🇨🇴 `preicfes` · 🇨🇴 `concurso docente` · 🇨🇱 `prueba PAES` · 🇨🇱 `ensayo PAES` · 🇵🇪 `examen San Marcos`
+
+**Alemán (EU: DE, AT, CH)**
+- *exploración* (18): `Fehlercodes Wärmepumpe` · `Fehlercodes Waschmaschine` · 🇩🇪 `Pflegegrad Ratgeber` · 🇩🇪 `Widerspruch Pflegegrad Muster` · 🇦🇹 `Pflegegeld Ratgeber` · 🇩🇪 `Schwerbehindertenausweis beantragen` · 🇩🇪 `Erwerbsminderungsrente Ratgeber` · `Kleinunternehmer Ratgeber` · `Gefährdungsbeurteilung Vorlage` · `HACCP Konzept` · `Foodtruck gründen` · `Tagesmutter werden` · `Ahnenforschung Anleitung` · `Wohnmobil Checkliste` · `Auswandern Ratgeber` · `Kaltakquise Leitfaden` · `Hühnerhaltung Anfänger` · `Pilze bestimmen`
+- *vecino* (11): 🇩🇪 `IHK Prüfung` · 🇩🇪 `AEVO Prüfung` · 🇩🇪 `Sachkundeprüfung 34a` · 🇩🇪 `Heilpraktiker Prüfung` · 🇩🇪 `DTZ Prüfung` · `Jagdschein` · 🇩🇪 `Jägerprüfung` · `Fischereischein` · `Fischereiprüfung` · `Sportbootführerschein` · `Bilanzbuchhalter Prüfung`
+
+**Neerlandés (EU: NL, BE)**
+- *exploración* (16): `foutcodes warmtepomp` · `foutcodes wasmachine` · 🇳🇱 `starten als zzp'er` · 🇧🇪 `starten als zelfstandige` · `foodtruck starten` · `positief opvoeden` · `koude acquisitie` · `kippen houden` · `paddenstoelen determineren` · `omgaan met boosheid` · `DGT vaardigheden` · 🇳🇱 `hygiënecode horeca` · 🇧🇪 `autocontrolegids horeca` · `camper checklist` · `businessplan schrijven` · 🇧🇪 `huisonderwijs`
+- *vecino* (6): `theorie examen` · 🇳🇱 `inburgeringsexamen` · 🇳🇱 `KNM examen` · 🇳🇱 `NT2 examen` · `VCA examen` · `eindexamen oefenen`
+
+**Rumano (ESTE: RO)**
+- *exploración* (10): `coduri eroare centrală` · `disciplină pozitivă` · `creștere găini` · `creștere iepuri` · `creștere prepelițe` · `recunoaștere ciuperci` · `gestionarea furiei` · `model plan HACCP` · `script vânzări` · `plan de afaceri`
+- *vecino* (8): `examen rezidențiat` · `examen titularizare` · `pregătire bacalaureat` · `evaluare națională` · `examen notariat` · `examen barou` · `grile ANRE` · `examen INM`
+
+**Polaco (ESTE: PL)**
+- *exploración* (13): `kody błędów pieca` · `kody błędów pralki` · `kody błędów klimatyzacji` · `wzory pism urzędowych` · `pozytywna dyscyplina` · `hodowla kur` · `hodowla przepiórek` · `rozpoznawanie grzybów` · `zarządzanie gniewem` · `dokumentacja HACCP` · `edukacja domowa` · `skrypty sprzedażowe` · `biznesplan wzór`
+- *vecino* (6): `egzamin ósmoklasisty` · `matura matematyka` · `egzamin zawodowy` · `egzamin na aplikację` · `egzamin notarialny` · `egzamin SEP pytania`
+
+**Checo (ESTE: CZ)**
+- *exploración* (12): `chybové kódy kotle` · `chybové kódy pračky` · `chybové kódy klimatizace` · `respektující výchova` · `chov slepic` · `chov křepelek` · `určování hub` · `zvládání vzteku` · `HACCP dokumentace` · `domácí vzdělávání` · `prodejní skripty` · `podnikatelský plán`
+- *vecino* (6): `přijímačky z matematiky` · `přijímačky z češtiny` · `maturita z češtiny` · `test z reálií` · `čeština pro trvalý pobyt` · `úřednická zkouška`
+
+**Húngaro (ESTE: HU)**
+- *exploración* (11): `kazán hibakódok` · `mosógép hibakódok` · `klíma hibakódok` · `pozitív nevelés` · `tyúktartás kezdőknek` · `fürjtartás` · `gombahatározó` · `dühkezelés` · `HACCP kézikönyv` · `értékesítési szkript` · `üzleti terv`
+- *vecino* (4): `érettségi tételek` · `emelt érettségi` · `központi felvételi` · `MNB vizsga`
+
+> Para mirar en la primera corrida: `businessplan schrijven` (puede traer plantillas gratis de la KvK y los bancos),
+> `edukacja domowa` (escuelas online con matrícula) y las `oposiciones` (en 2026-11-21, `temario oposiciones esquemas`
+> trajo 80 % academias). En checo la búsqueda no lematiza: van en la forma declinada que usan los anuncios.

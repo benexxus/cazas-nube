@@ -146,7 +146,7 @@ las 5 sesiones de la nube.**
 ### 🏭 Fábrica de keywords (en la PC, a pedido: «armá keywords nuevas»)
 
 Las 12 de exploración salen primero de una lista ya filtrada (`cazas/nube/semillas.md` §5), no del
-azar. La primera tanda se armó el 2026-11-29 para EN, PT, FR e IT. Se rehace cuando Carlos la pide o
+azar. Las dos primeras tandas se armaron el 2026-11-29 y cubren los 11 idiomas. Se rehace cuando Carlos la pide o
 cuando la nube avisa «huellas agotadas en <idioma>».
 
 1. **Fuentes, en este orden:**
@@ -165,13 +165,21 @@ cuando la nube avisa «huellas agotadas en <idioma>».
    - se produce como PDF, guía o plantilla;
    - no es un nicho excluido ni un molde que ya ganó;
    - se busca en 2-3 palabras nativas.
+   **No pasan** (el revisor sacó 62 de 222 en la segunda tanda por esto):
+   - trámites que hace una gestoría, un contador o un abogado: altas de autónomo, impuestos, recursos y prestaciones;
+   - alquiler turístico, vender una casa y emigrar: traen inmobiliarias, agencias y ofertas de empleo;
+   - genealogía: la dominan MyHeritage y Ancestry;
+   - escáneres OBD, atlas de libro y hongos: son productos físicos;
+   - vender en Vinted o Wallapop: trae anuncios de la propia app;
+   - tests oficiales que son gratis (teórico de manejo, ciudadanía).
+   Un sufijo puede salvar una keyword: «modelo», «Muster», «curso» o «preguntas» la llevan hacia el producto.
 3. **Se cruza contra lo ya usado** (`semillas-usadas.md`, `cola.md`, `semillas.md`, `bandeja.md`,
    `descartados.md`) y se saca lo repetido.
 4. **Cada keyword se marca** «exploración» (tema o molde nuevo) o «vecino» (exámenes y concursos con fecha
    sobre el molde de estudio que ya ganó: van al motor 2, no a exploración).
 5. **Revisión nativa con el agente revisor-traducciones** antes de cargarla. Después, push a la nube.
 
-Costo de referencia: 16 consultas a Trends = 80 créditos de Firecrawl por tanda de 4 idiomas.
+Costo de referencia: unos 5 créditos de Firecrawl por consulta a Trends. La tanda de 4 idiomas usó 16 consultas y la de 7 usó 20.
 
 > 🌍 **Los 22 son los mismos que barre la nube**, una rutina por bloque (EN · BR · ES · EU · ESTE).
 > Lo dicho arriba para 🇧🇷 🇨🇴 🇲🇽 vale igual para 🇪🇸 🇨🇱 🇵🇪 y el Este: **mucho volumen con 0
