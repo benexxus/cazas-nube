@@ -109,6 +109,31 @@ Llamar a `ads_library_search` con:
 - `limit`: hasta 50.
 - `advertiser_request`: el pedido del usuario con sus palabras (ej: "cazá recetas keto").
 
+### 🎯 Cómo se eligen las keywords — 5 motores (Carlos, 2026-11-29; PC y nube)
+
+**Rinde más buscar alrededor de lo que ya ganó que buscar mucho.** Medido sobre 709 semillas de la
+nube: las keywords al azar dieron «pasa» en el 0,7-1,6 % de los casos; perforar un nicho que ya dio
+algo, en el 10 %. De 38 tarjetas, unas 25 son el mismo molde. Por eso se busca con **20 keywords**,
+repartidas así:
+
+| Motor | Keywords | Qué busca | Cómo se arma |
+|---|---|---|---|
+| **1. Espejo** | 5 | El mismo ganador en un mercado donde todavía no apareció | Molde + tema del ganador en el idioma nativo del mercado faltante |
+| **2. Tema vecino** | 5 | El mismo molde ganador sobre un tema de al lado | Carrera, profesión, examen o momento de vida contiguo (atlas de fisioterapia → odontología → veterinaria) |
+| **3. Vocabulario del ganador** | 3 | Otros operadores con la misma receta de copy | Las palabras que repiten los anuncios **sobrevivientes**: patrón del nombre («in pictures», «Mapped™»), estructura de oferta («6 volumes + 5 bonuses», «pago único») |
+| **4. Red de operadores** | 3 | SKUs nuevos y hermanos de operadores conocidos | Nombres de producto, subdominios del mismo dominio, `impultienda` + tema |
+| **5. Exploración** | 4 | Territorio nuevo | Huellas de formato, molde × tema, momentos de vida |
+
+**En la PC, cuando Carlos pide «cazá X»:** el nicho X es la materia prima. Se arman 5 keywords
+nativas de X por idioma del bloque pedido, y apenas aparece una oferta que pasa se corren sobre ella
+los motores 1 a 3 (espejo en los otros mercados, temas vecinos y su vocabulario). La exploración
+queda para cuando X no da nada.
+
+**Los moldes que más ganaron hasta hoy:** material de estudio visual de carrera, profesión o examen
+(mapas mentales, fichas, atlas, «ilustrado») · kit de papeles de un momento de vida · planos para
+construir · idiomas en mapas. Cada keyword corrida se anota con su motor; el reparto lo cambia
+**solo Carlos** con el tablero semanal (ver §En la nube).
+
 > 🌍 **Los 22 son los mismos que barre la nube**, una rutina por bloque (EN · BR · ES · EU · ESTE).
 > Lo dicho arriba para 🇧🇷 🇨🇴 🇲🇽 vale igual para 🇪🇸 🇨🇱 🇵🇪 y el Este: **mucho volumen con 0
 > sobrevivientes es timing, no demanda**, y pesan más los Filtros A y B. El rumano comparte raíces
@@ -563,9 +588,17 @@ scroll y la extracción corren solos dentro de la página, así que el modelo no
    script viejo; lee la interfaz en español o en inglés). El corte de 7 días lo calcula con la fecha del día.
    Leer los scripts del disco con Read **una vez por sesión**, no reescribirlos.
 
-**Después del conteo:** la landing de cada oferta que pasa se abre con Firecrawl (`formats:
-["query"]`, preguntando producto, formato, precio, checkout y persona) y el veredicto va a la
-tarjeta de la bandeja con una línea «Re-conteo PC <fecha>». Lo que la nube contó bien no se toca.
+**Después del conteo:** la landing de cada oferta que pasa se abre con Firecrawl **en dos partes**
+(probado el 2026-11-29: la lectura `query` sola no trae el pie de página, que es donde aparece la
+marca personal):
+1. `formats: ["query"]`, `mode: "directQuote"` → qué recibe el comprador, precios, checkout,
+   formato del entregable, WhatsApp y upsells (Filtros B y D).
+2. `formats: ["markdown", "links"]`, `includeTags: ["header", "nav", "footer"]`,
+   `onlyMainContent: false` → About, redes, membership, coaching (Filtros A y C).
+
+Juntas pesan ~6 k caracteres contra ~17 k de la página entera. Si una parte vuelve sin el dato, se
+trae la página entera; nunca se descarta por un dato que no vino. El veredicto va a la tarjeta de la
+bandeja con una línea «Re-conteo PC <fecha>». Lo que la nube contó bien no se toca.
 
 ## Output
 
@@ -630,3 +663,10 @@ Esta misma skill la leen las cinco rutinas de `benexxus/cazas-nube`. Ahí:
   abrió) va a «🔎 Para re-contar en la PC» y se cierra acá con el re-conteo de arriba.
 - Una rutina **nunca** da veredicto DESCARTAR, escribe 🔴 en `descartados.md`, crea fichas de
   producto ni contacta vendedores: eso lo decide Carlos.
+- **Cada corrida:** 20 keywords en los 5 motores, en **2 subagentes Sonnet** de 10 (antes eran 40
+  keywords en 4 Haiku, que fallaban y se repetían). Snapshots y landings con lectura dirigida
+  (`NUBE.md` §4).
+- **Tablero semanal de motores:** en el primer «procesá la bandeja» de cada semana se arma, desde
+  `cazas/semillas-usadas.md`, la tabla «motor · keywords · páginas con 10+ · pasa · tasa» de los
+  últimos 7 días, junto con lo que costaron las corridas. **Carlos decide** si cambia el reparto
+  5 · 5 · 3 · 3 · 4.

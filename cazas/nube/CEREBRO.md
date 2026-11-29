@@ -201,3 +201,23 @@ cambió, no se menciona.
   rellenable), **cuadernos ilustrados** (formato), **idiomas en PDF** (🟢, pares de lenguas
   libres), **movilidad deportiva**.
 - Los re-conteos con fecha del cerebro **no los hace la nube**: son a pedido de Carlos.
+
+## 9. Cómo se eligen las keywords — 5 motores (Carlos, 2026-11-29; PC y nube)
+
+**Rinde más buscar alrededor de lo que ya ganó que buscar mucho.** Medido sobre 709 semillas: al azar,
+0,7-1,6 % de «pasa»; perforando un nicho que ya dio algo, 10 %. Por eso cada corrida son **20 keywords**
+(no 40), repartidas así (detalle operativo en `NUBE.md` §7, Etapa 1):
+
+| Motor | Keywords | Qué busca |
+|---|---|---|
+| 1. Espejo | 5 | El mismo ganador en un mercado donde todavía no apareció |
+| 2. Tema vecino | 5 | El mismo molde ganador sobre un tema de al lado (carrera, profesión, examen, momento de vida) |
+| 3. Vocabulario del ganador | 3 | Las palabras que repiten los anuncios sobrevivientes («in pictures», «Mapped™», «6 volumes + 5 bonuses») |
+| 4. Red de operadores | 3 | SKUs nuevos y dominios hermanos de operadores conocidos |
+| 5. Exploración | 4 | Territorio nuevo (`semillas.md`) |
+
+**Los moldes que más ganaron hasta hoy (38 tarjetas):** material de estudio visual de carrera, profesión o
+examen (mapas mentales, fichas, atlas, «ilustrado»: ~25) · kit de papeles de un momento de vida (executor
+kit, ordenador de papeles) · planos para construir (van, granja, ahumador) · idiomas en mapas.
+
+El reparto lo cambia **solo Carlos**, mirando el tablero semanal de motores (`NUBE.md` §7, Etapa 2.6).
