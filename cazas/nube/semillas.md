@@ -336,3 +336,28 @@ agencias, ofertas de empleo o la propia plataforma. Las banderas marcan las vari
 > Para mirar en la primera corrida: `businessplan schrijven` (puede traer plantillas gratis de la KvK y los bancos),
 > `edukacja domowa` (escuelas online con matrícula) y las `oposiciones` (en 2026-11-21, `temario oposiciones esquemas`
 > trajo 80 % academias). En checo la búsqueda no lematiza: van en la forma declinada que usan los anuncios.
+
+**Refuerzo del Este (2026-11-29, Carlos: «Mejoremos el punto flojo»).** El Este había quedado con 10-13 de
+exploración por idioma (una semana). Se suman 51 keywords, que salieron de Trends («para principiantes»,
+«curso online») y de moldes que pasaron en otros idiomas. El revisor sacó 13 de 64: meditación, running y dron
+traían contenido gratis o la venta del aparato, y los cursos de oficio acreditados son formaciones caras. En
+música, ajedrez y dibujo, «para principiantes» traía tiendas, así que van como «curso … online».
+
+**Rumano (ESTE: RO)**
+- *exploración* (12): `curs chitară online` · `curs pian online` · `curs șah online` · `curs desen online` · `calistenie începători` · `curs prenatal online` · `somnul bebelușului` · `diversificare bebeluș` · `ADHD la adulți` · `curs Excel` · `comportament pisici` · `planner nuntă printabil`
+- *vecino* (1): `grile manager transport`
+
+**Polaco (ESTE: PL)**
+- *exploración* (13): `kurs gitary online` · `nuty na pianino` · `kurs szachów online` · `kurs rysunku online` · `plan kalisteniki` · `szkoła rodzenia online` · `sen niemowlaka` · `rozszerzanie diety` · `kurs Excel` · `kurs kadrowo-płacowy` · `kurs spedytora` · `zachowanie kota` · `planer ślubny PDF`
+- *vecino* (1): `certyfikat kompetencji zawodowych`
+
+**Checo (ESTE: CZ)**
+- *exploración* (12): `kurz kytary online` · `noty na klavír` · `šachy online kurz` · `kurz kreslení online` · `kalistenika pro začátečníky` · `předporodní kurz online` · `spánek miminka` · `zavádění příkrmů` · `ADHD v dospělosti` · `kurz Excelu` · `chování koček` · `svatební plánovač PDF`
+- *vecino* (1): `odborná způsobilost dopravce`
+
+**Húngaro (ESTE: HU)**
+- *exploración* (10): `online gitár tanfolyam` · `online sakk tanfolyam` · `online rajztanfolyam` · `online szülésfelkészítő` · `baba alvás` · `hozzátáplálás` · `felnőttkori ADHD` · `Excel tanfolyam` · `macska viselkedés` · `nyomtatható esküvői tervező`
+- *vecino* (1): `szakmai irányító vizsga`
+
+> Para mirar en la primera corrida: `szkoła rodzenia online` (muchas son gratis por el NFZ) y `szakmai irányító vizsga`
+> (la preparación es sobre todo presencial). Con este refuerzo el Este suma 93 de exploración: unas dos semanas a 6 por corrida.

@@ -171,8 +171,12 @@ cuando la nube avisa «huellas agotadas en <idioma>».
    - genealogía: la dominan MyHeritage y Ancestry;
    - escáneres OBD, atlas de libro y hongos: son productos físicos;
    - vender en Vinted o Wallapop: trae anuncios de la propia app;
-   - tests oficiales que son gratis (teórico de manejo, ciudadanía).
-   Un sufijo puede salvar una keyword: «modelo», «Muster», «curso» o «preguntas» la llevan hacia el producto.
+   - tests oficiales que son gratis (teórico de manejo, ciudadanía, dron A1/A3);
+   - «<hobby> para principiantes» (música, ajedrez, dibujo): trae tiendas del producto físico;
+   - meditación y running: trae contenido gratis y apps;
+   - cursos de oficio acreditados (nóminas, despachante en el Este): son formaciones largas y caras.
+   Un sufijo puede salvar una keyword: «modelo», «Muster», «curso … online», «preguntas» o «PDF / imprimible»
+   la llevan hacia el producto.
 3. **Se cruza contra lo ya usado** (`semillas-usadas.md`, `cola.md`, `semillas.md`, `bandeja.md`,
    `descartados.md`) y se saca lo repetido.
 4. **Cada keyword se marca** «exploración» (tema o molde nuevo) o «vecino» (exámenes y concursos con fecha
