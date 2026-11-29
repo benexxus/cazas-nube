@@ -114,15 +114,15 @@ Llamar a `ads_library_search` con:
 **Rinde más buscar alrededor de lo que ya ganó que buscar mucho.** Medido sobre 709 semillas de la
 nube: las keywords al azar dieron «pasa» en el 0,7-1,6 % de los casos; perforar un nicho que ya dio
 algo, en el 10 %. De 38 tarjetas, unas 25 son el mismo molde. Por eso se busca con **20 keywords**,
-repartidas así:
+repartidas así (8 alrededor de lo que ganó y **12 de exploración**):
 
 | Motor | Keywords | Qué busca | Cómo se arma |
 |---|---|---|---|
-| **1. Espejo** | 5 | El mismo ganador en un mercado donde todavía no apareció | Molde + tema del ganador en el idioma nativo del mercado faltante |
-| **2. Tema vecino** | 5 | El mismo molde ganador sobre un tema de al lado | Carrera, profesión, examen o momento de vida contiguo (atlas de fisioterapia → odontología → veterinaria) |
-| **3. Vocabulario del ganador** | 3 | Otros operadores con la misma receta de copy | Las palabras que repiten los anuncios **sobrevivientes**: patrón del nombre («in pictures», «Mapped™»), estructura de oferta («6 volumes + 5 bonuses», «pago único») |
-| **4. Red de operadores** | 3 | SKUs nuevos y hermanos de operadores conocidos | Nombres de producto, subdominios del mismo dominio, `impultienda` + tema |
-| **5. Exploración** | 4 | Territorio nuevo | Huellas de formato, molde × tema, momentos de vida |
+| **1. Espejo** | 3 | El mismo ganador en un mercado donde todavía no apareció | Molde + tema del ganador en el idioma nativo del mercado faltante |
+| **2. Tema vecino** | 2 | El mismo molde ganador sobre un tema de al lado | Carrera, profesión, examen o momento de vida contiguo (atlas de fisioterapia → odontología → veterinaria) |
+| **3. Vocabulario del ganador** | 1 | Otros operadores con la misma receta de copy | Las palabras que repiten los anuncios **sobrevivientes**: patrón del nombre («in pictures», «Mapped™»), estructura de oferta («6 volumes + 5 bonuses», «pago único») |
+| **4. Red de operadores** | 2 | SKUs nuevos y hermanos de operadores conocidos | Nombres de producto, subdominios del mismo dominio, `impultienda` + tema |
+| **5. Exploración** | **12** | Territorio nuevo | Huellas de formato, molde × tema, momentos de vida |
 
 **En la PC, cuando Carlos pide «cazá X»:** el nicho X es la materia prima. Se arman 5 keywords
 nativas de X por idioma del bloque pedido, y apenas aparece una oferta que pasa se corren sobre ella
@@ -133,6 +133,14 @@ queda para cuando X no da nada.
 (mapas mentales, fichas, atlas, «ilustrado») · kit de papeles de un momento de vida · planos para
 construir · idiomas en mapas. Cada keyword corrida se anota con su motor; el reparto lo cambia
 **solo Carlos** con el tablero semanal (ver §En la nube).
+
+**Contra el encierro en un molde** (Carlos, 2026-11-29: «Quiero descubrir cosas nuevas y
+diferentes»): las **12 de exploración** nunca caen en un molde que ya ganó ni en un tema que ya es
+nodo; se reparten 4 huellas de formato · 4 molde × tema (cambiando de grupo de temas cada corrida) ·
+4 momentos de vida, y al menos 8 de las 12 nunca se usaron. **Un espejo que da cero es un hueco** para
+lanzar ahí, no una búsqueda fallida. Una oferta que pasa con un molde fuera de la lista lleva
+**🆕 molde nuevo** y desde ahí alimenta los motores 1 a 3. **Total: 60 keywords nuevas por día entre
+las 5 sesiones de la nube.**
 
 > 🌍 **Los 22 son los mismos que barre la nube**, una rutina por bloque (EN · BR · ES · EU · ESTE).
 > Lo dicho arriba para 🇧🇷 🇨🇴 🇲🇽 vale igual para 🇪🇸 🇨🇱 🇵🇪 y el Este: **mucho volumen con 0
@@ -669,4 +677,5 @@ Esta misma skill la leen las cinco rutinas de `benexxus/cazas-nube`. Ahí:
 - **Tablero semanal de motores:** en el primer «procesá la bandeja» de cada semana se arma, desde
   `cazas/semillas-usadas.md`, la tabla «motor · keywords · páginas con 10+ · pasa · tasa» de los
   últimos 7 días, junto con lo que costaron las corridas. **Carlos decide** si cambia el reparto
-  5 · 5 · 3 · 3 · 4.
+  3 · 2 · 1 · 2 · 12. Si en la semana no apareció ningún 🆕 molde nuevo, el tablero lleva una
+  **alarma de encierro**.

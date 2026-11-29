@@ -210,14 +210,19 @@ cambió, no se menciona.
 
 | Motor | Keywords | Qué busca |
 |---|---|---|
-| 1. Espejo | 5 | El mismo ganador en un mercado donde todavía no apareció |
-| 2. Tema vecino | 5 | El mismo molde ganador sobre un tema de al lado (carrera, profesión, examen, momento de vida) |
-| 3. Vocabulario del ganador | 3 | Las palabras que repiten los anuncios sobrevivientes («in pictures», «Mapped™», «6 volumes + 5 bonuses») |
-| 4. Red de operadores | 3 | SKUs nuevos y dominios hermanos de operadores conocidos |
-| 5. Exploración | 4 | Territorio nuevo (`semillas.md`) |
+| 1. Espejo | 3 | El mismo ganador en un mercado donde todavía no apareció |
+| 2. Tema vecino | 2 | El mismo molde ganador sobre un tema de al lado (carrera, profesión, examen, momento de vida) |
+| 3. Vocabulario del ganador | 1 | Las palabras que repiten los anuncios sobrevivientes («in pictures», «Mapped™», «6 volumes + 5 bonuses») |
+| 4. Red de operadores | 2 | SKUs nuevos y dominios hermanos de operadores conocidos |
+| 5. Exploración | **12** | Territorio nuevo (`semillas.md`), **nunca en un molde que ya ganó** |
 
 **Los moldes que más ganaron hasta hoy (38 tarjetas):** material de estudio visual de carrera, profesión o
 examen (mapas mentales, fichas, atlas, «ilustrado»: ~25) · kit de papeles de un momento de vida (executor
 kit, ordenador de papeles) · planos para construir (van, granja, ahumador) · idiomas en mapas.
 
-El reparto lo cambia **solo Carlos**, mirando el tablero semanal de motores (`NUBE.md` §7, Etapa 2.6).
+**60 keywords de exploración por día entre las 5 sesiones** (Carlos: «No quiero que el método nos encierre en
+el mismo molde»). Los moldes de arriba **no se exploran**: se trabajan con los motores 1 a 4. Una página que pasa
+con un molde fuera de esta lista es **🆕 molde nuevo** y se suma acá en el próximo barrido Opus.
+
+El reparto lo cambia **solo Carlos**, mirando el tablero semanal de motores (`NUBE.md` §7, Etapa 2.6), que
+incluye una alarma si en la semana no apareció ningún molde nuevo.

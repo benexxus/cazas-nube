@@ -128,8 +128,8 @@ navegador; acá no hay navegador y el disco es un clon de git.
 - Domingo: **lint de la cola** de tu mercado (nodos sin tocar > 30 días, 🟡 vencidos, re-mediciones con fecha
   cumplida) y, después, el embudo de §7 con el reparto normal de los 5 motores; se cierra igual con git.
 - **Cualquier modo se corre con el embudo de dos etapas de §7** y el reparto de 20 keywords en 5 motores. El
-  modo del día solo decide de dónde salen algunas: **B** → las 5 del motor 2 son la perforación del nodo del
-  día; **C** → las 3 del motor 4 salen de la agenda de re-caza y de «Operadores a seguir»; **A** → igual
+  modo del día solo decide de dónde salen algunas: **B** → las 2 del motor 2 son la perforación del nodo del
+  día; **C** → las 2 del motor 4 salen de la agenda de re-caza y de «Operadores a seguir»; **A** → igual
   reparto.
 - Presupuesto por corrida: 45-60 minutos. Si te quedás sin tiempo, cerrá con lo que tengas: un informe parcial
   pusheado vale más que uno completo perdido.
@@ -170,7 +170,8 @@ repetidos.
 > keywords al azar dieron «pasa» en el 0,7-1,6 % de los casos, y perforar un nicho que ya dio algo, en el
 > 10 %. De las 38 tarjetas de la bandeja, unas 25 son el mismo molde (material de estudio visual de carrera,
 > profesión o examen) y 13 hallazgos salieron de operadores conocidos. **Rinde más buscar alrededor de lo
-> que ya ganó que buscar mucho.** Mitad de keywords, apuntadas mejor.
+> que ya ganó que buscar mucho.** Mitad de keywords, apuntadas mejor. **Y más de la mitad (12 de 20) siguen siendo exploración**, para no
+> encerrarnos en los moldes que ya ganaron: 60 keywords nuevas por día entre las 5 sesiones.
 
 ### Etapa 0 — ronda de operadores (cada corrida, sea cual sea el modo; desde el 2026-11-22)
 
@@ -204,12 +205,25 @@ subagentes de la Etapa 1** (es el trabajo útil de §7.3).
 
    | Motor | Keywords | Qué busca | Cómo se arma |
    |---|---|---|---|
-   | **1. Espejo** | 5 | El mismo ganador en un mercado de tu sesión donde todavía no apareció | Molde + tema del ganador, en el idioma nativo de tu sesión (`atlas anatomie yoga` ganó en FR → `anatomía yoga atlas` en ES, `atlas anatomii jogi` en PL). Antes, `grep -rl` del producto en `RAW/cazas-auto/` para ver en qué países ya se buscó |
-   | **2. Tema vecino** | 5 | El mismo molde ganador sobre un tema de al lado | Carrera, profesión, examen o momento de vida contiguo (atlas de fisioterapia → odontología → veterinaria → podología). Temas de `semillas.md` §3-4. Incluye la perforación de nodos `virgen` (§5) |
-   | **3. Vocabulario del ganador** | 3 | Otros operadores que usan la misma receta de copy | Las palabras que se repiten en los anuncios sobrevivientes de los ganadores: patrón del nombre («in pictures», «Mapped™», «Visuell»), estructura de oferta («6 volumes + 5 bonuses», «pago único», «+350 mapas»). «six volumes bonuses» ya dio 2 «pasa» |
-   | **4. Red de operadores** | 3 | SKUs nuevos y hermanos de operadores conocidos | Nombres de producto y subdominios de «Ofertas conocidas» de `cola.md`, `impultienda` + tema del operador. Es aparte de la ronda de la Etapa 0, que va por `page_ids` |
-   | **5. Exploración** | 4 | Territorio nuevo, para no quedarnos solo en lo conocido | `semillas.md` (huellas §1, molde × tema §2-3, momentos §4), con la regla de §0: nunca usadas primero, ninguna antes de 7 días |
+   | **1. Espejo** | 3 | El mismo ganador en un mercado de tu sesión donde todavía no apareció | Molde + tema del ganador, en el idioma nativo de tu sesión (`atlas anatomie yoga` ganó en FR → `anatomía yoga atlas` en ES, `atlas anatomii jogi` en PL). Antes, `grep -rl` del producto en `RAW/cazas-auto/` para ver en qué países ya se buscó |
+   | **2. Tema vecino** | 2 | El mismo molde ganador sobre un tema de al lado | Carrera, profesión, examen o momento de vida contiguo (atlas de fisioterapia → odontología → veterinaria → podología). Temas de `semillas.md` §3-4. Incluye la perforación de nodos `virgen` (§5) |
+   | **3. Vocabulario del ganador** | 1 | Otros operadores que usan la misma receta de copy | Las palabras que se repiten en los anuncios sobrevivientes de los ganadores: patrón del nombre («in pictures», «Mapped™», «Visuell»), estructura de oferta («6 volumes + 5 bonuses», «pago único», «+350 mapas»). «six volumes bonuses» ya dio 2 «pasa» |
+   | **4. Red de operadores** | 2 | SKUs nuevos y hermanos de operadores conocidos | Nombres de producto y subdominios de «Ofertas conocidas» de `cola.md`, `impultienda` + tema del operador. Es aparte de la ronda de la Etapa 0, que va por `page_ids` |
+   | **5. Exploración** | **12** | Territorio nuevo, para no quedarnos solo en lo conocido | `semillas.md` (huellas §1, molde × tema §2-3, momentos §4), con la regla de §0: nunca usadas primero, ninguna antes de 7 días |
 
+   - **Las 12 de exploración, contra el encierro en un molde** (Carlos, 2026-11-29: «No quiero que el método
+     nos encierre en el mismo molde. Quiero descubrir cosas nuevas y diferentes»):
+     - **Ninguna puede caer en un molde que ya ganó** (material de estudio visual de carrera, profesión o
+       examen · kit de papeles de un momento de vida · planos para construir · idiomas en mapas; lista en
+       `CEREBRO.md` §9) **ni en un tema que ya es nodo** de `cazas/cola.md`.
+     - **Reparto:** 4 huellas de formato (`semillas.md` §1) · 4 molde × tema (§2 × §3), con un **grupo de temas
+       de §3 distinto al de tu corrida anterior** · 4 momentos de vida (§4) u otros cruces nuevos (§3 × §4).
+     - **Al menos 8 de las 12 nunca usadas.** Si no alcanzan, armá combinaciones nuevas de §2 × §3 o §3 × §4 que
+       no aparezcan en `semillas-usadas.md` (grep) y anotá «huellas casi agotadas en <idioma>» en `log-nube.md`.
+   - **El espejo que da cero es un hueco, no una búsqueda fallida:** va a «Señales del día» como «hueco:
+     <producto o molde> 0 anuncios en <país> (keyword)». Es dato para lanzar ahí.
+   - **Molde nuevo:** si una página pasa con un molde que no está en la lista de `CEREBRO.md` §9, la tarjeta
+     lleva «🆕 molde nuevo» en el título. Desde ahí es materia prima de los motores 1 a 3 de todas las sesiones.
    - **Si un motor no tiene materia prima** (no hay ganadores en tu idioma, ningún operador de tu sesión), sus
      keywords pasan al motor 5. Si sobran ganadores, el espejo va primero con los de mayor número de
      sobrevivientes.
@@ -301,4 +315,5 @@ subagentes de la Etapa 1** (es el trabajo útil de §7.3).
    sección «Embudo» con cuántas keywords barrió la Etapa 1 **por motor**, cuántas páginas salieron y cuáles verificaste.
    - **Tablero semanal de motores** (desde el 2026-11-29): en el primer «procesá la bandeja» de cada semana, en la PC,
      se arma la tabla «motor · keywords · páginas con 10+ · pasa · tasa» de los últimos 7 días. **Carlos decide** si
-     cambia el reparto 5 · 5 · 3 · 3 · 4. Una rutina nunca lo cambia por su cuenta.
+     cambia el reparto 3 · 2 · 1 · 2 · 12. El tablero lleva además **cuántos moldes nuevos (🆕) aparecieron**: si en una semana
+     no aparece ninguno, va una **alarma de encierro** para que Carlos decida. Una rutina nunca cambia el reparto por su cuenta.

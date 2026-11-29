@@ -18,7 +18,7 @@ en `cazas/semillas-usadas.md`, para no repetir.
    - **Última vez hace 7+ días** → se puede volver a usar, pero solo cuando no quedan nunca usadas de
      ese tipo. Al repetirla, mirá sobre todo las páginas que no salieron la vez anterior.
    - **Última vez hace menos de 7 días** → saltala.
-2. Desde el 2026-11-29 este archivo alimenta sobre todo el **motor 5, exploración: 4 keywords por corrida** (`NUBE.md` §7, Etapa 1), más los temas que usan los motores 2 (tema vecino, §3-4) y 1 (espejo). Si un motor no tiene materia prima, sus keywords salen de acá. Las 4 de exploración se eligen así, en el idioma nativo de tu mercado (lo de abajo era el reparto de las 20 semillas de antes; hoy se aplica en proporción):
+2. Desde el 2026-11-29 este archivo alimenta sobre todo el **motor 5, exploración: 12 keywords por corrida** (60 por día entre las 5 sesiones; reparto 4 huellas · 4 molde × tema · 4 momentos, fuera de los moldes que ya ganaron) (`NUBE.md` §7, Etapa 1), más los temas que usan los motores 2 (tema vecino, §3-4) y 1 (espejo). Si un motor no tiene materia prima, sus keywords salen de acá. Las 12 de exploración se eligen así, en el idioma nativo de tu mercado (lo de abajo era el reparto de las 20 semillas de antes; hoy se aplica en proporción):
    - **12 huellas de formato** (§1, la lista de tu idioma), en orden: primero las nunca usadas, después
      las de 7+ días, la más vieja primero.
    - **8 combinaciones** de §2 × §3 (molde × tema) o de §4 (momentos de vida), con la misma regla. Un tema
