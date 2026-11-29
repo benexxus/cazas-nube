@@ -207,11 +207,11 @@ títulos nuevos a «Ofertas conocidas»; las páginas que reciben tarjeta entran
 | EU | Equilia | `1372790255922822` | CH | Le Classeur Si Demain (`equilia.ch/products/classeur-si-demain`); hermana Equilia Swiss `1302396209634757` · 11-29: 50 visibles (tope), sin SKU nuevo | 2026-11-29 |
 | EU | KINEA · Anatomia dello Yoga | `1304154212788791` | IT | Anatomia dello Yoga (`kyit.didactalab.online`, Impultienda US$ 19,99); hermanas Didactalab `1263109316890203` (BE FR) y KINEA Yoga Anatomie `1417660961430039` (DE, `kyde.didactalab.online`) · 11-29: 50 visibles (tope), sin SKU nuevo | 2026-11-29 |
 | EU | Thomas Bernard (neuroanatomía / informática) | `1257844197417780` | FR BE CH | 160+ Cartes Visuelles de Neuroanatomie (`neuroanatomie.netlify.app`, Hotmart 9,99 €) · 310 Cartes Mentales d'Informatique | 2026-11-28 |
-| ESTE | Edu Digital (Mentis Classics) | `100629922105479` | HU CZ RO PL | Mintea celor 6 mari genii (`edudigital-*.impultienda.ar`) · estrategas · estoicos (`*.mentisclassics.com`) · 11-28: HU 5 activos del 11-22, sin SKU nuevo (hermana `109532215479353` «A Stratégia Eleme» 6 activos) | 2026-11-28 |
-| ESTE | Atlas Terapeutic Vizual | `1408033785736088` | RO | Atlas Terapeutic Vizual (`atlasterapii.impultienda.ar`) · 11-28: 50 visibles (tope), mismo título | 2026-11-28 |
-| ESTE | Anna Majewska (120 Zajęć IPET) | `1463210366871740` | PL | 120 Zajęć IPET · Karty AAC · muzykogramy (`120zajec.com`) · 11-28: 50 visibles (tope), sin SKU nuevo | 2026-11-28 |
-| ESTE | Paul Miller (Příručka ztracených dovedností) | `547086365144888` | CZ RO HU | Příručka ztracených dovedností (Impultienda) · 11-28: CZ 0 activos | 2026-11-28 |
-| ESTE | Mente que sana | `1090738757452147` | RO | Dosarul Familiei · 11-28: RO 0 activos | 2026-11-28 |
+| ESTE | Edu Digital (Mentis Classics) | `100629922105479` | HU CZ RO PL | Mintea celor 6 mari genii (`edudigital-*.impultienda.ar`) · estrategas · estoicos (`*.mentisclassics.com`) · 11-28: HU 5 activos del 11-22, sin SKU nuevo (hermana `109532215479353` «A Stratégia Eleme» 6 activos) · 11-29: HU 5 activos, mismo título | 2026-11-29 |
+| ESTE | Atlas Terapeutic Vizual | `1408033785736088` | RO | Atlas Terapeutic Vizual (`atlasterapii.impultienda.ar`) · 11-28: 50 visibles (tope), mismo título · 11-29: 50 visibles (tope; 91 estimados), mismo título | 2026-11-29 |
+| ESTE | Anna Majewska (120 Zajęć IPET) | `1463210366871740` | PL | 120 Zajęć IPET · Karty AAC · muzykogramy (`120zajec.com`) · 11-28: 50 visibles (tope), sin SKU nuevo · 11-29: 50 visibles (203 estimados), sin SKU nuevo | 2026-11-29 |
+| ESTE | Paul Miller (Příručka ztracených dovedností) | `547086365144888` | CZ RO HU | Příručka ztracených dovedností (Impultienda) · 11-28: CZ 0 activos · 11-29: CZ 0 activos | 2026-11-29 |
+| ESTE | Mente que sana | `1090738757452147` | RO | Dosarul Familiei · 11-28: RO 0 activos · 11-29: RO 0 activos | 2026-11-29 |
 | ESTE | Fenix Library (alta 11-28) | `1455853117614278` | HU RO | Lélegeztetés érthetően (`lelegeztetes-erthetoen.fenix-books.com`) · targonca · emelőgép · POCUS · Hangtechnika | 2026-11-28 |
 
 ## Operadores a seguir (modo C)
