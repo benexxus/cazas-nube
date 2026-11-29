@@ -635,3 +635,43 @@ nunca se reescribe.
 | 2026-11-29 | BR (dom 01:35) | molde × tema | apostila injeção eletrônica | apostila injeção eletrônica (BR) | Fernanda Alves 29 [WhatsApp] | — |
 | 2026-11-29 | BR (dom 01:35) | molde × tema | guia primeiros socorros | guia primeiros socorros (BR) | ninguna con 10+ | — |
 | 2026-11-29 | BR (dom 01:35) | molde × tema | planilha orçamento reforma | planilha orçamento reforma (BR) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | cuadernillo imprimible | cuadernillo imprimible (CO MX ES CL PE) | Ducasidad MX 11→16/17 [gate: WhatsApp] | — |
+| 2026-11-29 | ES (dom 02:10) | huella | guía definitiva | guía definitiva (CO MX ES CL PE) | ninguna (recetas de freidora = recetarios, excluido) | — |
+| 2026-11-29 | ES (dom 02:10) | huella | guía rápida | guía rápida (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | apuntes pdf | apuntes pdf (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | esquemas visuales | esquemas visuales (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | banco de preguntas | banco de preguntas (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | simulacro de examen | simulacro de examen (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | guiones listos | guiones listos (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | $97 MXN | $97 MXN (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | $14.900 | $14.900 (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | $24.900 | $24.900 (CO MX ES CL PE) | ninguna (tiendas) | — |
+| 2026-11-29 | ES (dom 02:10) | huella | S/ 19.90 | S/ 19.90 (CO MX ES CL PE) | ninguna (ruido de tiendas) | — |
+| 2026-11-29 | ES (dom 02:10) | huella | $4.990 | $4.990 (CO MX ES CL PE) | ninguna (tiendas) | — |
+| 2026-11-29 | ES (dom 02:10) | huella | 7,90 € | 7,90 € (CO MX ES CL PE) | ninguna | — |
+| 2026-11-29 | ES (dom 02:10) | huella | 12 € | 12 € (CO MX ES CL PE) | ninguna (ruido) | — |
+| 2026-11-29 | ES (dom 02:10) | huella | USD 7 | USD 7 (CO MX ES CL PE) | ninguna (ruido) | — |
+| 2026-11-29 | ES (dom 02:10) | huella | plantillas editables | plantillas editables (CO MX ES CL PE) | Fer Rendon MX [gate: A, ya visto] | — |
+| 2026-11-29 | ES (dom 02:10) | huella | plantillas canva | plantillas canva (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | descarga inmediata | descarga inmediata (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | guía práctica | guía práctica (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | fichas imprimibles | fichas imprimibles (CO MX ES CL PE) | Bienestar Emocional CO 20/38 [pasa, tarjeta]; El Rincón de las Maestras MX [4/14 vigilancia] | — |
+| 2026-11-29 | ES (dom 02:10) | huella | resumen visual | resumen visual (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | láminas ilustradas | láminas ilustradas (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | huella | paso a paso | paso a paso (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | pensión modalidad 40 | pensión modalidad 40 (CO MX ES CL PE) | servicios de asesoría 11 (Radelena) [no infoproducto] | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | apuntes veterinaria | apuntes veterinaria (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | reparación lavadoras | reparación lavadoras (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | homologar título | homologar título (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | mudarse España | mudarse España (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | hidroponía casera | hidroponía casera (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | cultivo hongos | cultivo hongos (CO MX ES CL PE) | Hidro Verde CO 0/33 [lote nuevo] | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | extensiones pestañas | extensiones pestañas (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | apuntes arquitectura | apuntes arquitectura (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | apuntes obstetricia | apuntes obstetricia (CO MX ES CL PE) | Cuaderno de Medicina APP 47 [app, Filtro D] | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | cultivo cacao | cultivo cacao (CO MX ES CL PE) | Hidro Verde [lote nuevo] | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | fiesta XV años | fiesta XV años (CO MX ES CL PE) | Decoración Con Globos de Cero a Pro CO 45/45, ES ≥32 [pasa; manualidades, señal] | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | lectura rápida | lectura rápida (CO MX ES CL PE) | ninguna (novelas) | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | plantas de interior | plantas de interior (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | cerrajería | cerrajería (CO MX ES CL PE) | ninguna (servicios) | — |
+| 2026-11-29 | ES (dom 02:10) | molde × tema | baby shower | baby shower (CO MX ES CL PE) | ninguna con 10+ | — |
