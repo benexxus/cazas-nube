@@ -2,8 +2,16 @@
 
 > **Puente cerebro → nube.** Este archivo es una copia destilada del cerebro local de Carlos
 > (Obsidian, en su PC), hecha a pedido suyo. Las rutinas no pueden leer su PC: **lo que sabe el
-> cerebro llega acá**. Última sincronización: **2026-11-20**. Se rehace cuando Carlos pide
-> «sincronizá el cerebro con las cazas».
+> cerebro llega acá**. Última sincronización: **2026-11-29** (local ↔ nube: misma
+> `skills/cazar/SKILL.md` en la PC y acá). Se rehace cuando Carlos pide «sincronizá el cerebro
+> con las cazas».
+
+## 0. Nichos excluidos (Carlos, 2026-11-29 — PC y nube)
+
+**Neurokids · recetarios · manualidades · actividades para adulto mayor.** No se generan keywords,
+no se perforan, no se siguen en modo C y no llevan tarjeta aunque pasen la vara. Si emergen en
+modo A, se ignoran. En una página multi-oferta se cuentan solo las ofertas no excluidas.
+**Religioso dejó de estar excluido el 2026-11-29**: se caza como cualquier nicho.
 >
 > **Jerarquía:** en **evidencia y criterio** (vara, gate, score, cómo se cuenta, cómo se
 > escribe) **este archivo manda sobre `skills/cazar/` y `modos-y-bandeja.md`**. En lo
@@ -87,7 +95,24 @@ evidencia.
 | **D** | **Entregable** | **¿Qué tendríamos que producir?** PDF / guía / plantilla ✅ · video con instructor, libro impreso, área de miembros, suscripción, app, software ⛔ |
 
 Patrones que ya cayeron: marca personal · marketplace de expertos · entregable que no
-producimos · lead-gen a llamada · catálogo de terceros · producto físico · PLR/reventa.
+producimos · lead-gen a llamada · catálogo de terceros · producto físico · PLR/reventa ·
+**ad arbitrage**.
+
+- **Falsa marca personal hecha con IA → el Filtro A PASA** (Carlos, 2026-11-21). Muchos
+  operadores inventan una persona con IA (nombre, cara, Instagram) para que la oferta parezca de
+  un gurú. Antes de descartar por A, **verificar que la persona exista**: persona real = historial
+  largo y anterior al producto, seguidores y comentarios orgánicos, video hablando sin cortes,
+  rastro fuera de su propio embudo. Falsa = cara de IA, cuenta nueva, contenido solo del producto.
+  Caso: *Chef Mari* / «Maria Maciel» 🇧🇷. **Si no se pudo verificar desde la nube, A queda «por
+  verificar en la PC», nunca «descartado».**
+- **Ad arbitrage disfrazado de nicho:** granjas de contenido que cobran por clic y no venden nada.
+  Se ve en los títulos de la misma página: si mezclan temas sin relación (tiroides + camionetas
+  usadas + quitanieves), es arbitraje. Otras firmas: CTA genéricos («Learn More») y una moneda que
+  no corresponde al país. Un ángulo ocupado **solo** por arbitraje está libre como oferta: va como
+  señal.
+- **Marca personal: chequeo mínimo** — dominio raíz + About + **pie de página completo** (ahí
+  aparecen membership, coaching, podcast, afiliados) + todas las redes. Si el anuncio va directo al
+  checkout, ir igual al dominio raíz.
 **Modelamos productos, no marcas.** Desde la nube, lo que no se pudo verificar se dice
 («embudo no verificado desde la nube»), nunca se inventa.
 
@@ -107,6 +132,10 @@ sobrevivientes** · ④ hueco de arbitraje en un destino. 4/4 = A · 3 = B · �
   🔴 solo si falla el gate o no hay demanda.
 - **Un tester no es un hallazgo.** Algo con 0 sobrevivientes y horas de vida se escribe
   «OFERTA NO VALIDADA» con la tabla de umbrales al lado. **Hueco ≠ validado.**
+- **Lo que no pasa se cosecha:** de cada descarte, en el informe de RAW, una línea con motivo ·
+  ángulo citado textual · avatar · hueco geográfico (keyword exacta + países en cero) · **hueco de
+  formato** (demanda probada solo en video, suscripción o físico = el PDF está libre) · ancla de
+  precio. Una corrida sin tarjetas no es fallida si deja esto.
 - En 🇧🇷 🇨🇴 🇲🇽 (y el Este): **mucho volumen con 0 sobrevivientes es timing, no demanda**.
   Ahí pesan más el Filtro A (marca personal) y el B (WhatsApp = descarte sin excepciones).
 
@@ -114,13 +143,20 @@ sobrevivientes** · ④ hueco de arbitraje en un destino. 4/4 = A · 3 = B · �
 
 | Idioma | Footprints |
 |---|---|
-| 🇺🇸🇬🇧🇨🇦🇦🇺 | `printable` · `print-ready` · `instant PDF` · `worksheets` · `fillable` · `workbook` · `no-prep` · `done-for-you` · `binder` · `checklist` |
-| 🇩🇪 | `zum Ausfüllen` · `druckfertig` · `Vorlagen` · `Arbeitsblätter` · `Komplettset` |
-| 🇫🇷 | `à imprimer` · `imprimable` · `modèles` · `fiches` · `classeur` |
-| 🇮🇹 | `da stampare` · `stampabile` · `modelli` · `schede` |
-| 🇧🇷🇵🇹 | `para imprimir` · `imprimível` · `apostila` · `planilhas` |
-| 🇵🇱 | `do druku` · `gotowe do wydruku` · `karty pracy` |
-| 🇷🇴 | `de printat` · `printabil` · `fișe` |
+| 🇺🇸🇬🇧🇨🇦🇦🇺 | `printable` · `print-ready` · `instant PDF` · `instant download` · `worksheets` · `fillable` · `workbook` · `no-prep` · `done-for-you` · `templates` · `cheat sheet` · `binder` · `checklist` |
+| 🇩🇪🇦🇹🇨🇭 | `zum Ausfüllen` · `druckfertig` · `Vorlagen` · `Sofort-Download` · `Arbeitsblätter` · `PDF zum Ausdrucken` · `Komplettset` |
+| 🇫🇷🇧🇪🇨🇭 | `à imprimer` · `imprimable` · `modèles` · `téléchargement immédiat` · `fiches` · `classeur` |
+| 🇮🇹🇨🇭 | `da stampare` · `stampabile` · `modelli` · `schede` · `download immediato` |
+| 🇧🇷🇵🇹 | `para imprimir` · `imprimível` · `modelos` · `planilhas` · `apostila` · `download imediato` · `pronto para aplicar` · `fichas` |
+| 🇨🇴🇲🇽🇪🇸🇨🇱🇵🇪 | `para imprimir` · `imprimible` · `plantillas` · `fichas` · `descarga inmediata` · `listo para aplicar` · `cuadernillo` · `guía paso a paso` · `formato PDF` |
+| 🇳🇱🇧🇪 | `printbare werkbladen` · `werkbladen pdf` · `kant-en-klare sjablonen` · `direct downloaden` · `stappenplan pdf` |
+| 🇵🇱 | `do druku` · `gotowe do wydruku` · `szablony` · `karty pracy` |
+| 🇷🇴 | `de printat` · `printabil` · `șabloane` · `fișe` |
+| 🇨🇿 | `k vytištění` · `pracovní listy` · `hotové šablony` · `okamžité stažení` · `ve formátu pdf` · `pracovní sešit` |
+| 🇭🇺 | `nyomtatható pdf` · `feladatlapok` · `kész sablonok` · `azonnali letöltés` · `pdf útmutató` |
+
+La lista larga por idioma (~40) sigue en `semillas.md` §1; esta tabla es la misma que la de
+`skills/cazar/SKILL.md` en la PC.
 
 **Anti-keywords:** si el nicho solo trae `video lessons`, `masterclass`, `membership`,
 `subscription`, `paperback`, `free shipping`, es un **hueco de formato** (anotalo como señal).

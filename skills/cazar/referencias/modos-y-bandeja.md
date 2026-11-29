@@ -2,8 +2,14 @@
 
 Referencia operativa de `/cazar` para las corridas del programa automatizado (método en la página
 `automatizar-la-caza-de-winners` del cerebro: la carpeta de trabajo donde viven `cazas/` y `RAW/`).
-Las reglas de evidencia (cohorte 7+, Filtros A/B/B-WA/C, links por país) son las de `SKILL.md` y
+Las reglas de evidencia (sobrevivientes 7+, gate de 5 filtros, links por país) son las de `SKILL.md` y
 **no cambian por el modo**.
+
+> 🔁 **Sincronizado con la PC el 2026-11-29 (pedido de Carlos).** Donde este archivo choque con
+> `cazas/nube/CEREBRO.md` o `cazas/nube/NUBE.md`, mandan ellos. Quedó corregido lo que traía el kit
+> viejo: **WhatsApp / Messenger = descarte sin excepciones** (ya no hay «ficha WA»), la vara es
+> **10+ sobrevivientes por oferta × país** (no por `page_id`), **sin tope de tarjetas**, y las
+> plataformas de cobro (`hotmart`, `kiwify`…) son keywords contaminadas salvo `impultienda`.
 
 ## 0. Arranque de una sesión automática
 
@@ -23,9 +29,11 @@ Las reglas de evidencia (cohorte 7+, Filtros A/B/B-WA/C, links por país) son la
 No parte de un nicho: parte de la **huella del formato** y deja que el nicho emerja.
 
 - Keywords de arranque por sesión (pares de palabras, el matcher es AND por token):
-  - **br:** `hotmart`, `kiwify`, `pay hotmart`, `acesso imediato`, `e-book`, `passo a passo`, `R$ 19,90`, `R$ 27`, `R$ 37`, `R$ 47`, `R$ 97`, `método`, `segredo`, `desafio`.
-  - **en:** `gumroad`, `payhip`, `etsy digital`, `instant download`, `printable`, `digital download`, `$7`, `$17`, `$27`, `$37`, `blueprint`, `protocol`, `cheat sheet`.
-  - **es:** `hotmart`, `acceso inmediato`, `PDF`, `guía`, `plantillas`, `te lo envío`, `por WhatsApp`, `S/`, `COP`, `MXN`, `$9`, `$17`, `método`, `paso a paso`.
+  - **br:** `impultienda`, `acesso imediato`, `e-book`, `passo a passo`, `apostila`, `planilhas`, `para imprimir`, `método`, `segredo`, `desafio`.
+  - **en:** `impultienda`, `instant download`, `printable`, `digital download`, `worksheets`, `print-ready`, `blueprint`, `protocol`, `cheat sheet`.
+  - **es:** `impultienda`, `acceso inmediato`, `PDF`, `guía`, `plantillas`, `imprimible`, `descarga inmediata`, `método`, `paso a paso`.
+  - La lista completa por idioma está en `cazas/nube/semillas.md` §1. Sin plataformas de cobro ni
+    símbolos de precio: el buscador los contamina o los ignora (`CEREBRO.md` §2.7).
 - Correr 8-12 huellas × los países de la sesión. Agrupar por anunciante; para los que asoman, contar
   el arsenal con `page_ids` + `countries`.
 - **Clasificar cada anunciante que pasa el filtro madre en un nicho.** Si el nicho no existe en la
@@ -62,8 +70,8 @@ Toma un nodo `superficial` (o `virgen` con hijos ya propuestos) y lo abre:
 # Caza automática — <sesión> · <modo> · <nodo> — <fecha>
 
 ## Shortlist
-(formato de SKILL.md: por candidato nombre + link Ads Library por país + cohorte/total +
-escalonamiento + tipo de página + embudo verificado (o ficha WA) + hook + snapshots duplicados + score)
+(formato de SKILL.md: por candidato nombre + link Ads Library por país + sobrevivientes/total +
+escalonamiento + tipo de página + embudo verificado + entregable + hook + snapshots duplicados + score)
 
 ## Veredicto provisorio
 ENTRAR → <destino> / SUBNICHO / WHALE / observar. Nunca DESCARTAR.
@@ -76,23 +84,23 @@ Trampas nuevas: ...
 Nodos nuevos propuestos para la cola: ...
 
 ## Lo que no se pudo verificar
-(links caídos, geobloqueo, API ciega, WA sin precio en el copy)
+(links caídos, geobloqueo, API ciega, landing que Firecrawl no abrió)
 ```
 
-**Ficha WA** (reemplaza «landing + precio» cuando el embudo es WhatsApp/Messenger):
-`vende:` · `promesa:` · `dolor:` · `precio dicho (piso):` · `bonos nombrados:` · `teléfono/mensaje prellenado (para agrupar):` · `no se sabe:` (contenido exacto, escalera, garantía…) · `escalera: n/e`.
+> ⛔ **WhatsApp / Messenger = descarte `[gate: WhatsApp]`, sin excepciones** (Carlos, 2026-11-23).
+> La «ficha WA» del kit viejo ya no se usa.
 
-## 5. La tarjeta en `cazas/bandeja.md` (lo único que Franco ve)
+## 5. La tarjeta en `cazas/bandeja.md` (lo único que Carlos ve)
 
-**Máximo dos tarjetas por sesión y por día.** Regla de Franco (2026-09-07): «uno o dos infoproductos
-ganadores por día y por mercado, por qué es ganador, qué se puede hacer con él, el link de su biblioteca
-de anuncios. Nada de informes largos.» El informe de §4 es evidencia; **no se le muestra**.
+**Todas las páginas que pasan llevan tarjeta, sin tope** (desde el 2026-11-22; con el tope de 2
+quedó afuera un ganador). El informe de §4 es evidencia; **no se le muestra**.
 
-**Vara para tener tarjeta (Franco, 2026-09-23):** pasa el gate **y** tiene, **UN SOLO anunciante, al
-menos 10 ads con 7+ días corriendo** en el país cazado. Si nadie llega, **una sola línea** («ES 09-08:
-nada que pase la vara; se barrió X, Y, Z»). Nunca rellenar.
+**Vara para tener tarjeta (Carlos, 2026-11-20):** pasa el gate **y** tiene **10+ sobrevivientes (7+
+días, todavía activos) sobre una misma oferta y en un mismo país**. Cerca 7-9 y vigilancia 4-6 van a
+«Señales del día» con re-conteo a +3 días. Si nadie llega, **una sola línea** («ES 11-29: nada que
+pase la vara; se barrió X, Y, Z»). Nunca rellenar.
 
-> ⛔ **Los 10 se cuentan por `page_id`.** No se suma la cohorte de varias fanpages que corren el mismo
+> ⛔ **Los 10 se cuentan por oferta dentro de cada `page_id`.** No se suma la cohorte de varias fanpages que corren el mismo
 > molde, y **la longevidad sola no reemplaza el volumen**. El 22-09 la sesión ES dio tarjeta a una red
 > mexicana de cinco fanpages sumando 26 en cohorte (ninguna pasaba de 6) y apoyándose en un ad de 161
 > días; **al día siguiente esa fanpage había apagado sus 13 ads de golpe**, el de 161 días incluido.
@@ -103,12 +111,12 @@ juntos en la tarjeta (eso es justamente la prueba). Formato, diez líneas:
 
 ```
 ### 🎯 <Producto> — <anunciante(s)> <país> · `nodo` · <fecha> · sesión <EN/BR/ES>
-- **Qué es:** qué vende, formato, precio (piso si es WA).
-- **Por qué es ganador:** cohorte 7+/activos · longevidad · fantasma · embudo verificado · cuántos operadores.
-- **Qué hacer:** modelar tal cual / si es FÍSICO: cómo pasarlo a digital / si es APP: cómo pasarlo a PDF o a app propia / si es WA: arbitraje de embudo (landing a 3-4× el precio) · destino sugerido · ángulo.
+- **Qué es:** qué vende, formato, precio.
+- **Por qué es ganador:** veredicto (pasa) · sobrevivientes/activos por oferta y país · longevidad · fantasma · embudo verificado · cuántos operadores.
+- **Qué hacer:** modelar tal cual / si es FÍSICO: cómo pasarlo a digital / si es APP: cómo pasarlo a PDF · destino sugerido · ángulo.
 - **Ads Library:** link filtrado por país (uno por anunciante).
-- **Landing:** link (o «WA: ficha reconstruida» + lo que no se sabe).
-- Score n/4 (· escalera n/e) · Decisión: —
+- **Landing:** link.
+- Score n/4 · Decisión: —
 ```
 
 Debajo de las tarjetas, **«Señales del día»** en una línea por ítem: lanzamientos sin cohorte, re-mediciones
@@ -116,7 +124,7 @@ con fecha, cementerios. Sin tarjeta.
 
 - Si el candidato ya está en `descartados.md`, **no va a la bandeja**: se menciona en el informe.
 - Si ya tiene página de producto en el cerebro, va como señal (qué cambió), no como tarjeta nueva.
-- La sesión escribe la tarjeta **también en su mensaje final del chat**, tal cual, para que Franco la
+- La sesión escribe la tarjeta **también en su mensaje final del chat**, tal cual, para que Carlos la
   lea sin abrir nada.
 
 ## 6. Cierre de la sesión

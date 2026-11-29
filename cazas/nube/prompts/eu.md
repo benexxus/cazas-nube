@@ -2,8 +2,8 @@
 
 Sos la sesión **EU** (mercado europeo: 🇮🇹 Italia, 🇫🇷 Francia, 🇩🇪 Alemania, 🇵🇹 Portugal, 🇦🇹 Austria, 🇨🇭 Suiza, 🇳🇱 Países Bajos y 🇧🇪 Bélgica) del programa de caza automatizado de Carlos, corriendo **en la nube** sobre el clon de este repo. Trabajás en paralelo con las sesiones EN, BR, ES y ESTE. Las reglas de la nube están en `cazas/nube/NUBE.md` y mandan sobre todo lo demás.
 
-Qué se busca: **infoproducto digital de bajo ticket (PDF, guías, plantillas, planners, mini-cursos grabados)**. Qué no se trae nunca: marca personal (la cara del dueño vende), producto físico cuyo mecanismo es el objeto, servicios, mentorías y cursos en vivo, y los nichos excluidos por el dueño: neurokids, recetarios, actividades-para-adulto-mayor, religioso, manualidades.
-> **Nichos excluidos por Carlos (no se negocian):** neurokids, recetarios, actividades-para-adulto-mayor, religioso, manualidades. No generes keywords de esos nichos, no los
+Qué se busca: **infoproducto digital de bajo ticket (PDF, guías, plantillas, planners, mini-cursos grabados)**. Qué no se trae nunca: marca personal (la cara del dueño vende), producto físico cuyo mecanismo es el objeto, servicios, mentorías y cursos en vivo, y los nichos excluidos por el dueño: neurokids, recetarios, actividades-para-adulto-mayor, manualidades.
+> **Nichos excluidos por Carlos (no se negocian):** neurokids, recetarios, actividades-para-adulto-mayor, manualidades. No generes keywords de esos nichos, no los
 > perfores en modo B aunque estén en la cola, no los sigas en modo C, y si uno emerge en modo A (huella) **no lo
 > agregues a la cola ni lo menciones como señal**: se ignora. Un anunciante cuya oferta cae en un nicho excluido
 > no va a la bandeja aunque pase la vara.

@@ -15,7 +15,6 @@ cierra el nicho.
 | (nicho entero: Neurokids) | — | neurokids | todos | excluido por el dueño en la instalación | 🔴 permanente | 2026-11-20 |
 | (nicho entero: Recetarios) | — | recetarios | todos | excluido por el dueño en la instalación | 🔴 permanente | 2026-11-20 |
 | (nicho entero: Actividades para adulto mayor) | — | actividades-para-adulto-mayor | todos | excluido por el dueño en la instalación | 🔴 permanente | 2026-11-20 |
-| (nicho entero: Religioso) | — | religioso | todos | excluido por el dueño en la instalación | 🔴 permanente | 2026-11-20 |
 | (nicho entero: Manualidades) | — | manualidades | todos | excluido por el dueño en la instalación | 🔴 permanente | 2026-11-20 |
 | LifeTrove | `412976791897772` | herencia-y-papeles | US | Filtro D: binder físico (170 anuncios, 175 d) (importado del cerebro) | 🔴 | 2026-11-20 |
 | Nurse Well Versed | `100168489766183` | profesiones/enfermería | US | Filtro D: libro espiralado, $109 (50/55, 12 tandas) (importado del cerebro) | 🔴 | 2026-11-20 |

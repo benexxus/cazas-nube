@@ -1,219 +1,623 @@
 ---
 name: cazar
-description: Busca productos winner en Facebook Ads Library y te trae los mejores anunciantes (cohorte de 30+ ads con 7+ días corriendo en el país cazado). Barre mercados anglo, brasileño, europeo y —como mercado FUENTE— el hispano. Acepta embudos VSL/TSL/quiz/checkout y también WhatsApp/Messenger (oferta reconstruida desde el copy). Usar cuando el usuario dice "cazar", "buscar winner", "buscar whales", "analizar nicho", "espiar ads", o cuando la corre el programa de caza automatizado (modo bandeja).
+description: Busca productos winner en Facebook Ads Library en nueve mercados (🇺🇸 🇬🇧 🇮🇹 🇫🇷 🇩🇪 🇵🇹 🇧🇷 🇨🇴 🇲🇽) y te trae los mejores anunciantes (10+ ads de una misma oferta que llevan 7+ días corriendo en el país cazado). Usar cuando el usuario dice "cazar", "buscar winner", "buscar whales", "analizar nicho" o "espiar ads".
 ---
 
 # Cazar winners en Ads Library
 
-Skill autónoma. El argumento es el **nicho o keyword** a investigar (ej: "recetas keto", "IA para abogados"), o bien un **nodo de la cola** cuando la corre el programa automatizado. Corre sola y devuelve la shortlist en el chat; en **modo bandeja** (§Modos) escribe archivos en el cerebro en vez de hablar.
+Skill autónoma. El argumento es el **nicho o keyword** a investigar (ej: "recetas keto", "IA para abogados"). No depende de ninguna otra skill ni de carpetas previas: corre sola y devuelve la shortlist en el chat (y guarda un `.md` si el usuario quiere).
 
 ## Qué hace por defecto
 
-1. **Busca en el mercado que le indiquen** (`mercado`: `en` · `br` · `eu` · `es` · o un ISO-2). Sin argumento, el default histórico: mercados NO hispanos (PT, EN, IT, FR, DE). El hispano se barre **solo como mercado fuente** (ver §Mercado hispano).
+1. **Barre nueve mercados: 🇺🇸 🇬🇧 🇮🇹 🇫🇷 🇩🇪 🇵🇹 + 🇧🇷 🇨🇴 🇲🇽**, en inglés, italiano, francés, alemán, portugués y **español**.
+
+> 📌 **Cambio del 2026-11-15, decidido por Carlos: *«Quiero agregar Brasil, Colombia y
+> México.»*** Esto **levanta la exclusión del mercado hispano** que la skill traía desde el
+> principio —*«NO se generan keywords en español»*— y **revierte la salida de 🇧🇷** del día
+> anterior. 🇨🇴 y 🇲🇽 se barren **en español**.
+>
+> ⚠️ **Lo que esta decisión contradice, para que esté a la vista:** el PDF del mentor dice
+> *«mundo hispano fuera como destino, hoy solo fuente de referentes»*
+> (`RAW/cazas/2026-11-11-inteligencia-externa.md`), y 🇧🇷 salió ayer por ruido —124 anuncios
+> con 0 sobrevivientes—. **Vale la decisión de Carlos**, y queda anotado que la contradice.
+>
+> **Lo que NO se definió:** si 🇨🇴 y 🇲🇽 son solo **fuente** (se saca el ángulo, no se lanza
+> ahí) o también **destino** (se vende ahí). Hasta que Carlos lo diga, se barren y se
+> reportan como cualquier mercado, **anotando el ticket en moneda local** — que en Latam es
+> de US$ 5-15 contra los 30-109 de 🇺🇸🇪🇺, así que la economía de la oferta cambia.
 2. Agrupa los resultados por anunciante y cuenta cuántos ads activos tiene cada uno.
-3. Se queda con los **winners duros**: anunciantes con **~30+ ads que llevan 7+ días corriendo** sobre la misma oferta, contados **en el país cazado**. Los ads creados hoy no cuentan.
-4. Los rankea por señales de escala y devuelve la shortlist con link a la landing (o la ficha reconstruida si cierra en WhatsApp), cantidad de ads, antigüedad y el ángulo que están usando.
+3. Se queda con los **winners duros**: **10+ ads que llevan 7+ días corriendo sobre LA MISMA OFERTA** (no por anunciante), contados **en el país cazado**, igual en todos los mercados. Los ads creados hoy no cuentan. Con 7-9 queda **cerca** y con 4-6 **en vigilancia**: no se descarta ni se entrega, se fija fecha de re-conteo.
+4. Les pasa el **gate de 5 filtros** (A marca personal · A-bis marketplace de expertos · B embudo · C back-end · **D entregable**) y descarta sin piedad lo que no podamos producir.
+5. Los rankea por señales de escala y te devuelve la shortlist con link a la landing, cantidad de ads, antigüedad, el ángulo y **qué habría que producir para replicarlo**.
+6. **Cosecha los descartados** (Paso 4): ángulos, avatares, huecos geográficos, huecos de formato, anclas de precio y keywords probadas. Una caza sin candidatos modelables no es una caza fallida.
+
+## Nichos excluidos (local y nube, Carlos 2026-11-29)
+
+**Neurokids · recetarios · manualidades · actividades para adulto mayor.** No se generan keywords
+de estos nichos, no se perforan y no se entregan como candidato aunque pasen la vara. Si una
+página mezcla una oferta excluida con otras, se cuentan solo las otras. El ángulo sí se puede
+cosechar (Paso 4). **Religioso dejó de estar excluido** el 2026-11-29: se caza como cualquier
+nicho.
+
+> 🔁 **Esta skill es la misma en la PC y en la nube** (`benexxus/cazas-nube`, `skills/cazar/SKILL.md`).
+> Se sincronizó el 2026-11-29 a pedido de Carlos. Si cambia un parámetro, cambia en los dos
+> lados y en `cazas/nube/CEREBRO.md`. La única diferencia que queda son los **mercados**
+> (ver §Paso 1).
 
 ## Requisito ⚠️
 
 Usa la herramienta **`ads_library_search` del conector oficial de Meta** (el de Facebook — NO un MCP de terceros). Tenés que tenerlo **instalado** y con al menos una cuenta de ads activa en la sesión. Si está diferida, cargarla con ToolSearch.
 - Es **solo lectura**: no toca tu cuenta ni crea nada → cero riesgo de baneo.
-- **Fallback sin conector**: si no lo tenés instalado, hacé la caza a mano en `facebook.com/ads/library` (Chrome MCP o captura de pantalla) con los mismos filtros y la misma lectura de señales. Más lento, pero funciona. **En modo bandeja NO hay fallback**: sin conector o sin navegador, la sesión deja una línea en `log.md` y sale sin estimar nada.
+- **Fallback sin conector**: si no lo tenés instalado, hacé la caza a mano en `facebook.com/ads/library` (Chrome MCP o captura de pantalla) con los mismos filtros y la misma lectura de señales. Más lento, pero funciona.
 
 También se usa el **navegador (Browser MCP o Chrome MCP)** para el Paso 3 · Filtro B: entrar al embudo de cada candidato y verificar que sea una VSL/TSL/checkout real. Sin navegador no se puede cerrar la verificación de embudo → avisar y no dar candidatos por válidos.
 
-## Argumentos
+## Paso 1 — Barrido en mercados NO hispanos
 
-| Argumento | Valores | Default |
-|---|---|---|
-| `nicho` | keyword / nodo de la cola (`veterinaria/grandes-animales-agro`) | obligatorio salvo modo `huella` |
-| `mercado` | `en` (US GB) · `br` (BR, PT control) · `eu` (IT FR DE PT) · `es` (MX CO AR PE CL **BO EC GT** ES) · ISO-2 | no hispano (PT EN IT FR DE) |
-
-> ⚠️ El bloque `es` **sin Bolivia/Ecuador/Guatemala subcuenta a los operadores andinos** (veterinaria, 2026-09-07: Amo la Zootecnia tenía 6 ads y la API devolvió 4). Y al abrir un `ad_snapshot_url` en el navegador, **esperar ~4 s** antes de leer: sin espera solo carga el encabezado.
-| `modo` | `nicho` (clásico) · `huella` · `perforar` · `operadores` | `nicho` |
-| `salida` | `chat` · `bandeja` | `chat` |
-
-Los modos `huella` / `perforar` / `operadores` y la salida `bandeja` son los del programa de caza automatizado; su detalle está en `referencias/modos-y-bandeja.md` y el método en la página `automatizar-la-caza-de-winners` del cerebro. **Las reglas de evidencia de esta página valen igual en todos los modos.**
-
-## Paso 1 — Barrido
-
-⚠️ La tool **solo permite INCLUIR países, no excluirlos**. Por eso el mercado se elige con dos palancas: (a) keywords en el idioma del mercado y (b) la lista de países del `mercado`.
+⚠️ La tool **solo permite INCLUIR países, no excluirlos** (no existe "todos menos español"). Por eso el mercado hispano se evita con dos palancas: (a) keywords SOLO en idiomas no españoles y (b) whitelist de países destino no hispanos.
 
 Llamar a `ads_library_search` con:
-- `search_terms`: **una** keyword o frase por llamada (es el texto del creativo). Para probar N variaciones → N llamadas. **El matcher es AND por token: frases largas dan 0 por construcción; buscar con pares de palabras.**
-- `countries`: la lista del `mercado` (correr por país o en tandas). Omitir `countries` SOLO si querés barrido global.
-- `ad_active_status`: `ACTIVE` (default de caza). **`ALL` es obligatorio cuando un mercado da cero**: distingue un hueco de un cementerio (`el-hueco-que-es-cementerio`).
-- `limit`: hasta 50. Si devuelve 50, hay más: la cohorte contada es un **piso** (`≥`).
-- `advertiser_request`: el pedido del usuario con sus palabras.
+- `search_terms`: **una** keyword o frase por llamada (es el texto del creativo). Para probar N variaciones → N llamadas. Correr 3-5 variaciones del nicho por idioma: **inglés + italiano/francés/alemán + portugués (🇧🇷 🇵🇹) + español (🇨🇴 🇲🇽)**.
+- `countries`: la **whitelist de nueve mercados** → `["US", "GB", "IT", "FR", "DE", "PT", "BR", "CO", "MX"]` (correr por país o en tandas). Omitir `countries` solo para un barrido global.
 
-Generar keywords por 4 ejes: **formato** (ebook, guia, template, kit, método, protocolo...), **disparadores de compra impulsiva**, **footprints técnicos** (dominios de Hotmart/Kiwify/Gumroad/Payhip como `search_terms`) y **keywords del nicho traducidas al idioma destino**. Para Brasil funcionan: método, segredo, desafio, renda extra, secar barriga, reconquista, passo a passo. Para inglés: method, secret, challenge, blueprint, protocol, hack.
+> 🌎 **🇧🇷 🇨🇴 🇲🇽 entran al barrido — decisión de Carlos, 2026-11-15.** Revierte la salida de
+> 🇧🇷 del 14-nov y suma los dos mercados hispanos grandes. **Idiomas: portugués para 🇧🇷,
+> español para 🇨🇴 y 🇲🇽.**
+>
+> ### ⚠️ Cómo se leen estos tres, que no es como los otros seis
+>
+> **El CPM es mucho más bajo, así que todos pueden testear y la Library se llena de
+> testers.** Es normal que el volumen de anunciantes sea **3-10×** el de 🇺🇸 o 🇩🇪 sobre el
+> mismo nicho, con casi todos en churn. **Mucho volumen con 0 sobrevivientes no es demanda
+> validada: es timing** — dice «este nicho está estallando ahora», no «acá hay un winner».
+>
+> **Caso medido (2026-11-14):** `atividades para idosos para imprimir` 🇧🇷 devolvió **124
+> anuncios de ~16 anunciantes**, todos nacidos en 5 días y **0 sobrevivientes entre los 50 de
+> mayor entrega**. El mismo nicho en 🇺🇸 daba 11 anuncios y un candidato con 16
+> sobrevivientes. **Se cuenta igual que siempre —sobrevivientes, por oferta y país—, pero
+> esperá separar más ruido.**
+>
+> **Dos filtros se vuelven más importantes acá:**
+> - **Filtro A:** lo que escala suele ser **marca personal** (Roberto Dumont, Ivone
+>   Rodrigues, Luana S, Bruna Abreu, Personal Sênior Brunna Barbati, Maria José — todos de
+>   ese barrido).
+> - **Filtro B:** abunda el **lead-gen por WhatsApp** en vez de checkout
+>   (*«Digite Fichas Que eu te mando!»*, *«RECEBE AGORA NO WHATSAPP»*).
+>
+> **🇧🇷 sigue siendo el mercado FUENTE**: la cuna de las olas low-ticket. El barrido brasileño
+> dice qué está por llegar a los demás. Dio candidatos reales:
+> [[50-aulas-prontas-de-libras]], *Arquiteta Clara Finelon* (7 sobrevivientes a 21,8 d),
+> *Marli Rocha*.
+>
+> **Ancla de precio a esperar:** R$ 9,90-37 en 🇧🇷. En 🇨🇴 y 🇲🇽 sin medir todavía — anotarla
+> en moneda local la primera vez.
+- `ad_active_status`: `ACTIVE` (default de caza; usar `ALL` si querés ver también los que pausaron).
+- `limit`: hasta 50.
+- `advertiser_request`: el pedido del usuario con sus palabras (ej: "cazá recetas keto").
 
-**Reglas de barrido que salieron de las cazas (obligatorias):**
-- **Un mercado no se declara vacío con menos de 4-5 keywords del vocabulario nativo** (matemáticas 🇮🇹, 2026-08-27: una keyword dijo «vacío», cinco encontraron un whale de 101 ads).
-- **Buscar angosto para ver la cola larga.** En nichos de churn la keyword amplia devuelve 50 ads de las últimas 48 h y la cohorte queda invisible; la angosta trae las longevidades (matemáticas 🇧🇷, 2026-09-02).
-- **El cero no descarta.** Un nicho se descarta solo después de (a) 4-5 keywords nativas, (b) un nivel de subnichos por avatar/materia/formato mirado y (c) `ALL`. Antes de eso el veredicto es «barrido superficial», no DESCARTAR.
-- **Leer el idioma de cada creativo.** Keywords idénticas en varias lenguas (`farmacologia`, `peptide`, `dietoterapia`) inflan el mercado 3-8×; la moneda tampoco dice el país del operador.
-- **Cruzar la lista de trampas de keyword** de `cazas/cola.md` del cerebro antes de generar keywords, y agregar las nuevas.
+> 🌍 **Mercados: la PC y la nube no barren la misma lista (pendiente de que Carlos decida).**
+> La caza local barre los **9** de arriba. La nube barre **22**, repartidos en cinco rutinas:
+> EN 🇺🇸🇬🇧🇨🇦🇦🇺 · BR 🇧🇷 · ES 🇨🇴🇲🇽🇪🇸🇨🇱🇵🇪 · EU 🇮🇹🇫🇷🇩🇪🇵🇹🇦🇹🇨🇭🇳🇱🇧🇪 · ESTE 🇷🇴🇵🇱🇨🇿🇭🇺. En la PC,
+> cualquiera de esos 13 extra se barre **si Carlos lo pide**, con la misma vara. En los países
+> con varios idiomas, **cada keyword va solo a los países de su idioma**: italiano → IT, CH ·
+> francés → FR, BE, CH · alemán → DE, AT, CH · neerlandés → NL, BE · rumano → RO · polaco → PL ·
+> checo → CZ · húngaro → HU.
+
+Generar keywords por 5 ejes (**en el idioma nativo del mercado, nunca traducidas palabra por palabra del inglés**): **formato** (ebook, guia, template, kit, método, protocolo...), **disparadores de compra impulsiva**, **footprints técnicos**, **keywords del nicho traducidas al idioma destino** y **footprints de formato PDF** (ver abajo).
+
+**Reglas de barrido que salieron de las cazas (local y nube):**
+- **El matcher es AND por token:** cada keyword de 2-3 palabras como máximo. Una frase de 4-5 palabras da casi cero por construcción. No agregarle `pdf`, `guide` ni `template` salvo que sea parte del molde (`<tema> in pictures`, `<tema> mind maps`).
+- **No se puede cazar por plataforma de cobro.** `hotmart`, `kiwify`, `digistore24`, `whop.com`, `myshopify.com`, `pay.hotmart.com`, `pay.kiwify.com.br` son **keywords contaminadas**. La excepción es **`impultienda`**: cada tienda vive en `<tienda>.impultienda.ar` y el nombre aparece en el anuncio. Tampoco sirven los símbolos de precio (`9,90 €`, `S/ 29.90`): el buscador los ignora.
+- **El cero no descarta.** Antes de decir que un nicho no da en un mercado hacen falta: (a) 4-5 keywords nativas, (b) un nivel de subnichos por avatar, materia o formato, y (c) repetir con `ALL`, que distingue un hueco de un cementerio. Antes de eso es «barrido superficial». En húngaro, lengua aglutinante, un cero vale todavía menos.
+- **Buscar angosto para ver la cola larga.** En nichos con mucho churn la keyword amplia trae 50 anuncios de las últimas 48 h y los sobrevivientes quedan invisibles.
+- **Un número grande de resultados no es un nicho ocupado:** mirar cuántos anunciantes distintos hay y si venden lo nuestro (una app puede llenar un barrido entero).
+- **Leer el idioma de cada creativo.** Keywords iguales en varias lenguas (`farmacología`, `dietoterapia`, `mindmaps`) inflan el mercado 3-8×, y la moneda no dice el país del operador. Para portugués (🇧🇷 🇵🇹): método, segredo, desafio, renda extra, passo a passo. Para inglés: method, secret, challenge, blueprint, protocol, hack. Para español (🇨🇴 🇲🇽): método, secreto, reto, paso a paso, truco, sistema.
+
+### 🎯 Footprints de formato — sesgar el barrido hacia PDF desde la primera llamada
+
+El Filtro D mata muchos candidatos **después** de gastar llamadas en contarlos. Más
+barato: meter el formato en la keyword y que el barrido traiga PDF de entrada. Correr
+estos como `search_terms` combinados con el nicho:
+
+| Idioma | Footprints |
+|---|---|
+| 🇺🇸🇬🇧 | `printable` · `print-ready` · `instant PDF` · `instant download` · `worksheets` · `fillable` · `workbook` · `no-prep` · `done-for-you` · `templates` · `cheat sheet` · `checklist` · `binder` |
+| 🇩🇪 | `zum Ausfüllen` · `druckfertig` · `Vorlagen` · `Sofort-Download` · `Arbeitsblätter` · `PDF zum Ausdrucken` · `Komplettset` |
+| 🇫🇷 | `à imprimer` · `imprimable` · `modèles` · `téléchargement immédiat` · `fiches` · `classeur` |
+| 🇮🇹 | `da stampare` · `stampabile` · `modelli` · `schede` · `download immediato` |
+| 🇧🇷🇵🇹 | `para imprimir` · `imprimível` · `modelos` · `planilhas` · `apostila` · `download imediato` · `pronto para aplicar` · `fichas` |
+| 🇨🇴🇲🇽 | `para imprimir` · `imprimible` · `plantillas` · `fichas` · `descarga inmediata` · `listo para aplicar` · `cuadernillo` · `guía paso a paso` · `formato PDF` |
+| 🇵🇱 | `do druku` · `gotowe do wydruku` · `szablony` · `karty pracy` |
+| 🇷🇴 | `de printat` · `printabil` · `șabloane` · `fișe` |
+| 🇨🇿 | `k vytištění` · `pracovní listy` · `hotové šablony` · `okamžité stažení` · `ve formátu pdf` · `pracovní sešit` |
+| 🇭🇺 | `nyomtatható pdf` · `feladatlapok` · `kész sablonok` · `azonnali letöltés` · `pdf útmutató` |
+| 🇳🇱🇧🇪 | `printbare werkbladen` · `werkbladen pdf` · `kant-en-klare sjablonen` · `direct downloaden` · `stappenplan pdf` |
+
+> La nube tiene unas 40 huellas por idioma (`cazas/nube/semillas.md` §1, revisadas por
+> revisor-traducciones). Estas son las de formato PDF; para barrer a fondo un mercado del Este
+> o del Benelux desde la PC, usar la lista completa de ahí.
+>
+> **El formato que más rinde hoy: el «cuaderno ilustrado»** — PDF de 50-92 páginas, una idea
+> por página, dibujada («in pictures», «made visual», «in mappe», «în imagini»,
+> «illustriert»). Hay decenas de operadores: está en 🟡.
+
+Y los **anti-footprints**: si la keyword del nicho solo trae resultados con `video
+lessons`, `masterclass`, `coaching`, `membership` o `subscription`, el nicho está servido
+en formato que no es el nuestro → eso **no es un fracaso, es un hueco de formato**
+(ver Paso 4).
+
+**El español ya NO se descarta** (cambio del 2026-11-15, ver §1). Un creativo en español cuenta igual que cualquier otro **si cayó en un barrido de 🇨🇴 o 🇲🇽**. Lo que sí se sigue descartando es el creativo en español que aparece en un barrido de 🇺🇸 🇬🇧 🇮🇹 🇫🇷 🇩🇪 🇵🇹: ahí es ruido de segmentación, no el mercado que estás midiendo.
 
 De cada ad la tool devuelve: texto del creativo, página, **fecha de creación** y `ad_snapshot_url` (vista visual del ad).
-
-### Mercado hispano (`mercado: es`) — fuente, no destino
-
-Excepción explícita de Franco (Colombia 2026-08-28; programa de caza 2026-09-07). El hispano está cada vez más competido y **una oferta que funciona ahí casi siempre se puede llevar a Europa**. Reglas propias:
-- Se caza **para modelar y lanzar en otro mercado**: el veredicto de cada hallazgo es **a qué mercado con hueco se lleva** (`adaptar-winner-extranjero`), nunca «entrar a competir en el hispano».
-- El cierre dominante es **WhatsApp / Messenger** → aplicar el Filtro B-WA de abajo, no descartar.
-- Trampas propias: keywords compartidas con IT/PT, precios con moneda local que no dicen el país del operador, y fanpages que rotan.
 
 ## Paso 2 — Contar el arsenal de cada anunciante
 
 Del barrido salen páginas candidatas. Para cada anunciante prometedor, llamar de nuevo a `ads_library_search` con `page_ids: ["<id de la página>"]` **Y `countries: ["<ISO-2>"]`** → devuelve los ads de esa página en ESE mercado. Con eso se cuenta el arsenal real y la longevidad de cada ad.
 
-> ⛔ **`page_ids` SIN `countries` es un error, no un atajo.** Sin filtro de país la tool devuelve el arsenal **global** de la página, que puede ser 3-4× el del mercado que estás cazando — y el link de Ads Library que después entregás SÍ va filtrado por país, así que el número y el link describen cosas distintas. Caso real (caza Colombia, 28-ago-2026): *Hijos con Carácter* dio **42 ads sin filtro y 13 con `countries:["CO"]`**. **El conteo y el link se hacen sobre el mismo país, siempre.**
+> ⛔ **`page_ids` SIN `countries` es un error, no un atajo.** Sin filtro de país la tool devuelve el arsenal **global** de la página, que puede ser 3-4× el del mercado que estás cazando — y el link de Ads Library que después entregás SÍ va filtrado por país, así que el número y el link describen cosas distintas. Caso real (caza Colombia, 28-ago-2026): *Hijos con Carácter* dio **42 ads sin filtro y 13 con `countries:["CO"]`**. Se reportó 42, Franco abrió el link y vio otra realidad. **El conteo y el link se hacen sobre el mismo país, siempre.**
 
-> 📌 **Anotar SIEMPRE dos datos por candidato: el `page_id` y el país donde está anunciando.** Los dos son obligatorios para armar el link de Ads Library que va en el output. Si un anunciante corre en más de un país, anotar el país principal y, si son relevantes, dar un link por país.
+> 📌 **Anotar SIEMPRE dos datos por candidato: el `page_id` y el país donde está anunciando.** Los dos son obligatorios para armar el link de Ads Library que va en el output (ver §Output). El `page_id` viene en cada resultado de la tool; el país sale del `countries` de la búsqueda que lo trajo (y se confirma con la `currency` del ad: BRL→BR, EUR→IT/FR/DE/PT, GBP→GB, USD→US). Si un anunciante corre en más de un país, anotar el país principal y, si son relevantes, dar un link por país.
 
-> 🧟 **La API puede quedarse ciega con una página entera** (Lobo de Cenizas, 2026-09-04: 0 resultados con y sin `countries`). Si el `page_id` da cero y el anuncio existe, medir por navegador con búsqueda de frase exacta. Y **el `page_id` de un reel no es el del anunciante**.
-
-**El filtro madre (winner duro) — se mide sobre la COHORTE DE 7 DÍAS, no sobre el total:**
+**El filtro madre (winner duro) — se mide sobre los SOBREVIVIENTES, no sobre el total:**
 
 Para cada candidato, partir sus ads activos en dos grupos usando `ad_creation_time`:
 - **Churn** — creados hace menos de 7 días. **No prueban nada**: son la tanda de hoy.
-- **Cohorte 7+** — creados hace 7 días o más y **todavía activos**. Estos son los que sobrevivieron: nadie deja corriendo una semana lo que no vende.
+- **Sobrevivientes** — creados hace 7 días o más y **todavía activos**. Estos aguantaron: nadie deja corriendo una semana lo que no vende.
 
-**Pasa el filtro madre quien tiene ~30+ ads en la cohorte 7+, en el país cazado.** El total de activos es contexto, no evidencia.
+> 📌 **La ventana es de 7 días**, decidido por Carlos el 2026-11-12: se probó la de 8 el mismo
+> día y la descartó porque los números dieron idénticos y no tapaba el agujero. Detalle en
+> [[caza-en-ads-library]].
 
-> ⛔ **El error que este filtro existe para evitar** (caza Colombia, 28-ago-2026): se leyó el filtro como *"¿existe al menos un ad de 7+ días?"* en vez de *"¿cuántos ads llevan 7+ días?"*. Con esa lectura, una página que **recrea todo su arsenal cada mañana** pasa el filtro por un único sobreviviente.
+### 🌎 La vara: 10+, igual en todos los mercados (desde el 2026-11-20)
+
+> **Decidido por Carlos el 2026-11-20.** Reemplaza la vara por región (20 / 30) del 15-nov.
+
+| Veredicto | Sobrevivientes (oferta × país) | Qué se hace |
+|---|---|---|
+| **Pasa** | **10+** | Auditar con el gate de 5 filtros |
+| **Cerca** | 7-9 | No se descarta ni se entrega: se fija **fecha de re-conteo** |
+| **Vigilancia** | 4-6 | No se descarta ni se entrega: se fija **fecha de re-conteo** |
+| Señal | menos de 4 | Una línea de señal, sin re-conteo |
+
+> **Re-conteo cada 3 días (Carlos, 2026-11-23).** Toda **fecha de re-conteo** es **hoy + 3 días**.
+> Al re-contar, la oferta **sigue si conserva 10+ con 7+ días en ese país, sin importar cuántos
+> apagó** — nunca un porcentaje: si testeó 50 y dejó 10, esos 10 son los que venden (ganador
+> fresco, no falso negativo). Si baja de 10, pasa a Cerca o Vigilancia con nueva fecha a 3 días.
+
+- **Un solo número en todos los mercados.** Ya no hay vara por región.
+- **Se reporta el veredicto**: «pasa», «cerca», «vigilancia». El conteo crudo
+  (`sobrevivientes / activos`) va en la evidencia del informe, no en la entrega.
+- **Las tandas no se piden.** Son un dato de contexto: no aprueban ni tumban un candidato.
+- **No cambió:** la ventana de 7 días · el whale (100) · el score completo
+  (① 45 d · ② 50+ · ③ 10+ · ④) · **el gate de 5 filtros**.
+
+**El total de activos es contexto, no evidencia.**
+
+> ⛔ **Los sobrevivientes se cuentan por OFERTA, no por anunciante.** Un anunciante que corre varias ofertas distintas —una por avatar, cada una con su landing y su producto— **no acumula**: hay que partir sus anuncios por oferta y contar cada una por separado. Si al partirlos ninguna oferta llega al umbral, **no hay winner**, por más grande que sea el arsenal total.
 >
-> | Anunciante | Activos en 🇨🇴 | Cohorte 7+ | Veredicto real |
+> **Cómo se detecta:** varios dominios o subdominios de destino, varios productos, varios avatares que no se solapan. Agrupar por `ad_creative_link_title` y por dominio de destino antes de contar.
+>
+> **Caso real (caza profesiones, 5-nov-2026):** *The Ascent Club* 🇺🇸 se entregó como **candidata A con ~160 anuncios activos y 38 días de longevidad**. Pero esos 160 estaban repartidos entre **~20 verticales** (ajedrez, atletismo, patinaje, lucha, vela, remo, STEM, ESL, terapia ocupacional, breathwork, estudio bíblico…), cada una con su subdominio, su producto y su avatar: **~5-8 anuncios por oferta**, o sea Nivel 1, no whale. **Lo detectó el usuario, no la caza.**
+>
+> Un anunciante así valida **un modelo de negocio de portafolio** (producción en serie del mismo esqueleto sobre muchos avatares chicos), que es lo contrario de lo que buscamos: **una sola oferta con demanda probada para escalar**. Se archiva por sus ángulos, no se modela.
+
+> ⛔ **El error que este filtro existe para evitar** (caza Colombia, 28-ago-2026): se leyó el filtro como *"¿existe al menos un ad de 7+ días?"* en vez de *"¿cuántos ads llevan 7+ días?"*. Con esa lectura, una página que **recrea todo su arsenal cada mañana** pasa el filtro por un único sobreviviente. Los números reales de esa caza:
+>
+> | Anunciante | Activos en 🇨🇴 | Sobrevivientes | Veredicto real |
 > |---|---|---|---|
-> | Megapack de Lectoescritura | 64 | **≥40** (cohortes a 10·14·16·29·38·54·63·65 d) | winner |
+> | Megapack de Lectoescritura | 64 | **≥40** (tandas de 10·14·16·29·38·54·63·65 d) | winner |
 > | Hijos con Carácter | 13 | **7** | tester |
 > | Paquete de Diseños | ~104 | **0** (ninguno pasa las 72 h) | fábrica de churn |
 >
-> **Un anunciante con 100 ads activos y 0 en la cohorte 7+ no es un whale: es una página que quema creativos.**
+> Los tres "pasaban" con la lectura vieja. Solo el primero era real. **Un anunciante con 100 ads activos y 0 sobrevivientes no es un whale: es una página que quema creativos.**
 
-**Cómo se reporta (obligatorio):** siempre `cohorte 7+ / total activos` juntos, nunca el total solo. Y si la cohorte es chica, decirlo aunque el total impresione.
+**Cómo se reporta (obligatorio):** siempre `sobrevivientes / total activos` juntos, nunca el total solo. Y si hay pocos sobrevivientes, decirlo aunque el total impresione.
 
-> 🧟 **Ads zombis:** `ad_creation_time` mide cuándo se creó el ad, no que haya gastado. Dos anunciantes brasileños mostraban 155 y 106 días y no tenían una sola impresión. **Toda longevidad que vaya a un output se confirma abriendo el `ad_snapshot_url`.**
+> La tool no filtra por fecha: trae `ad_creation_time` de cada ad → hacer la partición en el análisis. Ojo con el techo de `limit: 50`: si un candidato devuelve 50 resultados, hay más ads que no viste, así que los sobrevivientes que contaste es un **piso**, no el número final — decirlo con "≥".
 
-> 🏭 **Fábrica multi-SKU disfrazada de competidor:** una página con 54 ads puede tener uno del nicho y 53 de amigurumi. **Mirar el catálogo antes que el conteo.** El umbral es sobre **la misma oferta**.
+**Correcciones de método ya pagadas (local y nube):**
+1. **El barrido del Paso 1 no da edades.** Sirve para sacar `page_id` y nombres de oferta; los sobrevivientes se cuentan solo en el Paso 2 (`page_ids` + `countries`). El techo de 50 devuelve lo **más nuevo**, así que contar sobre el Paso 1 da ceros falsos.
+2. **Tope de 50 → se corta, nunca «indeterminada».** Agrupar los 50 visibles por oferta y hacer una consulta por oferta con `page_ids` + `countries: [un país]` + `search_terms: "<2-3 palabras del nombre del producto>"` (el nombre que se repite en todos sus anuncios, no el gancho). Si sigue en 50, sumar una palabra o cortar país por país y unir las listas sin repetir `id`. Como máximo 3 cortes por oferta. Después de eso el número es **piso (`≥`)**: si el piso ya da 10+, pasa. Si no, se re-cuenta en la Library web con `reconteo-auto.js`.
+3. **Dos relojes.** `ad_creation_time` y `ad_delivery_start_time` difieren 1-2 días. Si el veredicto depende de una tanda de 7-9 días, decide el de **entrega**, y si discrepan **gana el que deja al candidato afuera**.
+4. **`ALL` sobre todo candidato que llega al gate** (`page_ids` + `countries` + `ad_active_status: ALL`), comparado con `ACTIVE`: las ofertas apagadas son **sus tests fallidos**. Se anotan («dónde ya se probó y falló»).
+5. **Zombis y relanzamientos.** La API devuelve como activos anuncios que la web ya muestra apagados ([[api-activo-incluye-zombis]]). Con menos de 50 manda la API, anuncio por anuncio. Con 50 o más, o con sospecha, manda la Library web: cada tarjeta cuenta una vez y las versiones solo como techo. **Alerta de relanzamiento:** si en los últimos 5 días apareció una tanda nueva con el mismo título y su tamaño es al menos el 70 % de los sobrevivientes (apaga lo viejo y sube copias), se marca «⚠️ posible relanzamiento» y se confirma en la web.
+6. **Operador vivo:** la página tiene anuncios creados en **3 o más fechas distintas** y **al menos 1 en los últimos 30 días**. Si solo tiene anuncios viejos, es «posible zombi» y no se entrega.
+7. **`page_id` que da cero con un anuncio que existe:** la API puede quedarse ciega con una página entera. Se mide en la web. Y el `page_id` de un reel no es el del anunciante.
+8. **Ya cazado = señal, no candidato nuevo.** Si el `page_id` ya tiene ficha en el cerebro (o está en `cazas/nube/CEREBRO.md` §7), va una línea con el antes → ahora solo si cambió algo (país nuevo, oferta nueva, cruzó la vara).
 
 ## Paso 3 — Filtros anti–falso positivo (OBLIGATORIO antes de rankear) ⛔
 
-Volumen + longevidad NO alcanzan. Antes de meter a cualquier candidato en la shortlist, tiene que pasar estos filtros. Si falla uno, se descarta (o se marca como "no modelable" y se explica por qué).
+Volumen + longevidad NO alcanzan. Un anunciante puede tener 1.000 ads corriendo 3 meses y aun así ser un **falso positivo** para modelar. Antes de meter a cualquier candidato en la shortlist, tiene que pasar estos filtros. Si falla uno, se descarta (o se marca como "no modelable" y se explica por qué).
+
+> ⛔ **Ningún descarte por gate sin la landing abierta** (caso *Pautas Listas* 🇪🇸, 2026-11-22: se tiró como «app» por el copy «Búscalo en la app» y era una guía PDF de 288 páginas con la app de bono, 52 sobrevivientes). Los Filtros A, C y D se cierran **con la landing**, nunca con el texto del anuncio, que solo sirve para sospechar. Si la landing no abre, el candidato queda «por verificar», no descartado.
+>
+> **El dominio raíz vacío no prueba que no haya landing:** Shopify esconde `/pages/`. La landing se saca **siguiendo el link del anuncio** ([[buscar-siempre-la-landing]]). El handle de la tienda no es marca personal: lo que decide es quién cobra.
 
 ### Filtro A — ¿Es una marca personal consolidada? → DESCARTAR
-Las marcas personales fuertes (un coach/gurú con nombre propio, cara, autoridad y audiencia ya construida) **rompen la lógica de la caza**. Su infoproducto de entrada de $12-19 es un **tripwire**: no lo corren porque ese front-end sea rentable por sí solo, sino para **capturar comprador y escalarlo por su escalera de valor** (mentoría, high-ticket, comunidad).
-- Su volumen/longevidad valida **la marca y el back-end**, NO que el infoproducto de entrada sea rentable solo.
-- **Nosotros no tenemos esa marca ni esa escalera** → no es modelable.
-- **Señales a descartar**: misma cara/voz en todos los creativos, autoridad ("como te enseñé", seguidores, prensa), webinar/evento en vivo, "mi método", venta de mentoría/coaching visible en el funnel.
-- **Lo que SÍ queremos**: páginas **fantasma / sin marca personal** que **viven o mueren por la economía del front-end**.
+Las marcas personales fuertes (un coach/gurú con nombre propio, cara, autoridad y audiencia ya construida) **rompen la lógica de la caza**. Su infoproducto de entrada de $12-19 es un **tripwire / loss-leader**: no lo corren porque ese front-end sea rentable por sí solo, sino para **capturar comprador y escalarlo por su escalera de valor** (mentoría, high-ticket, comunidad) — ahí está el rédito real. Por lo tanto:
+- Su volumen/longevidad valida **la marca y el back-end**, NO que el infoproducto de entrada sea rentable ni escalable de forma standalone.
+- **Nosotros no tenemos esa marca ni esa escalera**, así que copiar su front-end nos deja sin el motor económico que lo sostiene → no es modelable.
+- **Señales de marca personal a descartar**: nombre de persona como página, misma cara/voz en todos los creativos, autoridad ("como te enseñé", seguidores, prensa), webinar/evento en vivo, "mi método", venta de mentoría/coaching visible en el funnel.
 
-> ⚠️ **La marca personal se juzga en los ANUNCIOS, no en la landing** (Forgotten Home Apothecary, 2026-09-04). Un nombre de persona como página tampoco alcanza: *Ana Valentina Lima* era un fantasma de 35 seguidores cuyo nombre no aparecía ni en el copy ni en el checkout. Lo inmodelable es que **el creativo dependa de un rostro**.
+> ⛔ **El Filtro A NO se cierra mirando el nombre de la página y los creativos.** Hay que ir a buscar a la persona. Chequeo mínimo obligatorio antes de entregar cualquier candidato:
+> 1. **Dominio raíz + página "About / Quiénes somos"** → ¿habla alguien en primera persona?
+> 2. **Pie de página completo del sitio** → ahí aparece el back-end: *membership*, login de programas, podcast, comunidad, área de afiliados, coaching.
+> 3. **Todas sus redes** (Instagram, Facebook, TikTok, YouTube, Pinterest) → ¿hay una persona a cámara?
+> 4. **¿Existe escalera de valor?** membresía, mentoría, comunidad paga, evento en vivo.
+>
+> **Si el anuncio va DIRECTO al checkout o a una landing suelta, ir igual al dominio raíz.** Ese es el caso donde la marca personal se esconde, porque el embudo nunca te hace pasar por el sitio.
+>
+> **Caso real (caza profesiones, 5-nov-2026):** *Planning Playtime* 🇺🇸 se entregó como **candidata A** (38/57 sobrevivientes, creativos desde marzo, 8 meses de gasto). Tiene **nombre de producto**, así que pasó el chequeo superficial. Su propio About dice *"My name is Amy"* y el pie de página lista **Membership, Elite Reading Coach, Monthly Binders, podcast y área de afiliados**: el bundle de $24.97 es el tripwire de una escalera de valor completa. Estaba todo a un clic. **Lo detectó el usuario, no la caza.**
+> ⚠️ **La otra cara: FALSA marca personal hecha con IA** (Carlos, 2026-11-21). **Antes de
+> descartar por Filtro A, verificar a mano que la persona exista.** Muchos operadores
+> inventan una persona con IA —nombre, cara, Instagram con contenido— para que la oferta
+> parezca de un gurú: así cuesta más modelarla y queda afuera de los filtros de quien caza.
+>
+> **Caso real:** *Chef Mari* / «Maria Maciel» 🇧🇷 ([[receitas-para-congelar]], 27/32) firma
+> la landing y tiene el Instagram `mariamacielvaladaogestao`. Era **una persona falsa
+> generada con IA** → el Filtro A **pasa**. Lo detectó el usuario, no la caza.
+>
+> **Cómo se verifica (en Chrome, en sus redes):** persona real = historial largo y anterior
+> al producto, seguidores y comentarios orgánicos, video hablando sin cortes, rastro fuera
+> de su propio embudo (prensa, otros sitios). Falsa = cara de IA, cuenta nueva, contenido
+> solo del producto. **Falsa marca → pasa A**, y además es señal de un operador que se
+> esconde de los clonadores. **Si no se pudo verificar, A queda «por verificar», nunca
+> «descartado».**
 
-### Filtro B — Verificar el embudo (obligatorio, comprar con los ojos) 🔎
-**Nunca asumir el funnel por el anuncio.** Para cada candidato que pasó el volumen/longevidad, **abrir la página del anuncio en el navegador** y recorrer el embudo hasta el checkout.
+- **Lo que SÍ queremos**: páginas **fantasma / sin marca personal** (nombre genérico o de producto, sin gurú detrás), que **viven o mueren por la economía del front-end**. Ahí el volumen sostenido SÍ prueba que el infoproducto de entrada es rentable solo → eso es lo modelable.
+
+### Filtro B — Entrar al EMBUDO con el navegador (obligatorio, comprar con los ojos) 🔎
+**Nunca asumir el funnel por el anuncio.** Para cada candidato que pasó el volumen/longevidad, **abrir la página del anuncio en el navegador** y recorrer el embudo hasta el checkout. No listar nada sin haber hecho este paso.
 
 **Procedimiento (rápido, ~1-2 min por candidato):**
-1. Abrir el `ad_snapshot_url`. Ahí se ve el creativo y el **link de destino** (botón/CTA del anuncio).
-2. **Mirar a dónde va el destino.** Si es `wa.me`, `api.whatsapp.com`, `m.me` o un botón «Enviar mensaje» → **saltar a B-WA** (abajo). Si es una URL normal → seguir.
-3. **Seguir ese link** hasta la landing real y avanzar el funnel un paso más (scrollear, buscar el botón de compra, llegar al checkout).
-4. Leer la página con `get_page_text` / `read_page` y **clasificar el tipo de embudo**: **VSL** · **TSL / advertorial→VSL** · **quiz/survey → oferta** · **directo a checkout / página de producto con precio**.
-5. Confirmar que la página **está diseñada para vender un infoproducto**: checkout visible directo, o VSL/TSL con oferta diferida (el botón suele aparecer al minuto 10-15: **no descartar por «no veo botón»**).
+1. Abrir el `ad_snapshot_url` (Browser MCP `navigate`, o Chrome MCP si hace falta la sesión logueada). Ahí se ve el creativo y el **link de destino** (botón/CTA del anuncio).
+2. **Seguir ese link de destino** hasta la landing real y avanzar el funnel un paso más (scrollear la página, buscar el botón de compra, llegar al checkout).
+3. Leer la página con `get_page_text` / `read_page` y **clasificar el tipo de embudo**:
+   - **VSL** (video sales letter — video largo + botón de compra),
+   - **TSL / advertorial→VSL** (texto largo que **sí** empuja a una oferta con checkout),
+   - **quiz/survey → oferta**,
+   - **directo a checkout / página de producto con precio**.
+4. Confirmar que la página **está diseñada para vender un infoproducto**. Puede ser de dos formas:
+   - **Checkout visible directo**: precio + botón de compra a la vista.
+   - **VSL/TSL con oferta diferida**: NO hace falta que el botón aparezca ya. Alcanza con que la página esté **construida alrededor de un video con una promesa clara** (hook/promesa arriba, video reproduciéndose, subtítulos/copy que venden, headline del tipo "descubrí cómo…"). El botón de compra suele aparecer **con retraso, recién al minuto 10-15** del video — es un patrón normal de las VSL, no un motivo para descartar.
+
+> ⚠️ **No descartar por "no veo botón".** En VSL/TSL el CTA aparece tarde a propósito. La pregunta correcta no es "¿hay botón ahora?" sino **"¿esta página está diseñada para venderme algo?"**: ¿hay un video con una promesa, una oferta insinuada, un producto prometido adelante? Si sí → PASA (anotar "VSL con botón diferido"). Confirmar el precio/checkout es ideal, pero su ausencia en los primeros minutos **no** lo invalida.
 
 **Qué es PASA vs FALSO POSITIVO:**
-- ✅ **PASA**: el clic termina en una VSL/TSL/quiz/checkout **diseñada para vender un infoproducto**, o en un embudo WA que pasa el test del copy.
-- ⛔ **FALSO POSITIVO típico**: página de puro texto que NO empuja a ninguna oferta; link roto; redirect a home genérica; "solo junta leads/seguidores" sin producto prometido; curso presencial; servicio; producto físico donde el objeto es el mecanismo.
-- Anotar en el output: **tipo de embudo verificado** (VSL / TSL / quiz / directo / **WA**), qué infoproducto vende y a qué precio. Si no se pudo verificar (link caído, login, geobloqueo), decirlo explícito — no darlo por válido.
+- ⛔ **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** si el clic va a `api.whatsapp.com` / `wa.me` o el anuncio es de «enviar mensaje», es **❌ WhatsApp** aunque tenga 10+ con 7+ días. No hay ficha ni re-conteo.
+- ✅ **PASA**: el clic termina en una VSL/TSL/quiz/checkout **diseñada para vender un infoproducto** — hay promesa + video/oferta, aunque el botón esté diferido.
+> 🚩 **Falso positivo nuevo: AD ARBITRAGE disfrazado de nicho.** Páginas que parecen estar en el nicho pero son **granjas de contenido monetizadas con display**: no venden, cobran por el clic. **Se detecta en un segundo mirando los títulos de creativo de la misma página**: si mezclan temas sin relación, es arbitraje.
+>
+> **Caso real (5-nov-2026):** *Carolyn Cook* 🇺🇸 apareció buscando tiroides con *«Thyroid-friendly breakfast ideas»*. Sus otros 23 anuncios activos: *«Used Tacoma 4x4 Guide»*, *«Guide to Snow Blowers on Clearance»*, *«Cloud Storage Uses»*, *«Understanding Bladder Tumor Surgery»*. Otra firma del patrón: CTA genéricos tipo *«Learn More»* y *«(Discover)»*, y varias páginas corriendo los **mismos títulos** pagando en una moneda que no corresponde al país (tres páginas sobre hígado graso anunciando en 🇺🇸 y pagando en **EUR**).
+>
+> **Y para la cosecha vale oro:** un ángulo ocupado **solo** por arbitraje de contenido está **libre como oferta** — hay tráfico y hay interés, pero nadie vende nada.
 
-> 📦 **Ser producto físico NO descarta por sí solo** (Franco, 2026-09-04): si el dolor se resuelve con conocimiento y el objeto no es el mecanismo, se guarda como molde a convertir (`modelar-producto-fisico-como-infoproducto`). Lo que descarta es que el formato digital equivalente esté saturado o que el saber se regale como bonus del físico.
+- ⛔ **FALSO POSITIVO típico**: el clic lleva a **una página de puro texto (advertorial/artículo) que NO empuja a ninguna oferta** — no hay video con promesa, no hay producto prometido, no hay CTA (ni diferido), es contenido que se agota en sí mismo. Si la página no está armada para vender nada, **no hay oferta que modelar → descartar** (por más ads que tenga). Igual de sospechoso: link roto, redirect a home genérica, o "solo junta leads/seguidores" sin ningún producto prometido.
+- Anotar en el output: **tipo de embudo verificado** (VSL / TSL / quiz / directo), qué infoproducto vende y a qué precio. Si no se pudo verificar (link caído, requiere login, geobloqueo), decirlo explícito — no darlo por válido.
 
-### Filtro B-WA — Embudo WhatsApp / Messenger: oferta reconstruida desde el copy (Franco, 2026-09-07)
+### Filtro C — ¿El front-end es el producto, o es carnada de un back-end? 
+Aunque tenga BCL y venda algo, preguntarse **de dónde sale la plata**. Si el front-end barato es claramente la puerta a una escalera de valor cara (upsells agresivos a mentoría/coaching, marca detrás), el front-end **no está validado como producto rentable por sí solo**. Modelable = el infoproducto de entrada se sostiene solo.
 
-**«Cierra en WhatsApp» dejó de ser motivo de descarte.** En LATAM es el embudo normal del infoproducto low-ticket, y se modela igual: la oferta se reconstruye desde el copy y se relanza **con landing y a precio mayor**. Válido en **todos los mercados**.
+> Regla de oro: **modelamos productos, no marcas.** Un winner válido es una oferta de front-end que un desconocido sin audiencia podría relanzar y que se banca sola. Si para funcionar necesita una marca personal o un back-end high-ticket que nosotros no tenemos, es un falso positivo.
 
-- **La evidencia es la misma** (cohorte 7+, escalonamiento, duplicación, Filtro A). Lo que cambia es cómo se verifica: no hay embudo que recorrer, así que se lee **el copy del anuncio + el mensaje prellenado del botón**. En este formato **el anuncio ES la página de ventas** — es el swipe más completo que da la Library.
-- **Test del copy (WhatsApp cierra de todo — presenciales, servicios, suplementos, academias):** ¿prueba que es un infoproducto **entregable digitalmente**?
-  - ✅ Pasa: PDF, e-book, guía, plantillas, «te llega al instante», «acceso inmediato», precio escrito, sin ciudad ni sede.
-  - ⛔ Cae: «inscripciones abiertas», cupos, sede, «agendá tu consulta», envío físico, o un copy que solo dice «escribime para más info» sin decir qué vende. **Sin oferta en el copy no hay oferta que reconstruir, por más ads que tenga.**
-- **Filtro C: NO EVALUABLE.** Los bumps y upsells recién se ven hablando con el bot o el vendedor. Se anota «escalera n/e» (ni pasa ni falla) y la ficha lo dice explícito: **el back-end lo diseña Franco desde cero**.
-- **Ficha de salida distinta:** qué vende · promesa · dolor · precio dicho (**piso, no referencia**: la landing cobra más) · bonos nombrados · **lista explícita de lo que no se sabe**.
-- **Agrupar operadores por número de teléfono del botón o por el texto del mensaje prellenado**: rotan muchas fanpages y no hay dominio que los una. Evita contar cinco veces al mismo vendedor.
-- ⛔ **Nunca escribirle al vendedor**, ni en manual ni en automático. Es una acción hacia afuera y contamina su embudo. Si hace falta el precio real o el contenido, lo pide Franco desde su teléfono.
-- **Veredicto típico:** no «entrar» sino **arbitraje de embudo + arbitraje de mercado** (misma oferta con landing, precio mayor, otro país) → estrategia `modelar-embudo-whatsapp-a-landing`.
+### Filtro A-bis — ¿Es un MARKETPLACE DE EXPERTOS CONTRATADOS? → DESCARTAR
 
-### Filtro C — ¿El front-end es el producto, o es carnada de un back-end?
-Aunque tenga BCL y venda algo, preguntarse **de dónde sale la plata**. Si el front-end barato es claramente la puerta a una escalera cara (upsells agresivos a mentoría/coaching, marca detrás), el front-end **no está validado como producto rentable por sí solo**. Modelable = el infoproducto de entrada se sostiene solo. **En embudos WA este filtro se marca n/e** (ver B-WA).
+Variante del Filtro A que **no se detecta mirando la página de Facebook**, porque la
+fanpage es fantasma y el tráfico es pago y frío. El negocio igual depende de un experto.
 
-> Regla de oro: **modelamos productos, no marcas.** Un winner válido es una oferta de front-end que un desconocido sin audiencia podría relanzar y que se banca sola.
+**Señales:**
+- La página del producto dice **"Author:" / "Instructor:" / "Meet the course author"** con nombre propio y credenciales (*"más de 10 años de experiencia, ha ayudado a miles de…"*).
+- El sitio recluta instructores: **"Become a coach" / "Become a Course Creator" / "Vacancies"**, o un subdominio de autores.
+- El catálogo tiene **decenas o cientos de productos de autores distintos**.
+- El post-pago incluye **"hacele preguntas al autor"**, comunidad o eventos en vivo.
+
+**Por qué se descarta:** no es un gurú con audiencia (el Filtro A clásico pasa), pero para replicar la oferta hay que **conseguir y filmar a un experto con credenciales**, más montar un área de miembros con Q&A. Eso no es nuestra línea de producción.
+
+> **Caso real (caza nichos masivos, 5-nov-2026):** *Newmindstart Body* 🇺🇸 se entregó como **candidata A**. Página fantasma, tráfico frío, Filtro A clásico limpio. Pero cada curso tiene autor con credenciales (*Alexey Kushnarenko*, "10+ años, ha ayudado a miles de hombres"), el sitio recluta coaches, el catálogo tiene **290+ cursos** y el back-end es una **membresía de $89** con comunidad y eventos. **Lo detectó el usuario, no la caza.**
+
+### Filtro D — ¿Cuál es EL ENTREGABLE? → la pregunta que más candidatos mata ⛔
+
+**Obligatorio y eliminatorio.** No alcanza con que venda un infoproducto: tiene que vender
+un infoproducto **que nosotros podamos producir**.
+
+**Dónde está el dato:** en la landing, en el bloque "Course includes" / "What you get" /
+"Qué incluye", y en el FAQ (*"Is it printable or digital only?"*, *"¿Es producto físico?"*).
+Buscar literalmente estas palabras en el texto de la página:
+
+| Formato detectado | Veredicto |
+|---|---|
+| `PDF` · `instant PDF download` · `printable` · `print-ready pages` · `worksheets` · `fillable PDF` · `ebook` · `guía` · `plantilla` · `imprimible` | ✅ **MODELABLE** |
+| `video lessons` · `video course` · `expert-led video` · `lecciones en video` | ⛔ no es nuestra producción |
+| `members area` · `personal account` · `ask the author` · `community` · `live events` · `login` | ⛔ infraestructura que no tenemos |
+| `paperback` · `hardcover` · `free shipping` · `tracking` · `estimated delivery` | ⛔ producto físico |
+| `subscription` · `per month` · `trial` · `auto-renew` · `cancel anytime` | ⛔ suscripción |
+| `audiobook` solo | ⛔ (si viene **con** PDF, mirar si el PDF es el núcleo o el bonus) |
+
+> ⛔ **La regla que faltaba: el entregable se verifica contra NUESTRA capacidad de producción, no en abstracto.** Antes de entregar un candidato hay que **escribir en la ficha qué habría que producir para replicarlo**. Si la respuesta no es "un PDF/guía/plantilla", el candidato no pasa — por más fuerte que sea la evidencia de mercado.
+>
+> **Caso real (5-nov-2026):** la ficha de *Newmindstart Body* **ya decía** "14 lecciones de video" y aun así se entregó como candidata A. **El dato estaba; faltaba la consecuencia.** Su oferta de Kegel Yoga tenía 41/41 sobrevivientes y 76,9 días — la evidencia más fuerte de todas las cazas — y no sirve igual.
+>
+> **Otros dos del mismo día:** *Best Audiobook Store* 🇺🇸 (17/33, tandas de 32,8 d) y *The Amish Ways* 🇺🇸 (≥18/188) eran los dos **libros impresos** con bonos digitales, cobrando por CheckoutChamp y Digistore24. Y el **enjambre de savings binders** 🇺🇸 (125 anuncios en ~25 fanpages) eran binders físicos de dropshipping.
+
+**Ojo con dos confusiones habituales:**
+1. **El creativo es video pero el entregable es PDF.** Pasa siempre: los anuncios se filman y el producto se imprime. Mirar el entregable en la landing, no el formato del anuncio. *(Caso: The Ascent Club entrega "Instant PDF download, 300 print-ready pages" con creativos en video.)*
+2. **"Video" como tema adentro del producto.** Un módulo llamado "cómo dar tu sesión por videollamada" dentro de un PDF no lo convierte en curso de video.
 
 ## Señales de winner — escalera de certeza
 
-> Todos los niveles se cuentan sobre la **cohorte 7+** (ads con 7 o más días corriendo, en el país cazado), nunca sobre el total de activos.
+Cuanto más arriba, menos apuesta:
+> Todos los niveles se cuentan sobre los **sobrevivientes** (ads con 7 o más días corriendo, en el país cazado), nunca sobre el total de activos.
 
-- **Nivel 1 — convierte**: 8+ ads en la cohorte, con antigüedad de 7-20 días. ⚠️ **Para dar una tarjeta en modo bandeja el piso es 10, y de un solo `page_id`** (Franco, 2026-09-23): no se suman fanpages hermanas ni se compensa el volumen con la longevidad de un ad suelto.
-- **Nivel 2 — escalando**: ~30 ads en la cohorte.
-- **Nivel 3 — WHALE (la casi-segura)**: **50-100+ ads en la cohorte** sobre una misma oferta, y/o los mismos ads corriendo **45-90+ días** sin pausa. La señal más fuerte es el **escalonamiento**: cohortes sucesivas a 10, 20, 40, 60 días prueban que el anunciante fue dejando vivo lo que ganaba, tanda tras tanda. Al detectar un whale, enumerar todo su arsenal con `page_ids`, mapear landings, precios y ángulos.
+- **Vigilancia**: 4-6 sobrevivientes. Re-conteo con fecha.
+- **Cerca**: 7-9 sobrevivientes. Ni candidato ni descarte: re-conteo con fecha.
+- **Pasa**: **10+ sobrevivientes** sobre una misma oferta, en el mismo país, en cualquier
+  mercado. Es la vara: de acá para arriba se audita con el gate. No se piden tandas.
+- **Nivel 3 — WHALE (la casi-segura)**: **100+ sobrevivientes** sobre una misma oferta y en el
+  mismo país, y/o los mismos ads corriendo **45-90+ días** sin pausa.
+
+> 🐋 **El umbral del whale es 100, decidido por Carlos el 2026-11-15.** Reemplaza al
+> «50-100+», que no era un umbral sino un rango. **Se cuenta igual que todo lo demás: 100
+> SOBREVIVIENTES —anuncios de 7+ días todavía activos— sobre UNA oferta y en UN país**, no
+> 100 activos.
+>
+> ⛔ **Los 100 activos no cuentan.** Una página con **100 activos y 0 sobrevivientes no es un
+> whale: es una fábrica de churn** (caso *Paquete de Diseños* 🇨🇴, ~104 activos y 0). Y 160
+> activos repartidos en 20 verticales son Nivel 1, no whale (caso [[the-ascent-club]]).
+>
+> 📌 **Relación con el score:** la señal ② del score pide **50+**, o sea **la mitad del
+> whale**. Un whale saca ② siempre; tener ② no te hace whale.
+
+La señal más fuerte no es el tamaño sino el **escalonamiento**: tandas sucesivas a 10, 20, 40,
+60 días prueban que el anunciante fue dejando vivo lo que ganaba, tanda tras tanda. Nadie
+banca gasto perdedor 2-3 meses: la longevidad sostenida es la prueba de rentabilidad más dura
+que da la Library. Al detectar un whale, ir a profundidad: enumerar todo su arsenal con
+`page_ids`, mapear landings, precios y ángulos.
+
+> ⚠️ **Un whale NO se salta el gate.** Pasa a auditoría como cualquier otro, y cae igual si
+> falla un filtro. Casos medidos: *Nurse Well Versed* 🇺🇸 con **50 sobrevivientes y 163,9 días**
+> cae por libro espiralado; *LifeTrove* 🇺🇸 con **170 anuncios y 175 días** cae por binder
+> físico. **El volumen valida la oferta, no la hace modelable.**
 - **Duplicación de creativos**: el mismo creativo repetido 10-20 veces = ese ya ganó el test interno del anunciante. Anotar esos `ad_snapshot_url` aparte — son los ángulos a modelar primero.
-- Todos los creativos apuntando a la MISMA landing (o al mismo número de WhatsApp).
+- Todos los creativos apuntando a la MISMA landing (si apuntan a landings distintas, todavía está testeando).
+- Sin "follow me ads" (perfiles que solo juntan seguidores no venden).
 - Misma oferta corriendo en 5-10 fanpages distintas = se esconde de los cloners → convierte seguro.
-- Descartar marcas personales consolidadas (Filtro A), todo lo que no pase la verificación de embudo (Filtro B / B-WA) y fanpages "front" duplicadas que no gastan.
+- **Descartar marcas personales consolidadas** (ver Paso 3, Filtro A): su front-end es carnada de un back-end high-ticket que nosotros no tenemos → NO modelable, por más volumen/longevidad que tenga.
+- **Descartar todo lo que no pase la verificación de embudo** (Paso 3, Filtro B): si al entrar no vende un infoproducto (advertorial sin checkout, página muerta), es falso positivo aunque tenga meses corriendo.
+- Descartar fanpages con "fronts" duplicados que no gastan.
+
+## Paso 4 — COSECHA DE DESCARTES (obligatorio) 🌾
+
+**Un candidato que no clasifica no se tira: se cosecha.** La mayoría del valor de una caza
+está en los descartados, porque **ellos ya pagaron el test de mercado** que nosotros no
+tenemos que pagar.
+
+De **cada** anunciante descartado (por marca personal, marketplace de expertos, formato,
+producto físico, suscripción, conteo por oferta — cualquier motivo), extraer y guardar:
+
+| Qué se cosecha | Cómo se anota |
+|---|---|
+| **Ángulo / mecanismo** | La promesa y el mecanismo bautizado, citados textual en su idioma. Va a `wiki/angulos/` si es reutilizable |
+| **Avatar** | A quién le habla, con la especificidad del copy (no "mujeres 45+" sino *"enfermera jefa de 56 en terapia intermedia que reza a las 6:45 en el cuarto de insumos"*) |
+| **Hueco geográfico** | Países donde el término da **0 anuncios**, con la keyword exacta probada |
+| **Hueco de formato** ⭐ | Si la demanda está probada pero **solo existe en video / suscripción / libro físico**, el formato PDF del mismo ángulo está libre. **Este es el hallazgo más valioso de un descarte** |
+| **Ancla de precio** | Qué ticket soporta el nicho, por mercado y moneda |
+| **Keywords que funcionaron** | Las que trajeron resultados y las que dieron cero, para no repetir el barrido |
+| **Estructura de oferta** | Cantidad de volúmenes/bonos/bumps y el techo de AOV |
+| **Pasarela por mercado** | Para saber si se puede replicar en [[checkout-impultienda]] |
+
+**Dónde se guarda:** el banco de descartes del cerebro,
+`wiki/estrategias/banco-de-descartes.md`, más los ángulos reutilizables en `wiki/angulos/`
+y los huecos en la tabla de mercados de `wiki/cazas/cazas.md`.
+
+> **El hueco de formato, explicado:** si un operador probó un ángulo con **41 anuncios y
+> 77 días** y lo entrega en video, la demanda está validada **y nadie está sirviendo a la
+> gente que quiere imprimirlo**. Eso vale más que un candidato modelable mediocre.
+>
+> **Caso real:** *Newmindstart Body* se descartó por video, y dejó el ángulo
+> «bautizá el órgano culpable» (psoas, nervio vago, suelo pélvico), el avatar del hombre
+> con disfunción pélvica que compra a tráfico frío, **🇩🇪 y 🇫🇷 con 0 anuncios**, y el hueco
+> de formato: el protocolo de 21 días como **PDF ilustrado** no lo vende nadie.
+
+**Regla de cierre de caza:** una caza sin candidatos modelables **no es una caza fallida**
+si dejó ángulos, huecos y keywords documentados. Decirlo así en el output.
+
+### ⛔ Un TESTER dentro de tu hueco no valida nada
+
+**El error más fácil de cometer al cosechar.** Cuando identificás un hueco y encontrás a
+alguien recién entrando en él, la tentación es presentarlo como hallazgo. **No lo es.**
+
+> **Corrección del usuario (5-nov-2026):** *«No están validados con los parámetros de
+> cantidad de anuncios y tiempo prendidos. Plan Hashimoto 21 tiene solo [un] anuncio que va
+> hacia esa oferta. No está validada esa oferta.»*
+>
+> **Caso real:** se entregó *Planul Hashimoto 21* 🇷🇴 como hallazgo 🎯 — el único PDF del
+> nicho de tiroides, 79 lei, Shopify. **Tenía 1 anuncio apuntando a la oferta, sobrevivientes =
+> 0 y diez horas de vida.** No llegaba ni a Nivel 1 (que pide 8+ sobrevivientes). Estaba
+> anotado como «tester, 0 sobrevivientes de 1» y aun así se encuadró como descubrimiento.
+
+**El sesgo que lo causa:** la **novedad** arma un relato atractivo («nació hace 10 horas»,
+«la ventana se está cerrando», «alguien está ejecutando justo lo que vimos») y *se siente*
+como evidencia. No es evidencia. **La evidencia son los sobrevivientes y la longevidad.**
+
+**Y encontrar un tester en tu hueco es neutro tirando a malo:** puede ganarte la carrera, y
+vos seguís sin saber si la oferta funciona.
+
+**Cómo se reporta un tester, obligatorio:**
+1. Encabezarlo **«OFERTA NO VALIDADA»**, no con un 🎯.
+2. Poner la tabla de umbrales al lado del dato real (pasa 10+ · cerca 7-9 · vigilancia 4-6, iguales en todos los mercados ·
+   score ① 45 d · score ② 50+) para que el hueco entre lo pedido y lo que hay se vea.
+3. Decir qué prueba exactamente: **que otra persona tuvo la misma idea.** Nada más.
+4. Archivarlo como **señal de mercado**, no como candidato, y fijar **fecha de re-conteo**.
+
+> **Y la distinción que hay que hacer siempre explícita: HUECO ≠ VALIDADO.** Que nadie
+> ocupe un formato no prueba que ese formato venda. Entrar en un hueco sin oferta probada
+> **no es modelar un winner: es ser el primero en testear.** Riesgo distinto, decisión
+> distinta — y el dueño tiene que poder verlo escrito para decidir.
 
 ## Veredicto de competencia
 
 Contar cuántos anunciantes distintos atacan la misma promesa:
-- **ENTRAR**: 2-6 anunciantes activos con gasto sostenido y ninguno domina → demanda validada y espacio.
-- **SUBNICHO**: 7+ anunciantes con creativos muy parecidos → validado pero saturado. Proponer 3 subnichos concretos (mismo dolor, avatar más específico).
-- **DESCARTAR**: 0-1 anunciantes o ads que mueren a los pocos días → demanda no validada. **Solo se declara con las tres condiciones de «el cero no descarta»; si no, es «barrido superficial» y el nicho vuelve a la cola con subnichos.**
-- **WHALE DOMINANTE**: un jugador domina con señales de Nivel 3 → no competirle de frente en su mercado. Modelar su oferta y lanzarla traducida en otro mercado con hueco.
+- **ENTRAR** 🟢: 2-6 anunciantes activos con gasto sostenido y ninguno domina → demanda validada y espacio.
+- **SUBNICHO** 🟡: 7+ anunciantes con creativos muy parecidos → validado pero **altamente competido**. **NO se descarta** (ver abajo). Proponer 3 subnichos concretos (mismo dolor, avatar más específico).
+- **DESCARTAR** 🔴: 0-1 anunciantes o ads que mueren a los pocos días → demanda no validada. O falla el gate de 5 filtros.
+- **WHALE DOMINANTE**: un jugador domina con señales de Nivel 3 → no competirle de frente en su mercado. Modelar su oferta y lanzarla traducida en otro mercado con hueco (ver abajo).
 
-## Arbitraje multi-mercado
+### 🟡 Nunca declarar un nicho "quemado"
+
+⛔ **La palabra "quemado" está prohibida en el output de esta skill.** Un nicho muy
+competido **no se descarta**: se clasifica 🟡 **evaluable** y se decide en la capa de
+**ángulo y avatar**.
+
+> **Corrección del usuario, 2026-11-05:** *«No lo considero quemado al 100 % pero sí
+> altamente competido y demasiadas ofertas similares por su facilidad y menor necesidad de
+> creatividad. Antes de descartar habría que revisar bien los ángulos y avatares. Hay
+> muchos que han podido escalar, por lo tanto los clasificaría como amarillo 🟡 y
+> evaluable.»*
+
+**El razonamiento:** la saturación es más alta justamente donde el **formato es fácil de
+producir** —imprimibles, plantillas, guías— y eso es señal de **demanda**, no de
+techo. Ahí ya escaló mucha gente. **Lo que se agota es el ángulo, no el nicho.** Declararlo
+quemado tira la demanda probada junto con el ángulo gastado.
+
+**Procedimiento obligatorio ante un 🟡 — el mapa de ángulos y avatares.**
+Antes de bajar un nicho competido, armar esta tabla con los jugadores activos:
+
+| Anunciante | Sobrevivientes | Mecanismo / ángulo | A quién le habla | Precio |
+|---|---|---|---|---|
+
+Y después responder las tres preguntas:
+1. **¿Queda un ángulo sin usar?** (todos atacan el mismo mecanismo → hay hueco de ángulo)
+2. **¿Queda un avatar sin atender?** (todos le hablan al mismo → hay hueco de avatar)
+3. **¿Queda un formato sin servir?** (ver Filtro D y el hueco de formato del Paso 4)
+
+**Solo si los tres están cubiertos se baja a 🔴.** Si queda uno libre, el nicho es entrable
+con ese hueco como diferencial, y así se entrega.
+
+> En un 🟡 el diferencial **no puede ser el producto** (es fácil de copiar, por eso está
+> saturado): tiene que ser el **ángulo**, el **avatar** o el **mercado**.
+
+## (Opcional) Arbitraje multi-mercado
 
 Si encontrás un winner fuerte, chequeá si el mismo ángulo está libre en otro mercado. Repetir la búsqueda con `countries: ["<ISO-2>"]` traduciendo el término:
-- 🇧🇷 Brasil y 🌎 hispano — cunas de las olas low-ticket → mercados FUENTE
-- 🇺🇸 🇬🇧 inglés · 🇮🇹 🇫🇷 🇩🇪 🇵🇹 Europa · 🇷🇴 🇨🇿 🇵🇱 el Este (donde la casa ya opera)
+- 🇧🇷 Brasil (`["BR"]`) — **la cuna de las olas low-ticket → mercado FUENTE.** Lo que se ve
+  acá llega a los demás después
+- 🇨🇴 Colombia (`["CO"]`), 🇲🇽 México (`["MX"]`) — mercados hispanos grandes, entrados el
+  2026-11-15. **Sin medir todavía**: no sabemos su ancla de precio ni su nivel de saturación
+- 🇺🇸 EE.UU. (`["US"]`), 🇬🇧 Reino Unido (`["GB"]`), 🇮🇹 Italia (`["IT"]`), 🇫🇷 Francia (`["FR"]`), 🇩🇪 Alemania (`["DE"]`), 🇵🇹 Portugal (`["PT"]`)
 
-**Orden de prioridad de destino:** 1) inglés (US/GB), 2) Europa (IT/FR/DE), 3) Brasil/Portugal y el Este. Se **modela** desde el mercado fuente (saturado, funnels maduros) y se **lanza** en un destino con 0-3 players débiles. Si en el destino ya aparecen testers con ads de pocos días, la ventana se está cerrando. **Un destino vacío se confirma con `ALL`**: puede ser hueco o cementerio.
+**Orden de prioridad de destino:** 1) inglés (US/GB), 2) Europa (IT/FR/DE), 3) Portugal,
+4) Latam (BR/CO/MX) — último por **ticket**, no por demanda: R$ 9,90-37 en 🇧🇷 contra los
+US$ 30-109 de 🇺🇸🇪🇺.
 
-## Output (salida `chat`)
+> ⚠️ **Lo que falta definir para Latam:** si 🇨🇴 y 🇲🇽 son solo **fuente** (se saca el ángulo y
+> se lanza afuera) o también **destino** (se vende ahí). Hasta que Carlos lo diga, **se barren
+> y se reportan como cualquier mercado**, anotando el ticket en moneda local. El dato que lo
+> va a decidir es si el AOV con bumps aguanta el CPM.
 
-Devolver en el chat la **shortlist rankeada de 3-5 anunciantes** que pasaron TODOS los filtros, cada uno con:
-- **Nombre de la página + link a su perfil de Ads Library filtrado por el país donde anuncia** (obligatorio, ver abajo) + link a la landing (o la ficha reconstruida si es WA)
-- **`cohorte 7+ / total activos`** en ese país, y el escalonamiento (ej: "≥40 / 64 — cohortes a 10·16·29·54·65 d"). **Nunca el total solo.** Este par tiene que poder reproducirse abriendo el link que entregás.
+Se **modela** desde el mercado fuente (saturado, funnels maduros) y se **lanza** en un destino
+con 0-3 players débiles. Si en el destino ya aparecen testers con ads de pocos días, la ventana
+se está cerrando.
+
+## Re-conteo en la PC de lo que trae la nube (Opus, a pedido) 🔁
+
+Desde el 2026-11-22 (pedido de Carlos, para ahorrar tiempo y tokens). **Solo se re-cuenta lo que
+la nube no puede cerrar**: la lista «🔎 Para re-contar en la PC» y las tarjetas nuevas de
+`cazas/bandeja.md` del repo `benexxus/cazas-nube`. No se re-cuenta el día entero.
+
+**Qué herramienta manda** (CEREBRO de la nube §2.9, aprendido el 22-nov):
+- **Página × país con menos de 50 activos → la API** (`ads_library_search` con `page_ids` +
+  `countries` + `ACTIVE`), anuncio por anuncio con `ad_creation_time`. Es el número exacto.
+- **50 o más, sospecha de apagados (⚠️ posible relanzamiento) o falta la landing → la Library web
+  en Chrome con los dos scripts de `scripts/`.** La API devuelve como activos anuncios que la web
+  ya muestra apagados (Paul Miller 🇨🇿: 14 «sobrevivientes», 0 reales); la web agrupa versiones
+  bajo la fecha del anuncio más viejo y contarlas así infla (Céline Moreau 🇫🇷: 10 en la web, 5 por
+  API). El script cuenta **cada tarjeta una vez (piso)** y da las versiones solo como techo.
+
+**Cómo: [scripts/reconteo-auto.js](scripts/reconteo-auto.js), una vuelta por página × país** (desde el
+2026-11-23; reemplaza `reconteo-scroll.js` + `reconteo-extraer.js`, que quedan solo de respaldo). El
+scroll y la extracción corren solos dentro de la página, así que el modelo no repite llamadas.
+- **Por qué cambió:** la Library carga a tirones, con pausas de 7 s o más. El script viejo cortaba
+  con ~5 s sin tarjetas nuevas: en Mente Académica 🇨🇴 se frenaba en 29 de 340 tarjetas y contaba
+  de menos sin avisar. El nuevo corta con **15 s sin tarjetas nuevas o al llegar al total**. Además, el
+  informe Opus del 23-nov gastó ~16 turnos repitiendo el paso de scroll; ahora es 1 (2 si es muy grande).
+0. **Instalar, una vez por sesión:** `javascript_tool` en una pestaña de facebook.com con el archivo
+   tal cual (Read una sola vez). Responde «instalado»: queda guardado en la pestaña.
+1. **Un `browser_batch` por página × país** (se pueden encadenar 2-3 páginas en el mismo batch):
+   - `navigate` a `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=<XX>&view_all_page_id=<page_id>&search_type=page&media_type=all`;
+   - `javascript_tool`: `new Function('return (' + (localStorage.rc_auto || window.name) + ')()')()` → «lanzado»;
+   - `computer` `wait` 10, **1 por cada 30 anuncios + 2** (30 anuncios → 3; 340 → 12);
+   - `javascript_tool`: `window.__rc || 'cargando · tarjetas ' + (document.body.innerText.match(/Identificador de la biblioteca|Library ID/g) || []).length`.
+2. Si dice «cargando», otro batch solo con 3 `wait` + la lectura. Si dice «undefined is not a
+   function», se perdió el guardado: reinstalar (paso 0) y repetir.
+3. Devuelve una línea por landing: `sobrevivientes / activas`, el techo con versiones, las
+   **apagadas**, cuántas fechas y la más vieja, y el arranque del copy (mismas reglas que el
+   script viejo; lee la interfaz en español o en inglés). El corte de 7 días lo calcula con la fecha del día.
+   Leer los scripts del disco con Read **una vez por sesión**, no reescribirlos.
+
+**Después del conteo:** la landing de cada oferta que pasa se abre con Firecrawl (`formats:
+["query"]`, preguntando producto, formato, precio, checkout y persona) y el veredicto va a la
+tarjeta de la bandeja con una línea «Re-conteo PC <fecha>». Lo que la nube contó bien no se toca.
+
+## Output
+
+Devolver en el chat la **shortlist rankeada de 3-5 anunciantes** que pasaron TODOS los filtros (sobrevivientes suficiente **en el país cazado**, **+ Paso 3: no es marca personal, embudo verificado que vende un infoproducto**), cada uno con:
+- **Nombre de la página + link a su perfil de Ads Library filtrado por el país donde anuncia** (obligatorio, ver abajo) + link a la landing
+- **`sobrevivientes / total activos`** en ese país, y el escalonamiento de los sobrevivientes (ej: "≥40 / 64 — tandas de 10·16·29·54·65 d"). **Nunca el total solo.** Este par tiene que poder reproducirse abriendo el link que entregás: si no coincide, contaste mal.
 - **Tipo de página**: fantasma/sin marca (✅ modelable) vs marca personal (⛔ descartar)
-- **Embudo verificado**: VSL / TSL / quiz / directo / **WA (reconstruido, escalera n/e)** + qué infoproducto vende y a qué precio.
+- **Embudo verificado**: a qué lleva el clic (advertorial→VSL→checkout / quiz / directo) + qué infoproducto vende y a qué precio. Si no vende nada verificable → no entra a la shortlist.
+- **ENTREGABLE + qué habría que producir** (campo obligatorio, Filtro D): citar textual el bloque "Course includes / What you get" y escribir en una línea qué tendríamos que fabricar. Ej: *«PDF de 57 páginas → producible con [[ebook-apimart]]»* vs *«13 lecciones de video + área de miembros → NO producible»*.
 - Hook/ángulo principal (el dolor que atacan = lo validado)
-- Los `ad_snapshot_url` de los creativos más duplicados
+- Los `ad_snapshot_url` de los creativos más duplicados (esos son los ángulos a modelar primero)
+
+**Y una segunda sección en el output: 🌾 Cosecha de descartes.** Por cada anunciante que no clasificó, una línea con: motivo del descarte · ángulo/mecanismo citado · avatar · hueco geográfico (keyword exacta + países en cero) · **hueco de formato** si la demanda está probada solo en video/suscripción/físico · ancla de precio. Una caza sin candidatos modelables **no es fallida** si deja esto documentado.
 
 ### 🔗 Link de Ads Library por anunciante — OBLIGATORIO
 
-**Nunca presentar un anunciante sin el link a su perfil de Ads Library, y ese link SIEMPRE va filtrado por el país específico donde está anunciando.**
+**Nunca presentar un anunciante sin el link a su perfil de Ads Library, y ese link SIEMPRE va filtrado por el país específico donde está anunciando.** Un link sin filtro de país mezcla mercados y hace inútil la lectura del arsenal.
+
+Formato exacto (reemplazar `<PAIS>` por el ISO-2 y `<PAGE_ID>` por el id de la página):
 
 ```
 https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=<PAIS>&view_all_page_id=<PAGE_ID>&search_type=page&media_type=all
 ```
 
-- **Un link por anunciante, mínimo.** Si corre la misma oferta en varias fanpages, dar el link de **cada fanpage**, todas filtradas por país.
-- Si corre en varios países, un link por país relevante.
-- `active_status=active` por defecto; `all` solo investigando historial.
-- Este link muestra **todo el arsenal de la página**; el `ad_snapshot_url` muestra **un creativo**. Se entregan los dos.
+Reglas:
+- **Un link por anunciante, mínimo.** Si el anunciante corre la misma oferta en varias fanpages (patrón de esconderse de cloners), dar el link de **cada fanpage**, todas filtradas por país.
+- Si corre en varios países, dar un link por país relevante en vez de uno global.
+- `active_status=active` por defecto (es una caza de lo que está vivo). Cambiar a `all` solo si se está investigando el historial de una oferta.
+- Este link es distinto del `ad_snapshot_url`: el snapshot muestra **un creativo**, este muestra **todo el arsenal de la página**. Se entregan los dos, no uno u otro.
 
-⚠️ **Antes de presentar la shortlist, correr Paso 3 sobre cada candidato.** Es preferible una shortlist de 1-2 winners reales que 5 falsos positivos.
+⚠️ **Antes de presentar la shortlist, correr Paso 3 sobre cada candidato.** No listar nada sin haber (a) confirmado que no es marca personal consolidada y (b) entrado al embudo a verificar que vende un producto modelable. Es preferible una shortlist de 1-2 winners reales que 5 falsos positivos.
 
-Cerrar con el veredicto (ENTRAR / SUBNICHO / DESCARTAR / WHALE) y el par mercado fuente→destino. Si el usuario quiere, guardar todo en un `.md`.
+Cerrar con el veredicto (ENTRAR / SUBNICHO / DESCARTAR / WHALE) y, si aplica, el par mercado fuente→destino. Si el usuario quiere, guardar todo en un `01-caza.md`.
 
-**GATE previo (Paso 3) — eliminatorio, no puntúa:** para entrar al scoring, el candidato debe (a) NO ser marca personal consolidada y (b) tener embudo verificado que vende un infoproducto modelable (o embudo WA que pasa el test del copy). Si falla el gate, queda afuera **por más score que sacaría**.
+**GATE previo (Paso 3) — eliminatorio, no puntúa.** Para siquiera entrar al scoring, el candidato tiene que pasar los **cinco**:
 
-**Score de 4 señales** (solo para los que pasan el gate; 1 punto c/u): ① longevidad — la cohorte llega a 45+ días; ② volumen — 50+ ads **en la cohorte 7+** de un solo jugador sobre la misma oferta, en el país cazado; ③ duplicación — mismo creativo repetido 10+ veces **dentro de la cohorte**; ④ hueco de arbitraje — sin equivalente fuerte en un mercado destino prioritario. **4/4 = candidata A**; 3 = candidata B; ≤2 = observar. En WA se agrega «escalera n/e» al lado del score.
+| | Filtro | Pregunta | Se cierra mirando |
+|---|---|---|---|
+| **A** | Marca personal | ¿Hay un gurú con audiencia detrás? | Dominio raíz + About + **pie de página completo** + todas las redes |
+| **A-bis** | Marketplace de expertos | ¿La oferta necesita un experto con credenciales a cámara? | "Author:" en la página del producto · "Become a coach" · tamaño del catálogo |
+| **B** | Embudo | ¿La página está diseñada para vender un infoproducto? | Recorrer el funnel con el navegador hasta el precio |
+| **C** | Back-end | ¿El front-end se sostiene solo o es carnada? | Upsells, membresía, escalera visible |
+| **D** | **Entregable** | **¿Qué tendríamos que producir para replicarlo?** | Bloque "Course includes / What you get" + FAQ |
+
+Si falla uno, queda afuera **por más score que sacaría**. Un whale de 1.000 ads con marca personal, un advertorial que no vende nada, o una oferta de 41/41 sobrevivientes y 77 días que entrega **video**, NO son candidatos.
+
+**Y lo que falla el gate se cosecha (Paso 4), no se tira.** Todo descarte deja ángulo, avatar, hueco geográfico, hueco de formato, ancla de precio y keywords probadas.
+
+**Score de 4 señales** (solo para los que pasan el gate; 1 punto c/u): ① longevidad — los sobrevivientes llegan a 45+ días; ② volumen — 50+ ads **entre los sobrevivientes** de un solo jugador sobre la misma oferta, en el país cazado; ③ duplicación — mismo creativo repetido 10+ veces **entre los sobrevivientes** (repetirlo en el churn de hoy no cuenta); ④ hueco de arbitraje — sin equivalente fuerte en un mercado destino prioritario. **4/4 = candidata A** (examen aprobado, copiala); 3 = candidata B; ≤2 = observar, no entrar todavía.
 
 Recordatorio: el whale valida la **OFERTA**, no te salva de un test sucio. Landing degradada, pixel ciego o un solo conjunto queman igual — cuando lances, armá el test en serio.
 
-## Salida `bandeja` (programa automatizado) — resumen
+## En la nube (modo bandeja) ☁️
 
-La sesión **no habla**: escribe. Detalle completo en `referencias/modos-y-bandeja.md`.
-1. Antes de empezar lee `cazas/cola.md`, `cazas/descartados.md` y `cazas/bandeja.md` del cerebro.
-2. Informe completo en `RAW/cazas-auto/YYYY-MM-DD-<sesión>-<modo>-<nodo>.md` (con la sección **Cobertura**).
-3. Una fila por candidato que pasó el gate en `cazas/bandeja.md`, etiquetada `sin-revisar`. **Nunca** con veredicto DESCARTAR: eso lo dice Franco.
-4. Actualiza el nodo en la cola (estado, cobertura, bitácora) y agrega trampas nuevas.
-5. Una línea en `log.md`.
-6. **Nunca**: crea páginas de producto, escribe 🔴 en `descartados.md`, toca `index.md`, ni contacta vendedores.
+Esta misma skill la leen las cinco rutinas de `benexxus/cazas-nube`. Ahí:
+- **En lo técnico manda `cazas/nube/NUBE.md`** (git, sin navegador, embudo de dos etapas, Firecrawl
+  en vez del navegador para la landing y la marca personal, horarios). **En criterio manda
+  `cazas/nube/CEREBRO.md`**, que es la copia de esta skill y del cerebro.
+- La salida no es el chat sino la **tarjeta en `cazas/bandeja.md`**, con el formato de
+  `referencias/modos-y-bandeja.md` §5. **Una tarjeta por cada página que pasa**, sin tope.
+- Lo que la nube no puede cerrar (tope de 50 que no baja, posible relanzamiento, landing que no
+  abrió) va a «🔎 Para re-contar en la PC» y se cierra acá con el re-conteo de arriba.
+- Una rutina **nunca** da veredicto DESCARTAR, escribe 🔴 en `descartados.md`, crea fichas de
+  producto ni contacta vendedores: eso lo decide Carlos.

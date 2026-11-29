@@ -42,7 +42,7 @@ los nichos que emergen.
 | neurokids | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | recetarios | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | actividades-para-adulto-mayor | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
-| religioso | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
+| religioso | — | todas | `virgen` | — | **Exclusión levantada por Carlos el 2026-11-29**: se caza como cualquier nicho (antes excluido desde la instalación) |
 | manualidades | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | profesiones | — | todas | profundo | cerebro: 13 fichas, 7 mercados (importado 2026-11-20) | modo C: operadores de material listo, exámenes y oficios (§Operadores) |
 | profesiones/material-de-clase-listo | profesiones | todas | profundo | validado 🇧🇷 🇺🇸 🇮🇹 en el cerebro | C; B solo en mercados sin barrer (🇨🇦 🇦🇺 Este) |
