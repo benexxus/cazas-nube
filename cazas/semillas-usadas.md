@@ -595,3 +595,43 @@ nunca se reescribe.
 | 2026-11-29 | EN (dom 01:10) | molde × tema | self employed taxes | self employed taxes (US GB CA AU) | Pie Tax App 39 (app, no infoproducto) | — |
 | 2026-11-29 | EN (dom 01:10) | molde × tema | CNA practice questions | CNA practice questions (US GB CA AU) | Career Path USA ~22 (solo con ALL, apagado) | — |
 | 2026-11-29 | EN (dom 01:10) | molde × tema | ASVAB mind maps | ASVAB mind maps (US GB CA AU) | cero (ACTIVE 0 y ALL 0) | — |
+| 2026-11-29 | BR (dom 01:35) | huella | pdf completo | pdf completo (BR) | ninguna con 10+ | — |
+| 2026-11-29 | BR (dom 01:35) | huella | apostila pdf | apostila pdf (BR) | Postú Sistema 12 [no verificada] | — |
+| 2026-11-29 | BR (dom 01:35) | huella | resumo visual | resumo visual (BR) | ninguna con 10+ | — |
+| 2026-11-29 | BR (dom 01:35) | huella | e-book completo | e-book completo (BR) | ninguna con 10+ | — |
+| 2026-11-29 | BR (dom 01:35) | huella | passo a passo | passo a passo (BR) | clínicas (no infoproducto) | — |
+| 2026-11-29 | BR (dom 01:35) | huella | curso gravado | curso gravado (BR) | Maximus Tecidos Finos ~29 [no verificada, cursos] | — |
+| 2026-11-29 | BR (dom 01:35) | huella | minicurso | minicurso (BR) | Maximus ~34, O Velho Livreiro 11 [cursos] | — |
+| 2026-11-29 | BR (dom 01:35) | huella | acesso vitalício | acesso vitalício (BR) | ninguna con 10+ | — |
+| 2026-11-29 | BR (dom 01:35) | huella | receba no e-mail | receba no e-mail (BR) | novelas (Romance Novel 20) | — |
+| 2026-11-29 | BR (dom 01:35) | huella | fichas para imprimir | fichas para imprimir (BR) | ninguna con 10+ | — |
+| 2026-11-29 | BR (dom 01:35) | huella | templates canva | templates canva (BR) | Goplicli 37 [tienda, no verificada] | — |
+| 2026-11-29 | BR (dom 01:35) | huella | numa página | numa página (BR) | DramaRush 12 (dramas) | — |
+| 2026-11-29 | BR (dom 01:35) | huella | R$ 37 | R$ 37 (BR) | varejo | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | resumos jurisprudência | resumos jurisprudência (BR) | LS Concursos/Aprovação PGE (cursos, no infoproducto) | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | precificação confeitaria | precificação confeitaria (BR) | ninguna con 10+ (cursos y apps) | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | apostila adestramento | apostila adestramento (BR) | cero útil (1 ad 2025) | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | mapas mentais anatomia | mapas mentais anatomia (BR) | Notion Estudos 10 [pasa, ya tarjeta]; Paulo Monteiro 10 [vigilancia] | `educacion-fisica-mapas` |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | treino 12 semanas | treino 12 semanas (BR) | WalkFit 25 (app) [gate: app] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | guia pensão INSS | guia pensão INSS (BR) | ninguna con 10+ | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | planilha controle estoque | planilha controle estoque (BR) | software de gestión, no infoproducto | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | apostila pedreiro | apostila pedreiro (BR) | Inspiração Construtiva 21 [<4]; Dicas de Obra 17 [<4] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | resumos técnico enfermagem | resumos técnico enfermagem (BR) | Maria Clara 45 [0 sobrev., tanda nueva] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | modelos petição | modelos petição (BR) | ninguna con 10+ (marketing jurídico) | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | apostila NR-10 | apostila NR-10 (BR) | ninguna con 10+ | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | apostila soldador | apostila soldador (BR) | dramas coreanos (no infoproducto) | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | xadrez aberturas | xadrez aberturas (BR) | GM Evandro Barbosa 29 [no verificada, curso/persona] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | cifras violão iniciantes | cifras violão iniciantes (BR) | Nicolle 37 [no verificada] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | mapas mentais farmácia | mapas mentais farmácia (BR) | Farmácia Mapeada 10 (Estudia Sencillo, ya conocido) | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | guia gestante | guia gestante (BR) | rafagarciafisio 16 [no verificada, probable marca personal] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | manual apicultura | manual apicultura (BR) | Manual do Campo 7 (ya en cola) | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | guia piscicultura tilápia | guia piscicultura tilápia (BR) | cero (ACTIVE 0, ALL 1) | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | prompts ChatGPT advogados | prompts ChatGPT advogados (BR) | Maria Santos 10 [no verificada] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | apostila excel avançado | apostila excel avançado (BR) | Power BI Expert 10, Expert Cursos 10 [cursos] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | guia imposto de renda | guia imposto de renda (BR) | ninguna con 10+ | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | kit inventário herança | kit inventário herança (BR) | cero (ACTIVE 0 y ALL 0) | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | scripts de vendas | scripts de vendas (BR) | Conrado Adolpho 15 [persona] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | modelos de contrato prontos | modelos de contrato prontos (BR) | Kit Contrato Pronto 17 [0 sobrev., tanda nueva] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | apostila injeção eletrônica | apostila injeção eletrônica (BR) | Fernanda Alves 29 [WhatsApp] | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | guia primeiros socorros | guia primeiros socorros (BR) | ninguna con 10+ | — |
+| 2026-11-29 | BR (dom 01:35) | molde × tema | planilha orçamento reforma | planilha orçamento reforma (BR) | ninguna con 10+ | — |
