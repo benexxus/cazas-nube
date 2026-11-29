@@ -555,3 +555,43 @@ nunca se reescribe.
 | 2026-11-28 | ESTE (sáb 06:05) | molde × tema | méhészet útmutató | méhészet útmutató (HU) | cero activo (ALL 10) | — |
 | 2026-11-28 | ESTE (sáb 06:05) | molde × tema | 12 hetes terv | 12 hetes terv (HU) | SikerMag 23 (neurokids) · Gymtone 20 | — |
 | 2026-11-28 | ESTE (sáb 06:05) | molde × tema | számlasablon | számlasablon (HU) | cero (también con ALL) | — |
+| 2026-11-29 | EN (dom 01:10) | huella | just $19 | just $19 (US GB CA AU) | XMAS MEGA 16 · Hematix 14 (físicos) [gate: físico] | — |
+| 2026-11-29 | EN (dom 01:10) | huella | only $37 | only $37 (US GB CA AU) | Romance Novel 10+ (novela, no infoproducto) | — |
+| 2026-11-29 | EN (dom 01:10) | huella | £12 today | £12 today (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | $19 AUD | $19 AUD (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | $19 CAD | $19 CAD (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | spreadsheet template | spreadsheet template (US GB CA AU) | Infograpia 40 [<4] (tanda del 26-nov) | — |
+| 2026-11-29 | EN (dom 01:10) | huella | payhip | payhip (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | printable planner | printable planner (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | stan store | stan store (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | systeme io | systeme io (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | starter kit | starter kit (US GB CA AU) | UpWellness Shop 20+ (cannabis, físico) | — |
+| 2026-11-29 | EN (dom 01:10) | huella | toolkit pdf | toolkit pdf (US GB CA AU) | Business Explained 7-9 · Download Studio 8 (operadores conocidos) | — |
+| 2026-11-29 | EN (dom 01:10) | huella | instant access | instant access (US GB CA AU) | Jenny's Cookie Book ~20 (recetario, excluido) | — |
+| 2026-11-29 | EN (dom 01:10) | huella | emailed instantly | emailed instantly (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | gumroad | gumroad (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | etsy digital | etsy digital (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | video course | video course (US GB CA AU) | Twisted Love 15+ (serie corta) | — |
+| 2026-11-29 | EN (dom 01:10) | huella | 30-day plan | 30-day plan (US GB CA AU) | Military Calisthenics HQ 8+ (físico) | — |
+| 2026-11-29 | EN (dom 01:10) | huella | printable journal | printable journal (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | only $7 | only $7 (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | only $9 | only $9 (US GB CA AU) | Romance Novel 6 | — |
+| 2026-11-29 | EN (dom 01:10) | huella | just $17 | just $17 (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | $27 today | $27 today (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | £9 today | £9 today (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | huella | £17 only | £17 only (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | backyard chickens in pictures | backyard chickens in pictures (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | homesteading mind maps | homesteading mind maps (US GB CA AU) | cero activo (ALL 0) | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | edible plants identification | edible plants identification (US GB CA AU) | The Lost Book of Herbal Remedies ≥ 12 [gate: marca personal] | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | tree identification | tree identification (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | SQL mind maps | SQL mind maps (US GB CA AU) | cero activo (solo ALL, 5 páginas viejas) | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | Power BI templates | Power BI templates (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | ChatGPT prompts accountants | ChatGPT prompts accountants (US GB CA AU) | cero activo en CA/AU (solo ALL) | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | contractor estimate templates | contractor estimate templates (US GB CA AU) | — | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | executor kit | executor kit (US GB CA AU) | My Executor Kit AU 12 / 14 [pasa] · Afterpath US 8 / 24 [cerca] · My Estate Kit GB 17 [cazado] · The Living Trust Guide US [<4] | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | divorce kit | divorce kit (US GB CA AU) | short-dramas y novelas (ninguna infoproducto) | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | moving abroad kit | moving abroad kit (US GB CA AU) | short-dramas coreanos (ninguna infoproducto) | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | microblading templates | microblading templates (US GB CA AU) | cero activo en CA/AU (solo ALL) | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | self employed taxes | self employed taxes (US GB CA AU) | Pie Tax App 39 (app, no infoproducto) | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | CNA practice questions | CNA practice questions (US GB CA AU) | Career Path USA ~22 (solo con ALL, apagado) | — |
+| 2026-11-29 | EN (dom 01:10) | molde × tema | ASVAB mind maps | ASVAB mind maps (US GB CA AU) | cero (ACTIVE 0 y ALL 0) | — |
