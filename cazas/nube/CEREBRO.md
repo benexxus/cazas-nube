@@ -226,3 +226,39 @@ con un molde fuera de esta lista es **🆕 molde nuevo** y se suma acá en el pr
 
 El reparto lo cambia **solo Carlos**, mirando el tablero semanal de motores (`NUBE.md` §7, Etapa 2.6), que
 incluye una alarma si en la semana no apareció ningún molde nuevo.
+
+## 10. Fábrica de keywords — los 11 idiomas tienen lista (Carlos, 2026-11-29; PC y nube)
+
+Las 6 keywords de la fábrica que lleva cada corrida en exploración (y las «vecino» del motor 2) salen de
+`semillas.md` §5. Las arma Opus en la PC, a pedido de Carlos («armá keywords nuevas»), con Google Trends
+sembrado con un tema concreto, el calendario de exámenes y el revisor nativo. Hoy hay **365**:
+
+| Tanda | Idiomas | Keywords |
+|---|---|---|
+| 1 | EN · PT · FR · IT | 148 |
+| 2 | ES · DE · NL · RO · PL · CZ · HU | 166 |
+| Refuerzo | RO · PL · CZ · HU (el Este tiene 93 de exploración) | 51 |
+
+**Cuando armes vos una keyword** (huella, molde × tema, momento), evitá lo que el revisor sacó en la fábrica.
+Esto trae servicios, apps o productos físicos en vez de un infoproducto:
+- trámites que hace una gestoría, un contador o un abogado (altas de autónomo, impuestos, recursos,
+  prestaciones);
+- alquiler turístico, vender una casa y emigrar (inmobiliarias, agencias, ofertas de empleo);
+- genealogía (MyHeritage, Ancestry);
+- escáneres OBD, atlas de libro, hongos e instrumentos (producto físico);
+- vender en Vinted o Wallapop (la propia app);
+- tests oficiales gratis (teórico de manejo, ciudadanía, dron A1/A3);
+- «<hobby> para principiantes» (tiendas);
+- meditación y running (apps y contenido gratis);
+- cursos de oficio acreditados.
+
+**Un sufijo salva la keyword:** «modelo», «Muster», «curso … online», «preguntas», «PDF / imprimible».
+Si una keyword de §5 trae eso igual, anotala en el RAW con su veredicto y en `log-nube.md`. La próxima tanda
+de la fábrica la corrige.
+
+**Para mirar en las primeras corridas:**
+- `businessplan schrijven`
+- `edukacja domowa`
+- `szkoła rodzenia online`
+- `szakmai irányító vizsga`
+- las `oposiciones` (traen academias)

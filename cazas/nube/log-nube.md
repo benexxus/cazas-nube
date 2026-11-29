@@ -27,3 +27,4 @@
 - 2026-11-29 ES: subagentes Haiku lotes 1-3 con tabla parcial (solo kw1 / transcripción incompleta); no repetidos con Sonnet por costo; el lote 4 completo. Keywords de precio dan ruido de tiendas.
 - 2026-11-29 EU (dom): subagentes Haiku lotes DE y FR con tabla parcial (DE repetido con Sonnet, FR no); IT y NL completos. Sin fallas de Meta ni de git. Huellas PT: 0 disponibles (sumar más).
 - 2026-11-29 ESTE (dom): 2 subagentes Sonnet con tablas completas, sin reintentos; diacríticos RO/PL/CZ/HU sin problema en `search_terms`. Sin fallas de Meta ni de git. Huellas ESTE: quedan nunca usadas en RO (12), PL (12), CZ (15), HU (13).
+- 2026-11-29 (PC, Opus): fábrica de keywords completa en los 11 idiomas (365 en `semillas.md` §5; commits 61c8310, b778505 y 9ed910c). Lo que no pasa el filtro quedó en `CEREBRO.md` §10. El aviso «huellas agotadas» de EN, PT, FR, IT y ESTE queda cubierto por §5.
