@@ -136,11 +136,42 @@ construir · idiomas en mapas. Cada keyword corrida se anota con su motor; el re
 
 **Contra el encierro en un molde** (Carlos, 2026-11-29: «Quiero descubrir cosas nuevas y
 diferentes»): las **12 de exploración** nunca caen en un molde que ya ganó ni en un tema que ya es
-nodo; se reparten 4 huellas de formato · 4 molde × tema (cambiando de grupo de temas cada corrida) ·
-4 momentos de vida, y al menos 8 de las 12 nunca se usaron. **Un espejo que da cero es un hueco** para
+nodo; se reparten 6 de la fábrica de keywords · 2 huellas · 2 molde × tema · 2 momentos de vida (sin
+lista de fábrica en ese idioma: 4 · 4 · 4, cambiando de grupo de temas cada corrida), y al menos 8 de
+las 12 nunca se usaron. **Un espejo que da cero es un hueco** para
 lanzar ahí, no una búsqueda fallida. Una oferta que pasa con un molde fuera de la lista lleva
 **🆕 molde nuevo** y desde ahí alimenta los motores 1 a 3. **Total: 60 keywords nuevas por día entre
 las 5 sesiones de la nube.**
+
+### 🏭 Fábrica de keywords (en la PC, a pedido: «armá keywords nuevas»)
+
+Las 12 de exploración salen primero de una lista ya filtrada (`cazas/nube/semillas.md` §5), no del
+azar. La primera tanda se armó el 2026-11-29 para EN, PT, FR e IT. Se rehace cuando Carlos la pide o
+cuando la nube avisa «huellas agotadas en <idioma>».
+
+1. **Fuentes, en este orden:**
+   - calendario de exámenes, concursos y trámites con fecha;
+   - Google Trends (`firecrawl-trends` → `trends/related_queries`, últimos 3 meses), **sembrado con un tema o
+     molde concreto**: `apostila pdf` 🇧🇷 dio concursos con fecha, y `printable pdf` 🇺🇸 dio solo plantillas
+     gratis de temporada;
+   - profesiones reguladas por país;
+   - cruces nuevos (profesión × problema, tema × momento de vida);
+   - catálogos de operadores ganadores;
+   - vocabulario nativo.
+   Las sugerencias del buscador de Etsy no aportaron nada.
+2. **Filtro de potencial — entra con 3 de 5:**
+   - alguien paga por resolverlo;
+   - hay urgencia o fecha;
+   - se produce como PDF, guía o plantilla;
+   - no es un nicho excluido ni un molde que ya ganó;
+   - se busca en 2-3 palabras nativas.
+3. **Se cruza contra lo ya usado** (`semillas-usadas.md`, `cola.md`, `semillas.md`, `bandeja.md`,
+   `descartados.md`) y se saca lo repetido.
+4. **Cada keyword se marca** «exploración» (tema o molde nuevo) o «vecino» (exámenes y concursos con fecha
+   sobre el molde de estudio que ya ganó: van al motor 2, no a exploración).
+5. **Revisión nativa con el agente revisor-traducciones** antes de cargarla. Después, push a la nube.
+
+Costo de referencia: 16 consultas a Trends = 80 créditos de Firecrawl por tanda de 4 idiomas.
 
 > 🌍 **Los 22 son los mismos que barre la nube**, una rutina por bloque (EN · BR · ES · EU · ESTE).
 > Lo dicho arriba para 🇧🇷 🇨🇴 🇲🇽 vale igual para 🇪🇸 🇨🇱 🇵🇪 y el Este: **mucho volumen con 0

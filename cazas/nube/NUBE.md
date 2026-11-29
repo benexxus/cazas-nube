@@ -216,8 +216,10 @@ subagentes de la Etapa 1** (es el trabajo útil de §7.3).
      - **Ninguna puede caer en un molde que ya ganó** (material de estudio visual de carrera, profesión o
        examen · kit de papeles de un momento de vida · planos para construir · idiomas en mapas; lista en
        `CEREBRO.md` §9) **ni en un tema que ya es nodo** de `cazas/cola.md`.
-     - **Reparto:** 4 huellas de formato (`semillas.md` §1) · 4 molde × tema (§2 × §3), con un **grupo de temas
-       de §3 distinto al de tu corrida anterior** · 4 momentos de vida (§4) u otros cruces nuevos (§3 × §4).
+     - **Reparto:** si tu idioma tiene lista en la **fábrica de keywords** (`semillas.md` §5): 6 de la fábrica ·
+       2 huellas (§1) · 2 molde × tema (§2 × §3) · 2 momentos (§4). Si no tiene: 4 huellas · 4 molde × tema
+       (con un **grupo de temas de §3 distinto al de tu corrida anterior**) · 4 momentos de vida u otros cruces
+       nuevos (§3 × §4).
      - **Al menos 8 de las 12 nunca usadas.** Si no alcanzan, armá combinaciones nuevas de §2 × §3 o §3 × §4 que
        no aparezcan en `semillas-usadas.md` (grep) y anotá «huellas casi agotadas en <idioma>» en `log-nube.md`.
    - **El espejo que da cero es un hueco, no una búsqueda fallida:** va a «Señales del día» como «hueco:

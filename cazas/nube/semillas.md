@@ -19,12 +19,15 @@ en `cazas/semillas-usadas.md`, para no repetir.
      ese tipo. Al repetirla, mirá sobre todo las páginas que no salieron la vez anterior.
    - **Última vez hace menos de 7 días** → saltala.
 2. Desde el 2026-11-29 este archivo alimenta sobre todo el **motor 5, exploración: 12 keywords por corrida** (60 por día entre las 5 sesiones; reparto 4 huellas · 4 molde × tema · 4 momentos, fuera de los moldes que ya ganaron) (`NUBE.md` §7, Etapa 1), más los temas que usan los motores 2 (tema vecino, §3-4) y 1 (espejo). Si un motor no tiene materia prima, sus keywords salen de acá. Las 12 de exploración se eligen así, en el idioma nativo de tu mercado (lo de abajo era el reparto de las 20 semillas de antes; hoy se aplica en proporción):
-   - **12 huellas de formato** (§1, la lista de tu idioma), en orden: primero las nunca usadas, después
-     las de 7+ días, la más vieja primero.
-   - **8 combinaciones** de §2 × §3 (molde × tema) o de §4 (momentos de vida), con la misma regla. Un tema
-     que ya es nodo en `cazas/cola.md` no cuenta como semilla: saltalo.
-   - En las sesiones de varios idiomas (EU: IT, FR, DE, PT, NL; ESTE: RO, PL, CZ, HU), repartí las 20 parejo
-     entre los idiomas: unas 3 huellas y 2 combinaciones por idioma.
+   - **Si tu idioma tiene lista en §5 (fábrica de keywords): 6 de §5** marcadas «exploración», nunca usadas
+     primero · **2 huellas** de §1 · **2 molde × tema** (§2 × §3) · **2 momentos** (§4).
+   - **Si tu idioma no tiene lista en §5: 4 huellas · 4 molde × tema · 4 momentos.**
+   - En todos los casos, primero las nunca usadas, después las de 7+ días, la más vieja primero. Un tema que
+     ya es nodo en `cazas/cola.md` o que cae en un molde que ya ganó no cuenta: saltalo.
+   - **Las de §5 marcadas «vecino»** (exámenes y concursos con fecha) son materia prima del **motor 2**: van
+     antes que los temas de §3.
+   - En las sesiones de varios idiomas (EU: IT, FR, DE, PT, NL; ESTE: RO, PL, CZ, HU), repartí las 12 parejo
+     entre los idiomas.
    - Si ya no quedan huellas nunca usadas de tu idioma, anotá «huellas nuevas agotadas en <idioma>» en
      `cazas/nube/log-nube.md` (una sola vez), para que Carlos pida sumar más.
 3. Cada semilla se busca como **par de palabras nativas** (el buscador hace AND por palabra). Una
@@ -267,3 +270,32 @@ baby shower · graduación · cambio de carrera · volver a estudiar de adulto �
 salir del ejército y los beneficios de veterano 🇺🇸 · pedir ayuda financiera para la universidad (FAFSA 🇺🇸) ·
 comprar el primer auto · emigrar con hijos · tratamiento de fertilidad (organización y gastos, no tratamiento) ·
 pérdida de una mascota · quiebra · desalojo · nido vacío.
+
+## 5. Fábrica de keywords (filtradas por potencial)
+
+Tanda del **2026-11-29** (pedido de Carlos: «Quiero descubrir cosas nuevas y diferentes»). Salieron de Google Trends
+sembrado con temas concretos (búsquedas en alza de los últimos 3 meses), del calendario de exámenes y concursos con
+fecha, de profesiones reguladas y de cruces nuevos. Cada una pasó el **filtro de potencial** (3 de 5: alguien paga ·
+urgencia o fecha · se produce en PDF · no es excluido ni molde ganado · 2-3 palabras nativas), se cruzó contra lo ya
+usado y la revisó el agente revisor-traducciones (38 correcciones, 11 sacadas). **Van tal cual, sin agregarles
+palabras.** «Exploración» = motor 5; «vecino» = motor 2 (estudio para exámenes con fecha, el molde que ya ganó).
+
+**Inglés (EN: US, GB, CA, AU)**
+- *exploración* (28): `furnace error codes` · `hvac fault codes` · `washer error codes` · `appliance error codes` · `boiler fault codes` · `heat pump troubleshooting` · `dbt skills workbook` · `anger management workbook` · `adhd planner` · `risk assessment templates` · `method statement template` · `contractor invoice templates` · `landlord inspection checklist` · `haccp templates` · `daycare forms` · `cleaning business templates` · `lawn care business plan` · `notary signing agent` · `truck dispatcher course` · `genealogy research guide` · `car maintenance log` · `rv maintenance checklist` · `boat maintenance log` · `homeschool curriculum` · `grant writing templates` · `visa interview questions` · `food truck business plan` · `airbnb host guidebook`
+- *vecino* (10): `medical assistant exam` · `phlebotomy exam` · `pharmacy technician exam` · `rbt exam` · `emt exam` · `med surg certification` · `pmp exam` · `gcse revision` · `macbeth revision` · `health social care revision`
+
+**Portugués (BR y PT; las marcadas 🇵🇹 solo en Portugal)**
+- *exploración* (29): `códigos de erro ar condicionado` · `apostila de refrigeração` · `planilha controle financeiro` · `modelos segurança do trabalho` · `modelos de laudo` · `petições prontas` · `procedimento operacional padrão` · `manual de boas práticas` · `checklist de obra` · `planilha orçamento obra` · `diagnóstico automotivo` · `dinâmicas de grupo` · `declarar imposto de renda` · `cidadania portuguesa` · `morar em Portugal` · `planilha controle de estoque` · `aluguel por temporada` · `vender na Shopee` · `nota fiscal MEI` · `modelos de procuração` · `adestramento de cães` · `instalador solar` · `abrir delivery` · `manual do síndico` · 🇵🇹 `folha de cálculo finanças` · 🇵🇹 `segurança no trabalho` · 🇵🇹 `controlo de stock` · 🇵🇹 `alojamento local` · 🇵🇹 `treino de cães`
+- *vecino* (12): `concurso IBGE` · `concurso PRF` · `concurso Petrobras` · `concurso Câmara` · `oficial de justiça` · `concurso Detran` · `segurança do trabalho concurso` · `exame nacional português` · `exame nacional matemática` · `exame de código` · `concurso Banco do Brasil` · `concurso Correios`
+
+**Francés (EU: FR, BE, CH)**
+- *exploración* (25): `codes erreur pompe à chaleur` · `modèle fiche de paie` · `lettres types` · `modèle facture artisan` · `modèle devis artisan` · `document unique DUERP` · `plan de maîtrise sanitaire` · `guide auto-entrepreneur` · `agrément assistante maternelle` · `carnet d'entretien` · `exercices TCC` · `gestion de la colère` · `parentalité positive` · `scripts de vente` · `script prospection téléphonique` · `immigrer au Canada` · `codes erreur lave-linge` · `codes défaut voiture` · `business plan modèle` · `règlement intérieur modèle` · `dossier de subvention` · `ouvrir micro-crèche` · `ouvrir un food truck` · `recherche généalogique` · `vendre sur Vinted`
+- *vecino* (10): `concours attaché territorial` · `concours ATSEM` · `concours finances publiques` · `concours gendarmerie` · `police municipale concours` · `concours adjoint administratif` · `concours douanes` · `examen VTC` · `concours aide-soignant` · `code de la route`
+
+**Italiano (EU: IT, CH)**
+- *exploración* (23): `codici errore caldaia` · `codici errore lavatrice` · `codici errore condizionatore` · `documento valutazione rischi` · `manuale HACCP` · `fac simile lettere` · `contratti fac simile` · `modello preventivo lavori` · `guida regime forfettario` · `guida 730 precompilato` · `cittadinanza italiana` · `ricerca antenati` · `gestione della rabbia` · `terapia cognitivo comportamentale` · `educazione cinofila` · `script di vendita` · `codici errore auto` · `business plan esempio` · `modulistica condominio` · `aprire un B&B` · `guida affitti brevi` · `vendere su Vinted` · `guida ISEE`
+- *vecino* (11): `concorso INPS` · `concorso Agenzia Entrate` · `concorso carabinieri` · `concorso polizia penitenziaria` · `concorso vigili del fuoco` · `concorso RIPAM` · `concorso scuola` · `esame avvocato` · `concorso infermieri` · `concorso OSS` · `corso amministratore condominio`
+
+> En Brasil, «planilha» y «apostila» son las palabras del material digital; en Portugal, «folha de cálculo». Si una
+> keyword da cero, probá la variante sin tilde y anotalo en `log-nube.md`. «concorso infermieri» reemplaza al «esame di
+> stato», que el revisor marcó para verificar.
