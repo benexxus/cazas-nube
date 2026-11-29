@@ -1,6 +1,6 @@
 ---
 name: cazar
-description: Busca productos winner en Facebook Ads Library en nueve mercados (🇺🇸 🇬🇧 🇮🇹 🇫🇷 🇩🇪 🇵🇹 🇧🇷 🇨🇴 🇲🇽) y te trae los mejores anunciantes (10+ ads de una misma oferta que llevan 7+ días corriendo en el país cazado). Usar cuando el usuario dice "cazar", "buscar winner", "buscar whales", "analizar nicho" o "espiar ads".
+description: Busca productos winner en Facebook Ads Library en 22 mercados (🇺🇸 🇬🇧 🇨🇦 🇦🇺 · 🇧🇷 · 🇨🇴 🇲🇽 🇪🇸 🇨🇱 🇵🇪 · 🇮🇹 🇫🇷 🇩🇪 🇵🇹 🇦🇹 🇨🇭 🇳🇱 🇧🇪 · 🇷🇴 🇵🇱 🇨🇿 🇭🇺) y te trae los mejores anunciantes (10+ ads de una misma oferta que llevan 7+ días corriendo en el país cazado). Usar cuando el usuario dice "cazar", "buscar winner", "buscar whales", "analizar nicho" o "espiar ads".
 ---
 
 # Cazar winners en Ads Library
@@ -9,7 +9,11 @@ Skill autónoma. El argumento es el **nicho o keyword** a investigar (ej: "recet
 
 ## Qué hace por defecto
 
-1. **Barre nueve mercados: 🇺🇸 🇬🇧 🇮🇹 🇫🇷 🇩🇪 🇵🇹 + 🇧🇷 🇨🇴 🇲🇽**, en inglés, italiano, francés, alemán, portugués y **español**.
+1. **Barre 22 mercados, los mismos que la nube** (Carlos, 2026-11-29), en cinco bloques:
+   **EN** 🇺🇸🇬🇧🇨🇦🇦🇺 · **BR** 🇧🇷 · **ES** 🇨🇴🇲🇽🇪🇸🇨🇱🇵🇪 · **EU** 🇮🇹🇫🇷🇩🇪🇵🇹🇦🇹🇨🇭🇳🇱🇧🇪 ·
+   **ESTE** 🇷🇴🇵🇱🇨🇿🇭🇺. Idiomas: inglés, portugués, español, italiano, francés, alemán,
+   neerlandés, rumano, polaco, checo y húngaro. Si Carlos pide un bloque o un país, se barre
+   solo eso.
 
 > 📌 **Cambio del 2026-11-15, decidido por Carlos: *«Quiero agregar Brasil, Colombia y
 > México.»*** Esto **levanta la exclusión del mercado hispano** que la skill traía desde el
@@ -41,8 +45,8 @@ nicho.
 
 > 🔁 **Esta skill es la misma en la PC y en la nube** (`benexxus/cazas-nube`, `skills/cazar/SKILL.md`).
 > Se sincronizó el 2026-11-29 a pedido de Carlos. Si cambia un parámetro, cambia en los dos
-> lados y en `cazas/nube/CEREBRO.md`. La única diferencia que queda son los **mercados**
-> (ver §Paso 1).
+> lados y en `cazas/nube/CEREBRO.md`. Desde el mismo día barren también **los mismos 22
+> mercados**.
 
 ## Requisito ⚠️
 
@@ -52,19 +56,29 @@ Usa la herramienta **`ads_library_search` del conector oficial de Meta** (el de 
 
 También se usa el **navegador (Browser MCP o Chrome MCP)** para el Paso 3 · Filtro B: entrar al embudo de cada candidato y verificar que sea una VSL/TSL/checkout real. Sin navegador no se puede cerrar la verificación de embudo → avisar y no dar candidatos por válidos.
 
-## Paso 1 — Barrido en mercados NO hispanos
+## Paso 1 — Barrido en los 22 mercados
 
-⚠️ La tool **solo permite INCLUIR países, no excluirlos** (no existe "todos menos español"). Por eso el mercado hispano se evita con dos palancas: (a) keywords SOLO en idiomas no españoles y (b) whitelist de países destino no hispanos.
+⚠️ La tool **solo permite INCLUIR países, no excluirlos**. El mercado se elige con dos palancas: (a) keywords en el idioma de cada mercado y (b) la lista de países del bloque.
 
 Llamar a `ads_library_search` con:
-- `search_terms`: **una** keyword o frase por llamada (es el texto del creativo). Para probar N variaciones → N llamadas. Correr 3-5 variaciones del nicho por idioma: **inglés + italiano/francés/alemán + portugués (🇧🇷 🇵🇹) + español (🇨🇴 🇲🇽)**.
-- `countries`: la **whitelist de nueve mercados** → `["US", "GB", "IT", "FR", "DE", "PT", "BR", "CO", "MX"]` (correr por país o en tandas). Omitir `countries` solo para un barrido global.
+- `search_terms`: **una** keyword o frase por llamada (es el texto del creativo). Para probar N variaciones → N llamadas. Correr 3-5 variaciones del nicho **por idioma**.
+- `countries`: **un país por llamada, solo los países del idioma de esa keyword** (nunca una keyword italiana en Alemania):
+
+| Bloque | Idioma → países |
+|---|---|
+| EN | inglés → `US` `GB` `CA` `AU` |
+| BR | portugués → `BR` |
+| ES | español → `CO` `MX` `ES` `CL` `PE` |
+| EU | italiano → `IT` `CH` · francés → `FR` `BE` `CH` · alemán → `DE` `AT` `CH` · portugués → `PT` · neerlandés → `NL` `BE` |
+| ESTE | rumano → `RO` · polaco → `PL` · checo → `CZ` · húngaro → `HU` |
+
+  En 🇨🇭 y 🇧🇪 conviven idiomas: leer el idioma de cada creativo y contar la oferta en el idioma en que se vende. Omitir `countries` solo para un barrido global.
 
 > 🌎 **🇧🇷 🇨🇴 🇲🇽 entran al barrido — decisión de Carlos, 2026-11-15.** Revierte la salida de
 > 🇧🇷 del 14-nov y suma los dos mercados hispanos grandes. **Idiomas: portugués para 🇧🇷,
 > español para 🇨🇴 y 🇲🇽.**
 >
-> ### ⚠️ Cómo se leen estos tres, que no es como los otros seis
+> ### ⚠️ Cómo se leen Latam y el Este, que no es como el bloque inglés ni Europa occidental
 >
 > **El CPM es mucho más bajo, así que todos pueden testear y la Library se llena de
 > testers.** Es normal que el volumen de anunciantes sea **3-10×** el de 🇺🇸 o 🇩🇪 sobre el
@@ -95,13 +109,11 @@ Llamar a `ads_library_search` con:
 - `limit`: hasta 50.
 - `advertiser_request`: el pedido del usuario con sus palabras (ej: "cazá recetas keto").
 
-> 🌍 **Mercados: la PC y la nube no barren la misma lista (pendiente de que Carlos decida).**
-> La caza local barre los **9** de arriba. La nube barre **22**, repartidos en cinco rutinas:
-> EN 🇺🇸🇬🇧🇨🇦🇦🇺 · BR 🇧🇷 · ES 🇨🇴🇲🇽🇪🇸🇨🇱🇵🇪 · EU 🇮🇹🇫🇷🇩🇪🇵🇹🇦🇹🇨🇭🇳🇱🇧🇪 · ESTE 🇷🇴🇵🇱🇨🇿🇭🇺. En la PC,
-> cualquiera de esos 13 extra se barre **si Carlos lo pide**, con la misma vara. En los países
-> con varios idiomas, **cada keyword va solo a los países de su idioma**: italiano → IT, CH ·
-> francés → FR, BE, CH · alemán → DE, AT, CH · neerlandés → NL, BE · rumano → RO · polaco → PL ·
-> checo → CZ · húngaro → HU.
+> 🌍 **Los 22 son los mismos que barre la nube**, una rutina por bloque (EN · BR · ES · EU · ESTE).
+> Lo dicho arriba para 🇧🇷 🇨🇴 🇲🇽 vale igual para 🇪🇸 🇨🇱 🇵🇪 y el Este: **mucho volumen con 0
+> sobrevivientes es timing, no demanda**, y pesan más los Filtros A y B. El rumano comparte raíces
+> con IT/ES/PT y trae creativos de esos mercados. Precios en lei, złoty, coronas y forint (o EUR):
+> la moneda no dice el país del operador.
 
 Generar keywords por 5 ejes (**en el idioma nativo del mercado, nunca traducidas palabra por palabra del inglés**): **formato** (ebook, guia, template, kit, método, protocolo...), **disparadores de compra impulsiva**, **footprints técnicos**, **keywords del nicho traducidas al idioma destino** y **footprints de formato PDF** (ver abajo).
 
@@ -146,7 +158,7 @@ lessons`, `masterclass`, `coaching`, `membership` o `subscription`, el nicho est
 en formato que no es el nuestro → eso **no es un fracaso, es un hueco de formato**
 (ver Paso 4).
 
-**El español ya NO se descarta** (cambio del 2026-11-15, ver §1). Un creativo en español cuenta igual que cualquier otro **si cayó en un barrido de 🇨🇴 o 🇲🇽**. Lo que sí se sigue descartando es el creativo en español que aparece en un barrido de 🇺🇸 🇬🇧 🇮🇹 🇫🇷 🇩🇪 🇵🇹: ahí es ruido de segmentación, no el mercado que estás midiendo.
+**El español ya NO se descarta** (cambio del 2026-11-15, ver §1). Un creativo en español cuenta igual que cualquier otro **si cayó en un barrido del bloque hispano** (🇨🇴 🇲🇽 🇪🇸 🇨🇱 🇵🇪). La regla general: **un creativo cuenta solo en un país de su idioma**. El que aparece en un barrido de otro idioma (español en 🇺🇸, rumano en 🇮🇹) es ruido de segmentación, no el mercado que estás midiendo.
 
 De cada ad la tool devuelve: texto del creativo, página, **fecha de creación** y `ad_snapshot_url` (vista visual del ad).
 
@@ -501,18 +513,15 @@ con ese hueco como diferencial, y así se entrega.
 Si encontrás un winner fuerte, chequeá si el mismo ángulo está libre en otro mercado. Repetir la búsqueda con `countries: ["<ISO-2>"]` traduciendo el término:
 - 🇧🇷 Brasil (`["BR"]`) — **la cuna de las olas low-ticket → mercado FUENTE.** Lo que se ve
   acá llega a los demás después
-- 🇨🇴 Colombia (`["CO"]`), 🇲🇽 México (`["MX"]`) — mercados hispanos grandes, entrados el
-  2026-11-15. **Sin medir todavía**: no sabemos su ancla de precio ni su nivel de saturación
-- 🇺🇸 EE.UU. (`["US"]`), 🇬🇧 Reino Unido (`["GB"]`), 🇮🇹 Italia (`["IT"]`), 🇫🇷 Francia (`["FR"]`), 🇩🇪 Alemania (`["DE"]`), 🇵🇹 Portugal (`["PT"]`)
+- 🇨🇴 🇲🇽 🇪🇸 🇨🇱 🇵🇪 — el bloque hispano
+- 🇺🇸 🇬🇧 🇨🇦 🇦🇺 — el bloque inglés
+- 🇮🇹 🇫🇷 🇩🇪 🇵🇹 🇦🇹 🇨🇭 🇳🇱 🇧🇪 — Europa occidental
+- 🇷🇴 🇵🇱 🇨🇿 🇭🇺 — el Este
 
-**Orden de prioridad de destino:** 1) inglés (US/GB), 2) Europa (IT/FR/DE), 3) Portugal,
-4) Latam (BR/CO/MX) — último por **ticket**, no por demanda: R$ 9,90-37 en 🇧🇷 contra los
-US$ 30-109 de 🇺🇸🇪🇺.
-
-> ⚠️ **Lo que falta definir para Latam:** si 🇨🇴 y 🇲🇽 son solo **fuente** (se saca el ángulo y
-> se lanza afuera) o también **destino** (se vende ahí). Hasta que Carlos lo diga, **se barren
-> y se reportan como cualquier mercado**, anotando el ticket en moneda local. El dato que lo
-> va a decidir es si el AOV con bumps aguanta el CPM.
+**Los 22 son destino y fuente** (igual que en las rutinas de la nube): se vende en cualquiera de
+ellos. **Orden de prioridad de destino:** 1) inglés (US/GB/CA/AU), 2) Europa occidental, 3) el
+Este, 4) Latam (BR y el bloque hispano). Latam va último por **ticket**, no por demanda: R$ 9,90-37
+en 🇧🇷 contra los US$ 30-109 de 🇺🇸🇪🇺. El ticket se anota siempre en moneda local.
 
 Se **modela** desde el mercado fuente (saturado, funnels maduros) y se **lanza** en un destino
 con 0-3 players débiles. Si en el destino ya aparecen testers con ads de pocos días, la ventana
