@@ -715,3 +715,23 @@ nunca se reescribe.
 | 2026-11-29 | EU (dom 02:40) | molde × tema | horta urbana | horta urbana (PT) | ninguna (solo series de video) | — |
 | 2026-11-29 | EU (dom 02:40) | molde × tema | aquário marinho | aquário marinho (PT) | ninguna | — |
 | 2026-11-29 | EU (dom 02:40) | molde × tema | códigos erro caldeira | códigos erro caldeira (PT) | ninguna (0 activos; ALL 0) | — |
+| 2026-11-29 | ESTE (dom 06:05) | espejo | wentylacja mechaniczna | wentylacja mechaniczna (PL) | Studio Facile PL 6 [vigilancia] | — |
+| 2026-11-29 | ESTE (dom 06:05) | espejo | wielcy filozofowie | wielcy filozofowie (PL) | ninguna (0 activo; ALL 1) hueco | — |
+| 2026-11-29 | ESTE (dom 06:05) | espejo | umiejętności przetrwania | umiejętności przetrwania (PL) | ninguna (novelas) | — |
+| 2026-11-29 | ESTE (dom 06:05) | vecino | ošetřovatelství přehled | ošetřovatelství přehled (CZ) | Mesa Ligera 12 inactivos [<4] | — |
+| 2026-11-29 | ESTE (dom 06:05) | vecino | anestezie ghid | anestezie ghid (RO) | ninguna | — |
+| 2026-11-29 | ESTE (dom 06:05) | vocabulario | hărți vizuale | hărți vizuale (RO) | Genius Mentor 33 [gate: físico]; Atlas Terapeutic Vizual 9 [<4] | — |
+| 2026-11-29 | ESTE (dom 06:05) | operadores | fenix books | fenix books (HU) | Fenix Library 26 (ya cazada) | — |
+| 2026-11-29 | ESTE (dom 06:05) | operadores | mentis classics | mentis classics (RO) | ninguna (0, también ALL) | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-huella | descarcare imediata | descarcare imediata (RO) | Ready Resources 10 [<4]; Edu Digital 8 | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-huella | poradnik krok po kroku | poradnik krok po kroku (PL) | Emocjonalna Równowaga ≥ 31 / 71 [pasa] | relaciones-pareja/ebook-matrimonio |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-huella | e-kniha pdf | e-kniha pdf (CZ) | Fenix Library 12 [<4]; Domácí knihovna 10 [<4] | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-huella | e-könyv pdf | e-könyv pdf (HU) | Las Habilidades de los Abuelos 11 [<4]; Raquel Ferrero 8 [<4] | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-molde | szablony umów | szablony umów (PL) | ninguna (marca personal / servicios) | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-molde | vzory smluv | vzory smluv (CZ) | ninguna (app, curso) | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-molde | szerződésminták | szerződésminták (HU) | ninguna (0 activo; ALL 9) | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-molde | modele contract | modele contract (RO) | Psiholog în Ordine 8 [vigilancia 6 / 8] | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-momento | rozwód poradnik | rozwód poradnik (PL) | Dojrzała Miłość ≥ 32 / 56 [pasa] | relaciones-pareja/ebook-matrimonio |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-momento | rodičovská dovolená | rodičovská dovolená (CZ) | ninguna (mentoría) | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-momento | költözés checklist | költözés checklist (HU) | ninguna (0 activo; ALL 1) | — |
+| 2026-11-29 | ESTE (dom 06:05) | exploración-momento | adopție ghid | adopție ghid (RO) | ninguna (0 activo; ALL 14 inactivos) | — |

@@ -26,3 +26,4 @@
 
 - 2026-11-29 ES: subagentes Haiku lotes 1-3 con tabla parcial (solo kw1 / transcripción incompleta); no repetidos con Sonnet por costo; el lote 4 completo. Keywords de precio dan ruido de tiendas.
 - 2026-11-29 EU (dom): subagentes Haiku lotes DE y FR con tabla parcial (DE repetido con Sonnet, FR no); IT y NL completos. Sin fallas de Meta ni de git. Huellas PT: 0 disponibles (sumar más).
+- 2026-11-29 ESTE (dom): 2 subagentes Sonnet con tablas completas, sin reintentos; diacríticos RO/PL/CZ/HU sin problema en `search_terms`. Sin fallas de Meta ni de git. Huellas ESTE: quedan nunca usadas en RO (12), PL (12), CZ (15), HU (13).
