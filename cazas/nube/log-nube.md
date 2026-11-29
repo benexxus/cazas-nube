@@ -25,3 +25,4 @@
 - 2026-11-29 BR (dom 01:35): sin fallas de Meta ni de git; los 4 lotes de Haiku devolvieron tabla completa (4-9 min; el lote 1 tardó ≈ 9 min). Los conteos «~» de Maximus Tecidos Finos son aproximados (±2). Huellas PT: 13 de 7+ d reutilizadas; quedan libres para el 12-06 las usadas hoy. Cada resultado de `page_ids` con 40-50 ads pesa ≈ 8-10 k tokens.
 
 - 2026-11-29 ES: subagentes Haiku lotes 1-3 con tabla parcial (solo kw1 / transcripción incompleta); no repetidos con Sonnet por costo; el lote 4 completo. Keywords de precio dan ruido de tiendas.
+- 2026-11-29 EU (dom): subagentes Haiku lotes DE y FR con tabla parcial (DE repetido con Sonnet, FR no); IT y NL completos. Sin fallas de Meta ni de git. Huellas PT: 0 disponibles (sumar más).

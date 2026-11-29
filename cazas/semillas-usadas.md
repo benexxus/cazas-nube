@@ -675,3 +675,43 @@ nunca se reescribe.
 | 2026-11-29 | ES (dom 02:10) | molde × tema | plantas de interior | plantas de interior (CO MX ES CL PE) | ninguna con 10+ | — |
 | 2026-11-29 | ES (dom 02:10) | molde × tema | cerrajería | cerrajería (CO MX ES CL PE) | ninguna (servicios) | — |
 | 2026-11-29 | ES (dom 02:10) | molde × tema | baby shower | baby shower (CO MX ES CL PE) | ninguna con 10+ | — |
+| 2026-11-29 | EU (dom 02:40) | huella | corso registrato | corso registrato (IT CH) | Moneysurfers 26 [no infoproducto] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | manuale illustrato | manuale illustrato (IT CH) | Kapidea 27 [<4: 0 / 27]; Info Digital [cerca 9 / 20]; Sofia Bennett (recetario, ignorada) | 2 nodos IT |
+| 2026-11-29 | EU (dom 02:40) | huella | in una pagina | in una pagina (IT CH) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | huella | ricevi via email | ricevi via email (IT CH) | Federico Picchianti 25 [no verificada]; Drone Class 12 [no] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | solo 9,90 | solo 9,90 (IT CH) | Psychic Samira 14 [no] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | 19 € | 19 € (IT CH) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | huella | formation vidéo | formation vidéo (FR BE CH) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | huella | kit numérique | kit numérique (FR BE CH) | Psy.creativetherapy 10 [<4: 0 / 10] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | en images | en images (FR BE CH) | sin tabla (lote parcial) | — |
+| 2026-11-29 | EU (dom 02:40) | huella | en une page | en une page (FR BE CH) | sin tabla (lote parcial) | — |
+| 2026-11-29 | EU (dom 02:40) | huella | reçu par email | reçu par email (FR BE CH) | sin tabla (lote parcial) | — |
+| 2026-11-29 | EU (dom 02:40) | huella | seulement 17 € | seulement 17 € (FR BE CH) | sin tabla (lote parcial) | — |
+| 2026-11-29 | EU (dom 02:40) | huella | praxis leitfaden | praxis leitfaden (DE AT CH) | Naturalistico 27 [no: certificaciones] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | lebenslanger zugriff | lebenslanger zugriff (DE AT CH) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | huella | videokurs | videokurs (DE AT CH) | Jan Bahmann 12, HappyOclock 10, Italienisch Francesca 17 [no verificadas: cursos] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | schritt für schritt | schritt für schritt (DE AT CH) | Tobias Beck 28 [no: live workshop] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | auf einer seite | auf einer seite (DE AT CH) | TapRead 11, Daniela Brandt 8 [no] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | nur 19 € | nur 19 € (DE AT CH) | Tobias Beck 28, Erja Metzler 11 [no: live] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | e-book pdf | e-book pdf (NL BE) | Zhihao Huang 10 [no: IA] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | downloadbare pdf | downloadbare pdf (NL BE) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | huella | digitale download | digitale download (NL BE) | Kleyo 24 [no: inmobiliaria] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | stap-voor-stapgids | stap-voor-stapgids (NL BE) | ninguna (0 activos; ALL) | — |
+| 2026-11-29 | EU (dom 02:40) | huella | printbare werkbladen | printbare werkbladen (NL BE) | Myera 9 [cerca 9 / 13] | — |
+| 2026-11-29 | EU (dom 02:40) | huella | kant-en-klare templates | kant-en-klare templates (NL BE) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | huella | levenslange toegang | levenslange toegang (NL BE) | Efficient Coach 14, Metronaut 9 [no verificadas: cursos] | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | caldaia errori | caldaia errori (IT CH) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | idraulico schemi | idraulico schemi (IT CH) | La Caldaia Illustrata 8 [<4: 0 / 8] | nodo IT (Rinaldi/Caldaia) |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | acquario marino | acquario marino (IT CH) | Marco Rinaldi [<4: 0 / ≥ 60, lote 11-27] | nodo IT |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | éducation canine | éducation canine (FR BE CH) | sin tabla (lote parcial) | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | codes erreur chaudière | codes erreur chaudière (FR BE CH) | ninguna (0 activos) | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | apiculture débutant | apiculture débutant (FR BE CH) | ninguna (0 activos) | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | Fehlercodes Heizung | Fehlercodes Heizung (DE AT CH) | ninguna (0 activos) | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | Imkerei Anfänger | Imkerei Anfänger (DE AT CH) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | Aquaristik Anfänger | Aquaristik Anfänger (DE AT CH) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | foutcodes cv-ketel | foutcodes cv-ketel (NL BE) | ninguna (0 activos) | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | bijenteelt beginners | bijenteelt beginners (NL BE) | ninguna (0 activos) | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | aquarium beginners | aquarium beginners (NL BE) | ninguna (productos físicos) | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | horta urbana | horta urbana (PT) | ninguna (solo series de video) | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | aquário marinho | aquário marinho (PT) | ninguna | — |
+| 2026-11-29 | EU (dom 02:40) | molde × tema | códigos erro caldeira | códigos erro caldeira (PT) | ninguna (0 activos; ALL 0) | — |

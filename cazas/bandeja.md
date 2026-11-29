@@ -520,6 +520,15 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-11-29: nada que pase la vara; se barrió corso registrato, manuale illustrato, formation vidéo, kit numérique, praxis leitfaden, videokurs, e-book pdf, digitale download, caldaia errori, acquario marino y 29 más (IT CH FR BE DE AT NL PT).
+**Señales del día EU 2026-11-29**
+- Info Digital 🇮🇹 (`567470119793271`): 9 / 20 por creación (cerca; oferta sin identificar, creativos de ECG/clínica), re-conteo 2026-12-02.
+- Myera educatief materiaal 🇳🇱🇧🇪 (`424721277401931`) «Bundel voordeel» (bundels de werkbladen): 9 / 13 NL, 8 BE (cerca), re-conteo 2026-12-02.
+- Marco Rinaldi 🇮🇹 (`1438754135979298`): 201 activos, todo creado 11-26/27 (Acquariofilia 32, Riparazione Elettrodomestici 28), 0 sobrevivientes; re-conteo 2026-12-02. Nodo nuevo.
+- Kapidea 🇮🇹 (`1520707171119936`): 27 activos creados 11-24 (elettricista, HACCP, OSS, contabilità, ECG), 0 sobrevivientes; La Caldaia Illustrata 0 / 8; Atlante Visivo Inglese 0 / 14 (creados 11-27/28); Psy.creativetherapy 🇫🇷 0 / 10: re-conteo 2026-12-02.
+- Priscila Vermont 🇫🇷 (`1083387528199008`): 5 / 18 repartidos en 4 ofertas de fiches (Bambu, Creality, réglage 3D, machine à coudre), < 4 por oferta.
+- Didactalab 🇫🇷🇧🇪 (`1263109316890203`): 0 activos (ALL FR 35, último creado 11-23): apagada.
+
 ### 🎯 160+ Cartes Visuelles de Neuroanatomie (atlas PDF 9,99 €) — Thomas Bernard 🇫🇷🇧🇪 FR·BE · `salud/neurologia-visual-estudio` · 2026-11-28 · sesión EU
 - **Qué es:** atlas de neuroanatomía para estudiantes de medicina, psicología, IFSI y kiné: 160+ cartas ilustradas, 12 módulos, cartas integradoras de repaso + 4 bonos (plan de repaso, neuroanatomía sin complicaciones, atlas visual del cerebro, guía de memorización); digital + imprimible, **9,99 €** (29,99 € tachado), pago único, garantía 7 d. La misma página corre «310 Cartes Mentales d'Informatique».
 - **Por qué es ganador:** **🇫🇷 32 / 32** (29 por entrega) con el corte `Neuroanatomie`, 3 tandas (17, 18 y 21-nov), más vieja 17-nov (11 d); 🇧🇪 ≥ 19 visibles de 50 y 26 en `ALL`; sube de la señal del 23-nov (0 / 31, todo ≤ 5 d). Misma página, **«310 Informatique» 🇧🇪 25 / 31** con corte `Informatique`, más 12 ads «SEULEMENT 9,99 €» de ≈ 74 d que entran por el término (oferta sin confirmar). Mismo molde que NEUROMAP (EN) y Mente Académica (ES).

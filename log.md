@@ -77,3 +77,5 @@
 ## [2026-11-29] caza-auto | BR lint de la cola + embudo con semillas → 0 candidatos a bandeja
 
 ## [2026-11-29] caza-auto | ES lint de la cola + embudo con semillas → 1 candidato a bandeja
+
+## [2026-11-29] caza-auto | EU lint de la cola + embudo con semillas → 0 candidatos a bandeja
