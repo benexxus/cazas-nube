@@ -81,3 +81,5 @@
 ## [2026-11-29] caza-auto | EU lint de la cola + embudo con semillas → 0 candidatos a bandeja
 
 ## [2026-11-29] caza-auto | ESTE lint de la cola + embudo 20 keywords en 5 motores → 2 candidatos a bandeja
+
+## [2026-11-30] caza-auto | EN A huella + embudo 20 keywords en 5 motores → 1 candidato a bandeja

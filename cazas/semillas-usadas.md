@@ -735,3 +735,23 @@ nunca se reescribe.
 | 2026-11-29 | ESTE (dom 06:05) | exploración-momento | rodičovská dovolená | rodičovská dovolená (CZ) | ninguna (mentoría) | — |
 | 2026-11-29 | ESTE (dom 06:05) | exploración-momento | költözés checklist | költözés checklist (HU) | ninguna (0 activo; ALL 1) | — |
 | 2026-11-29 | ESTE (dom 06:05) | exploración-momento | adopție ghid | adopție ghid (RO) | ninguna (0 activo; ALL 14 inactivos) | — |
+| 2026-11-30 | EN (lun 01:10) | espejo | nursing visual cards | nursing visual cards (US GB CA AU) | ninguna con 10+ (Nexora 240 Visual Nursing Study Sheets 12 US, < 7 d [<7 d]) | fotografia/poses-flash-cards |
+| 2026-11-30 | EN (lun 01:10) | espejo | mechanical ventilation visual | mechanical ventilation visual (US GB CA AU) | ninguna (Ryan Mitchell 2 / 5 [<4]; Studio Facile ya en bandeja) | — |
+| 2026-11-30 | EN (lun 01:10) | espejo | civil engineering mind maps | civil engineering mind maps (US GB CA AU) | ninguna (0 activo; ALL 1.800-2.400, Teacher Jessica Miller y Florencia Nuñez apagadas) | — |
+| 2026-11-30 | EN (lun 01:10) | vecino | phlebotomy exam | phlebotomy exam (US GB CA AU) | ninguna (escuelas de servicio; Smarter Guides HQ 3 [<4]) | — |
+| 2026-11-30 | EN (lun 01:10) | vecino | medical assistant exam | medical assistant exam (US GB CA AU) | ninguna (short-dramas) | — |
+| 2026-11-30 | EN (lun 01:10) | vocabulario | six volumes bonuses | six volumes bonuses (US GB CA AU) | Allsetvault ~57 [<4 por oferta] · DigitalCenter.pro ~69 [vigilancia: Biology 4] · Zonaebook.pro [ya en bandeja] | — |
+| 2026-11-30 | EN (lun 01:10) | operadores | container home blueprint | container home blueprint (US GB CA AU) | Labdigital 9-10 [<7 d; re-conteo 12-02] | — |
+| 2026-11-30 | EN (lun 01:10) | operadores | glamping site blueprint | glamping site blueprint (US GB CA AU) | Labdigital 6-10 [<7 d; re-conteo 12-02] | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-molde | furnace error codes | furnace error codes (US GB CA AU) | ninguna (James Jones HVAC Visual System 1-2 [<4]) | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-molde | adhd planner | adhd planner (US GB CA AU) | Lighter Mind 8 GB [<7 d] · Toselfwith.ly físico [gate: físico] | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-molde | risk assessment templates | risk assessment templates (US GB CA AU) | Business Explained ~37 [ya en bandeja] | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-molde | landlord inspection checklist | landlord inspection checklist (US GB CA AU) | ninguna (1 ad por página; servicios) | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-molde | haccp templates | haccp templates (US GB CA AU) | ninguna (GB y AU 0 activo; ALL 21 y 1) | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-molde | dbt skills workbook | dbt skills workbook (US GB CA AU) | My Nerdy Teacher 28 [pasa] | salud-mental/dbt-kids-workbook |
+| 2026-11-30 | EN (lun 01:10) | exploración-huella | printable pdf | printable pdf (US GB CA AU) | ninguna con 10+ (Granoce 8 CA [<7 d, arbitraje]) | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-huella | lifetime access | lifetime access (US GB CA AU) | Content Creator.com ~21 AU [gate: curso en video] | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-molde | pressure washing pricing guide | pressure washing pricing guide (US GB CA AU) | ninguna (By Made Simple 2 [<4]) | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-molde | dental office scripts | dental office scripts (US GB CA AU) | ninguna (Dental Solution 2, Stock digital 4-5 [<4]; GB AU 0 activo) | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-momento | eviction notice templates | eviction notice templates (US GB CA AU) | ninguna (0 activo en GB CA AU; ALL 2-11) | — |
+| 2026-11-30 | EN (lun 01:10) | exploración-momento | bankruptcy checklist | bankruptcy checklist (US GB CA AU) | ninguna (US 2-ad páginas; AU ALL 204 short-dramas) | — |
