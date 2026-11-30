@@ -34,3 +34,4 @@ cierra el nicho.
 | Core Exercise Solutions | `335563143296454` | dolor-y-movilidad | US | marca personal (importado del cerebro) | 🔴 | 2026-11-20 |
 | Denise Hughes | `822503157602235` | dolor-y-movilidad | US | fábrica de churn (40+ activos del mismo día, 0 sobrev.) (importado del cerebro) | 🟡 re-medible | 2026-11-20 |
 | Impulso Digital — The Home Repair Notebook | `561844597003885` | profesiones/manuales-de-oficio | MX US | la oferta murió (0/0) (importado del cerebro) | 🟡 re-medible | 2026-11-20 |
+| Decoración con Globos de Cero a Pro (Magic Hands Creations Studio) | `1355989277604026` | manualidades (decoración con globos) | todos | nicho excluido: Carlos decidió que decorar con globos es manualidades (pasaba la vara en CO 45 / 45 y ES ≥ 32) | 🔴 permanente | 2026-11-30 |
