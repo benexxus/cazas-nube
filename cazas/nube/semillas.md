@@ -90,6 +90,7 @@ Pares de palabras que delatan un infoproducto sin decir de qué tema es. El tema
 `hotmart` · `pay hotmart` · `fichas para imprimir` · `checklist completo` · `modelo pronto` ·
 `templates canva` · `manual ilustrado` · `guia ilustrado` · `numa página` · `R$ 19,90` · `R$ 27` ·
 `R$ 37` · `R$ 47` · `por apenas` · `9,90 €`
+↳ sumadas el 2026-11-30 (pedido de Carlos; salieron de la lista de la extensión EXTJUANF, cruzadas contra lo ya usado y revisadas por revisor-traducciones): `pdf ilustrado` · `material em pdf` · `planner digital` · `atlas em pdf` · `flashcards ilustrados` · 🇵🇹 `fichas ilustradas`
 
 **Italiano (EU: IT, CH)**
 `download immediato` · `pdf scaricabile` · `guida pratica` · `mappe concettuali` ·
@@ -285,7 +286,7 @@ palabras.** «Exploración» = motor 5; «vecino» = motor 2 (estudio para exám
 - *vecino* (10): `medical assistant exam` · `phlebotomy exam` · `pharmacy technician exam` · `rbt exam` · `emt exam` · `med surg certification` · `pmp exam` · `gcse revision` · `macbeth revision` · `health social care revision`
 
 **Portugués (BR y PT; las marcadas 🇵🇹 solo en Portugal)**
-- *exploración* (29): `códigos de erro ar condicionado` · `apostila de refrigeração` · `planilha controle financeiro` · `modelos segurança do trabalho` · `modelos de laudo` · `petições prontas` · `procedimento operacional padrão` · `manual de boas práticas` · `checklist de obra` · `planilha orçamento obra` · `diagnóstico automotivo` · `dinâmicas de grupo` · `declarar imposto de renda` · `cidadania portuguesa` · `morar em Portugal` · `planilha controle de estoque` · `aluguel por temporada` · `vender na Shopee` · `nota fiscal MEI` · `modelos de procuração` · `adestramento de cães` · `instalador solar` · `abrir delivery` · `manual do síndico` · 🇵🇹 `folha de cálculo finanças` · 🇵🇹 `segurança no trabalho` · 🇵🇹 `controlo de stock` · 🇵🇹 `alojamento local` · 🇵🇹 `treino de cães`
+- *exploración* (31; las dos últimas sumadas el 2026-11-30, de la lista de EXTJUANF): `códigos de erro ar condicionado` · `apostila de refrigeração` · `planilha controle financeiro` · `modelos segurança do trabalho` · `modelos de laudo` · `petições prontas` · `procedimento operacional padrão` · `manual de boas práticas` · `checklist de obra` · `planilha orçamento obra` · `diagnóstico automotivo` · `dinâmicas de grupo` · `declarar imposto de renda` · `cidadania portuguesa` · `morar em Portugal` · `planilha controle de estoque` · `aluguel por temporada` · `vender na Shopee` · `nota fiscal MEI` · `modelos de procuração` · `adestramento de cães` · `instalador solar` · `abrir delivery` · `manual do síndico` · 🇵🇹 `folha de cálculo finanças` · 🇵🇹 `segurança no trabalho` · 🇵🇹 `controlo de stock` · 🇵🇹 `alojamento local` · 🇵🇹 `treino de cães` · `materiais para psicólogos` · `devocional digital`
 - *vecino* (12): `concurso IBGE` · `concurso PRF` · `concurso Petrobras` · `concurso Câmara` · `oficial de justiça` · `concurso Detran` · `segurança do trabalho concurso` · `exame nacional português` · `exame nacional matemática` · `exame de código` · `concurso Banco do Brasil` · `concurso Correios`
 
 **Francés (EU: FR, BE, CH)**
