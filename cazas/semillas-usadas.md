@@ -815,3 +815,23 @@ nunca se reescribe.
 | 2026-11-30 | EU (lun 02:40) | exploración-molde | carnet d'entretien | carnet d'entretien (FR BE CH) | NeuroKit Clínico [pasa] | — |
 | 2026-11-30 | EU (lun 02:40) | exploración-momento | Umzug Checkliste | Umzug Checkliste (DE AT CH) | ninguna | — |
 | 2026-11-30 | EU (lun 02:40) | exploración-momento | checklist verhuizen | checklist verhuizen (NL BE) | Vyssor [<4] | — |
+| 2026-11-30 | ESTE (lun 06:10) | espejo | eBook de matrimonio (Dojrzała Miłość PL) | salvarea căsniciei (RO) | ninguna (0 activo; ALL solo editoriales) hueco | — |
+| 2026-11-30 | ESTE (lun 06:10) | espejo | eBook de matrimonio (Dojrzała Miłość PL) | záchrana manželství (CZ) | ninguna (1 ad) hueco | — |
+| 2026-11-30 | ESTE (lun 06:10) | espejo | eBook de matrimonio (Dojrzała Miłość PL) | házasság megmentése (HU) | ninguna (0 activo; ALL 0) hueco | — |
+| 2026-11-30 | ESTE (lun 06:10) | vecino | educacion-especial (Anna Majewska PL) | individuální vzdělávací plán (CZ) | ninguna (0 activo; ALL solo colegios) | — |
+| 2026-11-30 | ESTE (lun 06:10) | vecino | educacion-especial (Anna Majewska PL) | egyéni fejlesztési terv (HU) | ninguna (4 ads de centros) | — |
+| 2026-11-30 | ESTE (lun 06:10) | vocabulario | «6 PDF + bonos» (Edu Digital) | pakiet pdf bonusy (PL) | ninguna (Sofia Maren [<4], Szydełko [excluido: manualidades]) | — |
+| 2026-11-30 | ESTE (lun 06:10) | operadores | red Impultienda | impultienda příručka (CZ) | Lunara [pasa] · Digital Books [excluido: recetario] | `autoayuda-mujeres/limites-pdf` |
+| 2026-11-30 | ESTE (lun 06:10) | operadores | red Impultienda | impultienda kézikönyv (HU) | Self-Sufficient Handbook [<4] · Espacio para Crecer [<4] | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-molde | fábrica: códigos de error | coduri eroare centrală (RO) | ninguna (0 activo; ALL servicios) | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-molde | fábrica: códigos de error | kody błędów pieca (PL) | ninguna (0 / 0) | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-molde | fábrica: códigos de error | chybové kódy kotle (CZ) | ninguna (0 / 0) | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-molde | fábrica: códigos de error | kazán hibakódok (HU) | ninguna (0 activo; ALL talleres) | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-molde | fábrica: hobby | tyúktartás kezdőknek (HU) | ninguna (0 activo; ALL 1 página) | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-molde | fábrica: crianza | disciplină pozitivă (RO) | ninguna (3 ads) | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-molde | fábrica: emociones | gestionarea furiei (RO) | Părinți încrezători [<4 / nicho infantil no verificado] | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-molde | fábrica: cría | hodowla przepiórek (PL) | ninguna (0 activo; ALL criadores) | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-huella | checklista pdf | checklista pdf (PL) | ninguna con 10+ (Szkoła Jakości [<4], Printora [<4], Bernard Cavanagh [<4]) | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-huella | azonnal letölthető | azonnal letölthető (HU) | Escuela Saludable [ya cazada] | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-momento | edukacja domowa | edukacja domowa (PL) | ninguna (escuelas) | — |
+| 2026-11-30 | ESTE (lun 06:10) | exploración-momento | domácí vzdělávání | domácí vzdělávání (CZ) | ninguna (escuelas y vacantes) | — |
