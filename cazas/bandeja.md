@@ -573,6 +573,24 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit Deuil Prêt pour la Séance (78 fiches PDF, 19 €) — NeuroKit Clínico 🇧🇪🇫🇷 BE·FR · `profesiones/material-clinico-psicologos` · 2026-11-30 · sesión EU
+- **Qué es:** 78 fichas A4 en PDF para psicólogos que acompañan duelo: 9 módulos, «Carte du Deuil» (de la frase del paciente a la ficha), recorrido de 10 sesiones, adultos, niños y adolescentes + 3 bonos; **19 €** pago único (tachado 67 € + 22 € de bonos), garantía 7 d, entrega por e-mail tras el pago.
+- **Por qué es ganador:** **🇧🇪 10 / 10 y 🇫🇷 10 / 10** (un solo lote creado el 11-15, 15 d; 36 y 42 activos en la página). Misma página: «90 fiches TCC» 6 / 6 (38 d), «Kit TCC Enfants» 3, «72 fiches pour la conduite de la cure» (lote nuevo 11-26/29, 0 sobrev.) y hay una versión polaca «90 kart pracy CBT» (3 activos, 11-26): operador multi-idioma. **Piso exacto 10 y de una sola tanda**: ojo al re-conteo. Molde: fichas listas para una profesión (🟡), con tema de salud mental no cubierto en la bandeja.
+- **Qué hacer:** modelar un kit de fichas clínicas por motivo de consulta (duelo, TCC) para terapeutas, precio de impulso · destino ya cubierto: 🇫🇷 🇧🇪 · llevarlo a 🇮🇹 🇩🇪 🇵🇹 🇳🇱 y a 🇺🇸 🇬🇧 (ticket mayor) con el mismo molde «por sesión».
+- **Ads Library por país:** 🇧🇪 https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BE&view_all_page_id=883009701566343 · 🇫🇷 https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=883009701566343 · CH sin contar.
+- **Landing:** https://neurokitclinico.com/deuil/ (checkout `pay.hotmart.com/D108494836F`; sin WhatsApp, sin upsell visible; soporte `suporte@neurokitclinico.com`).
+- **Score:** observar (45+ d: 0 en el deuil; 50+: no; duplicación y arbitraje sin medir).
+- **Decisión:** —
+- Evidencia: API; cortes por `page_ids` sin tope (< 50); snapshot (anuncio 1644995704311512) y landing (partes 1 y 2) verificados con Firecrawl. Filtro A: marca «NeuroKit» sin persona en landing ni pie; por confirmar en la PC que no haya perfil detrás. ⚠ lote nuevo «72 fiches» 11-26/29 (21 ads) mayor que la cohorte del deuil: posible relanzamiento, verificar. No se contó CH ni `ALL`.
+
+**Señales del día EU 2026-11-30**
+- Atlas Asana Yoga Anatomie 🇩🇪🇦🇹🇨🇭 (`1598682583321270`) «Yoga-Anatomie für Lehrende»: 9 / 9 DE, 8 AT, 9 CH, todo creado 11-27 (3 d, 0 sobrevivientes); mismo molde que KINEA; re-conteo 2026-12-03.
+- Trío «anatomía del masaje» (Impultienda): L'anatomie du massage `1548912124965560` 🇫🇷🇧🇪🇨🇭 4, Die Anatomie der Massage `1485121418018541` 🇩🇪🇦🇹🇨🇭 4, Anatomie van massage `1466103406589331` 🇧🇪 8; creados 11-26/27, 0 sobrevivientes; re-conteo 2026-12-03. Nodo nuevo.
+- Mappe in inglese 🇮🇹 (`1431021496764903`) «+300 Mappe Mentali di Inglese» 8 activos creados 11-28; Inglese a Colpo d'Occhio 🇨🇭 (`1408639289003352`) 8 activos creados 11-26; Futuri OSS y Smarter Guides HQ 🇮🇹 5 y 5 (11-25/26): todos < 7 d, re-conteo 2026-12-03.
+- Lingua Chiara 🇮🇹🇨🇭 (ya cazada): 39 visibles (tope) en IT y 39 en CH, sin cambio.
+- Hueco: `foutcodes warmtepomp` 0 anuncios en NL y BE; `codes erreur pompe à chaleur` 0 en FR BE CH (solo 2 ads apagados de «50 fiches» inverter, Atelier Visuel); `atlas anatomia yoga` PT solo 1 ad.
+- Hueco de formato: «Gratis checklist» (Vyssor NL «Nederland verlaten», Puppywijs «Eerste Nacht Checklist») son ganchos gratis de servicio o de un PDF de 24 €: Puppywijs 0 / 2 activos.
+
 EU 2026-11-29: nada que pase la vara; se barrió corso registrato, manuale illustrato, formation vidéo, kit numérique, praxis leitfaden, videokurs, e-book pdf, digitale download, caldaia errori, acquario marino y 29 más (IT CH FR BE DE AT NL PT).
 **Señales del día EU 2026-11-29**
 - Info Digital 🇮🇹 (`567470119793271`): 9 / 20 por creación (cerca; oferta sin identificar, creativos de ECG/clínica), re-conteo 2026-12-02.

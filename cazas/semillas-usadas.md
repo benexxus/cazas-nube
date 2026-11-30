@@ -795,3 +795,23 @@ nunca se reescribe.
 | 2026-11-30 | ES (lun 02:10) | exploración-fábrica | formatos NOM-035 | formatos NOM-035 (CO MX ES CL PE) | ninguna (cero activo en CO ES CL PE) | — |
 | 2026-11-30 | ES (lun 02:10) | exploración-fábrica | preguntas entrevista visa | preguntas entrevista visa (CO MX ES CL PE) | ninguna (servicios) | — |
 | 2026-11-30 | ES (lun 02:10) | exploración-fábrica | plan de negocios | plan de negocios (CO MX ES CL PE) | Negocio en Regla (ya en bandeja) | — |
+| 2026-11-30 | EU (lun 02:40) | espejo | mapas mentais espanhol | mapas mentais espanhol (PT) | ninguna con 7+ d activa [<4] | — |
+| 2026-11-30 | EU (lun 02:40) | espejo | atlas anatomia yoga | atlas anatomia yoga (PT) | Yoga Anatomy Atlas [<4] | — |
+| 2026-11-30 | EU (lun 02:40) | espejo | yoga anatomie atlas | yoga anatomie atlas (NL BE) | Piccoli Artisti [<4]; Digital Premium [<4] | — |
+| 2026-11-30 | EU (lun 02:40) | vecino | concorso OSS | concorso OSS (IT CH) | Futuri OSS [<4]; Smarter Guides HQ [<4] | — |
+| 2026-11-30 | EU (lun 02:40) | vecino | concours ATSEM | concours ATSEM (FR BE CH) | ninguna (escuelas) | — |
+| 2026-11-30 | EU (lun 02:40) | vocabulario | mappe mentali bonus | mappe mentali bonus (IT CH) | Lingua Chiara [ya cazada]; Mappe in inglese [<4]; Inglese a Colpo d'Occhio [<4] | — |
+| 2026-11-30 | EU (lun 02:40) | operadores | impultienda anatomie | impultienda anatomie (FR BE DE AT CH) | Atlas Asana Yoga Anatomie [<4]; trío anatomía del masaje [<4] | — |
+| 2026-11-30 | EU (lun 02:40) | operadores | didactalab | didactalab (FR BE IT DE) | KINEA IT / DE, Didactalab [conocidas] | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-fábrica | codici errore caldaia | codici errore caldaia (IT CH) | ninguna | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-fábrica | documento valutazione rischi | documento valutazione rischi (IT CH) | ninguna (servicios y software) | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-fábrica | codes erreur pompe à chaleur | codes erreur pompe à chaleur (FR BE CH) | ninguna (cero activo) | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-fábrica | document unique DUERP | document unique DUERP (FR BE CH) | ninguna (consultoría) | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-fábrica | Fehlercodes Waschmaschine | Fehlercodes Waschmaschine (DE AT CH) | ninguna (físico) | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-fábrica | foutcodes warmtepomp | foutcodes warmtepomp (NL BE) | ninguna (cero activo) | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-huella | excel vorlage | excel vorlage (DE AT CH) | Equilia Swiss [conocida] | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-huella | printbare planner | printbare planner (NL BE) | Puppywijs [<4]; Maga Digital [<4] | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-molde | schede allenamento | schede allenamento (IT CH) | ninguna | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-molde | carnet d'entretien | carnet d'entretien (FR BE CH) | NeuroKit Clínico [pasa] | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-momento | Umzug Checkliste | Umzug Checkliste (DE AT CH) | ninguna | — |
+| 2026-11-30 | EU (lun 02:40) | exploración-momento | checklist verhuizen | checklist verhuizen (NL BE) | Vyssor [<4] | — |
