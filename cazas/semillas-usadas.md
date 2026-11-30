@@ -755,3 +755,23 @@ nunca se reescribe.
 | 2026-11-30 | EN (lun 01:10) | exploración-molde | dental office scripts | dental office scripts (US GB CA AU) | ninguna (Dental Solution 2, Stock digital 4-5 [<4]; GB AU 0 activo) | — |
 | 2026-11-30 | EN (lun 01:10) | exploración-momento | eviction notice templates | eviction notice templates (US GB CA AU) | ninguna (0 activo en GB CA AU; ALL 2-11) | — |
 | 2026-11-30 | EN (lun 01:10) | exploración-momento | bankruptcy checklist | bankruptcy checklist (US GB CA AU) | ninguna (US 2-ad páginas; AU ALL 204 short-dramas) | — |
+| 2026-11-30 | BR (lun 01:35) | espejo | atlas anatomia yoga | atlas anatomia yoga (BR) | KINEA Yoga Anatomie 20 / 20 [pasa] | — |
+| 2026-11-30 | BR (lun 01:35) | espejo | mapas mentais neurologia | mapas mentais neurologia (BR) | ninguna (Venci a MED 1 [<4]) | — |
+| 2026-11-30 | BR (lun 01:35) | espejo | planos de solda | planos de solda (BR) | ninguna (Jeito Certo 3 [<4]) | — |
+| 2026-11-30 | BR (lun 01:35) | vecino | reforma tributária guia | reforma tributária guia (BR) | Guia Visual da Reforma Tributária 2 / 4 [<4]; Mente Contábil 0 / 25 [<7 d]; Virada Tributária 0 / 4 [<7 d] | — |
+| 2026-11-30 | BR (lun 01:35) | vecino | IBS CBS | IBS CBS (BR) | Geração FP&A 14 [no verificada: IA/finanzas] | — |
+| 2026-11-30 | BR (lun 01:35) | vocabulario | mapas visuais bônus | mapas visuais bônus (BR) | Maria Clara 9 [ya visto]; Raiane Lopes 11 [no verificada]; Paulo Monteiro 4 [<4] | — |
+| 2026-11-30 | BR (lun 01:35) | operadores | professores matemática | professores matemática (BR) | ninguna (< 5 ads por página) | — |
+| 2026-11-30 | BR (lun 01:35) | operadores | manual visual apicultor | manual visual apicultor (BR) | Manual do Campo 7 [<7 d] | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-huella | checklist completo | checklist completo (BR) | ninguna (Viagens Mara 7 [<7 d]) | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-huella | modelo pronto | modelo pronto (BR) | ninguna (Cantinho Infantil 6 [físico: fachadas ACM]) | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-molde | códigos de erro ar condicionado | códigos de erro ar condicionado (BR) | Josué SIlvaa 17 [no verificada], Felipe Almeida 15 [no verificada] | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-molde | modelos de laudo | modelos de laudo (BR) | ninguna (Camila R 4 [<7 d]) | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-molde | petições prontas | petições prontas (BR) | Professor Leonardo Garcia 37 [curso] | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-molde | procedimento operacional padrão | procedimento operacional padrão (BR) | ninguna (Docedentista 8 [gate: WhatsApp]) | pasta-sanitaria-pops-clinicas |
+| 2026-11-30 | BR (lun 01:35) | exploración-molde | manual de boas práticas | manual de boas práticas (BR) | Ester Caiafa 16 [<7 d] | pasta-sanitaria-pops-clinicas |
+| 2026-11-30 | BR (lun 01:35) | exploración-molde | checklist de obra | checklist de obra (BR) | Manual do Campo 10 [<7 d]; Engenharia do Orçamento 8 [<7 d] | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-molde | guia de identificação plantas | guia de identificação plantas (BR) | ninguna | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-molde | planilha precificação manicure | planilha precificação manicure (BR) | cero activo (0 también con ALL) | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-momento | checklist casamento | checklist casamento (BR) | Véu & Planilha 9 / 12 [cerca] | — |
+| 2026-11-30 | BR (lun 01:35) | exploración-momento | rescisão passo a passo | rescisão passo a passo (BR) | ninguna (DRM Plus 6) | — |
