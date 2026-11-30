@@ -775,3 +775,23 @@ nunca se reescribe.
 | 2026-11-30 | BR (lun 01:35) | exploración-molde | planilha precificação manicure | planilha precificação manicure (BR) | cero activo (0 también con ALL) | — |
 | 2026-11-30 | BR (lun 01:35) | exploración-momento | checklist casamento | checklist casamento (BR) | Véu & Planilha 9 / 12 [cerca] | — |
 | 2026-11-30 | BR (lun 01:35) | exploración-momento | rescisão passo a passo | rescisão passo a passo (BR) | ninguna (DRM Plus 6) | — |
+| 2026-11-30 | ES (lun 02:10) | espejo | planos carpintería | planos carpintería (CO MX ES CL PE) | ola nueva 11-24/29, 0 sobrev. (PACK Maestro [<4], La Biblia del Maestro Carpinter [<4], Biblioteca Digital [<4]) | — |
+| 2026-11-30 | ES (lun 02:10) | espejo | anatomía yoga atlas | anatomía yoga atlas (CO MX ES CL PE) | Atlas Asana Yoga [vigilancia] 5 / 15 ES | — |
+| 2026-11-30 | ES (lun 02:10) | espejo | kit herencia | kit herencia (CO MX ES CL PE) | ninguna (Living trust dudoso, no verificada) | — |
+| 2026-11-30 | ES (lun 02:10) | vecino | oposiciones TCAE | oposiciones TCAE (CO MX ES CL PE) | ninguna (academias) | — |
+| 2026-11-30 | ES (lun 02:10) | vecino | prueba PAES | prueba PAES (CO MX ES CL PE) | ninguna (CL: páginas pdf de 1-2 ads) | — |
+| 2026-11-30 | ES (lun 02:10) | vocabulario | mapas ilustrados bonos | mapas ilustrados bonos (CO MX ES CL PE) | Italiano Mapeado [<4], Estudia Sencillo [pasa, ya en bandeja], Terapeuta Constelador [<4] | — |
+| 2026-11-30 | ES (lun 02:10) | operadores | biblioteca terapéutica | biblioteca terapéutica (CO MX ES CL PE) | Camila Mendoza [<4], Digital Solutions 2 [<4], Bienestar Emocional (ya en bandeja) | — |
+| 2026-11-30 | ES (lun 02:10) | operadores | kit contabilidad | kit contabilidad (CO MX ES CL PE) | Magnus (ya en bandeja), Ebookify [no verificada] | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-huella | te llega al correo | te llega al correo (CO MX ES CL PE) | La Casa que Aguanta [<4] | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-huella | explicado fácil | explicado fácil (CO MX ES CL PE) | ninguna (ruido de apps; Aprender Facil ES 4 ads) | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-molde | manual de procesos | manual de procesos (CO MX ES CL PE) | Aprende con Guías Profesionales (ya en bandeja), Kits Profesionales [<4] | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-molde | cartas modelo | cartas modelo (CO MX ES CL PE) | ninguna (micro-drama) | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-momento | desalojo | desalojo (CO MX ES CL PE) | ninguna | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-momento | independizarse | independizarse (CO MX ES CL PE) | ninguna (inmobiliarias) | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-fábrica | códigos error lavadora | códigos error lavadora (CO MX ES CL PE) | ninguna (Roberto Souza MX [gate: WhatsApp]) | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-fábrica | formato cuenta de cobro | formato cuenta de cobro (CO MX ES CL PE) | ninguna | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-fábrica | precios unitarios | precios unitarios (CO MX ES CL PE) | Escuela de Contratistas [vigilancia] | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-fábrica | formatos NOM-035 | formatos NOM-035 (CO MX ES CL PE) | ninguna (cero activo en CO ES CL PE) | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-fábrica | preguntas entrevista visa | preguntas entrevista visa (CO MX ES CL PE) | ninguna (servicios) | — |
+| 2026-11-30 | ES (lun 02:10) | exploración-fábrica | plan de negocios | plan de negocios (CO MX ES CL PE) | Negocio en Regla (ya en bandeja) | — |

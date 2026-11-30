@@ -85,3 +85,5 @@
 ## [2026-11-30] caza-auto | EN A huella + embudo 20 keywords en 5 motores → 1 candidato a bandeja
 
 ## [2026-11-30] caza-auto | BR B reforma-tributaria-visual + embudo 20 keywords en 5 motores → 1 candidato a bandeja
+
+## [2026-11-30] caza-auto | ES C operadores + embudo 20 keywords en 5 motores → 0 candidatos a bandeja
