@@ -95,3 +95,5 @@
 ## [2026-12-01] caza-auto | EN B perforar planillas + diy + embudo 20 keywords en 5 motores → 0 candidatos a bandeja
 
 ## [2026-12-01] caza-auto | BR C operadores + embudo 20 keywords en 5 motores → 3 candidatos a bandeja
+
+## [2026-12-01] caza-auto | ES A huella + embudo 20 keywords en 5 motores → 2 candidatos a bandeja

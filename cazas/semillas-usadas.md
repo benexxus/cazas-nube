@@ -875,3 +875,23 @@ nunca se reescribe.
 | 2026-12-01 | BR (mar 01:35) | exploración-molde | planilha de precificação salão | planilha de precificação salão (BR) | Impulso Consultoria 3 [<4], Lucro Na Mesa 1 [<4] | — |
 | 2026-12-01 | BR (mar 01:35) | exploración-momento | perda de pet | perda de pet (BR) | ninguna (veterinarias y red de cuentas falsas) | — |
 | 2026-12-01 | BR (mar 01:35) | exploración-momento | aposentadoria planejamento | aposentadoria planejamento (BR) | SimplesInvest 5 «Mapas do Método MAIS» [<10, mapas FIIs] | — |
+| 2026-12-01 | ES (mar 02:05) | espejo | kit TCC psicólogos | kit TCC psicólogos (CO MX ES CL PE) | ninguna con 10+ (ES solo `ALL`; Sector Digital MX 3 [<4]) | — |
+| 2026-12-01 | ES (mar 02:05) | espejo | planner digital 2027 | planner digital 2027 (CO MX ES CL PE) | Planner Lovers CO 17 / 18 [ya en bandeja BR], Papelia Digital 2 [<4] | — |
+| 2026-12-01 | ES (mar 02:05) | espejo | estudios bíblicos hombres | estudios bíblicos hombres (CO MX ES CL PE) | ninguna activa en ES (52 Estudios Bíblicos para Hombres 40 y 52 Semanas con Jesús 10 solo `ALL`) | — |
+| 2026-12-01 | ES (mar 02:05) | vecino | examen CCSE | examen CCSE (CO MX ES CL PE) | ninguna (Studio Facile 1 ad; gestorías) | — |
+| 2026-12-01 | ES (mar 02:05) | vecino | examen EGEL | examen EGEL (CO MX ES CL PE) | SimulaEgel pro MX 16 [no verificada, simulador], Integrando MX 10 [no verificada], Mapas de la Carrera MX 3 [<4] | — |
+| 2026-12-01 | ES (mar 02:05) | vocabulario | mapas mentales bonos | mapas mentales bonos (CO MX ES CL PE) | Sienna Morel CO 16 / 21 [pasa], Maestro del Temario ES [<4 por oferta], Mapa Fiscal MX 11 / 42 [pasa], Idiomas en Mapas 4 [<4] | — |
+| 2026-12-01 | ES (mar 02:05) | operadores | mapas mentales ingeniería | mapas mentales ingeniería (CO MX ES CL PE) | Mente Académica (ya en bandeja), Mapas Visuales PRO 3 [<4] | — |
+| 2026-12-01 | ES (mar 02:05) | operadores | kit terapéutico adolescentes | kit terapéutico adolescentes (CO MX ES CL PE) | Bienestar Emocional (ya en bandeja), Valentina Greco 6 [<4, 0 sobrev.] | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-fábrica | códigos error minisplit | códigos error minisplit (CO MX ES CL PE) | ninguna (cero activo en 5 países; ALL: Laura C, Diagnóstico Split) | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-fábrica | códigos error caldera | códigos error caldera (CO MX ES CL PE) | ninguna (cero activo; ALL ES: El Atajo, Tardes Juntos) | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-fábrica | formatos jurídicos | formatos jurídicos (CO MX ES CL PE) | Media Center México MX [no evaluada, reventa mixta] | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-fábrica | curso Airbnb | curso Airbnb (CO MX ES CL PE) | ninguna (llamadas y servicios; Maestro Host 1 [<4]) | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-fábrica | abrir guardería | abrir guardería (CO MX ES CL PE) | ninguna | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-fábrica | control de la ira | control de la ira (CO MX ES CL PE) | ninguna (micro-dramas) | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-huella | en una página | en una página (CO MX ES CL PE) | Dra Laura martin ES 1 / 7 [<4], Aprender Facil CO 1 [<4] | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-huella | S/ 39 | S/ 39 (CO MX ES CL PE) | ninguna (novelas y música; ruido) | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-molde | lista de precios barbería | lista de precios barbería (CO MX ES CL PE) | ninguna (software de citas) | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-molde | plantillas tatuador | plantillas tatuador (CO MX ES CL PE) | Kit Tatuador Digital 0 activos (ALL 306) [cementerio] | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-momento | quiebra | quiebra (CO MX ES CL PE) | ninguna (micro-dramas y subastas) | — |
+| 2026-12-01 | ES (mar 02:05) | exploración-momento | emigrar con hijos | emigrar con hijos (CO MX ES CL PE) | ninguna (despachos migratorios; Renata Sujto 2 [<4]) | — |
