@@ -694,6 +694,7 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 - **Score:** observar (45+ d: 0, el más viejo tiene 20 d; 50+: no; duplicación y arbitraje sin medir).
 - **Decisión:** —
 - Evidencia: API (longevidad por API, snapshot no verificado desde la nube más allá del copy); páginas con 4 fechas de creación distintas y ads de los últimos 30 d; `page_ids` + país con < 50 (36 FR / 34 CH, sin tope); snapshot (anuncio 1668933581278079) y landing (partes 1 y 2) verificados con Firecrawl; CH con `ALL` = 35 (1 ad polaco apagado). Filtro A: marca EDT Labs sin persona en landing ni pie; por confirmar en la PC. Conteo por reloj de creación; la tanda más joven (11-19) ya tiene 12 d, el veredicto no depende de una tanda de 7-9 d.
+- **Re-conteo Opus 2026-12-01 (API):** ✅ 🇫🇷 **27 / 36** · 🇨🇭 **26 / 34** (la nube dio 25 en CH). Gate ✅ por la lectura de la nube. Re-conteo 2026-12-04.
 
 **Señales del día EU 2026-12-01**
 - Hueco: «Trauerbewältigung Arbeitsblätter» 0 anuncios en 🇩🇪🇦🇹🇨🇭 (también con `ALL`): el kit de duelo para psicólogos (NeuroKit 🇫🇷🇧🇪 10 / 10) no existe en alemán; `lutto schede` 🇮🇹🇨🇭 solo trae Therapy Toolkit y ABA Tools (kits infantiles, ya vistos).
