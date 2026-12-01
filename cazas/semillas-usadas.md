@@ -835,3 +835,23 @@ nunca se reescribe.
 | 2026-11-30 | ESTE (lun 06:10) | exploración-huella | azonnal letölthető | azonnal letölthető (HU) | Escuela Saludable [ya cazada] | — |
 | 2026-11-30 | ESTE (lun 06:10) | exploración-momento | edukacja domowa | edukacja domowa (PL) | ninguna (escuelas) | — |
 | 2026-11-30 | ESTE (lun 06:10) | exploración-momento | domácí vzdělávání | domácí vzdělávání (CZ) | ninguna (escuelas y vacantes) | — |
+| 2026-12-01 | EN (mar 01:10) | espejo | lost skills handbook | lost skills handbook (US GB CA AU) | ninguna (0 infoproducto) | — |
+| 2026-12-01 | EN (mar 01:10) | espejo | iep goal bank | iep goal bank (US GB CA AU) | The Intentional IEP [gate: B], Jennifer Mitchell PhD [no pasa], Guías Vitales [<4] | — |
+| 2026-12-01 | EN (mar 01:10) | espejo | grief therapy worksheets | grief therapy worksheets (US GB CA AU) | Calm Day Therapy [<4], Evergreen Counseling [<4] | — |
+| 2026-12-01 | EN (mar 01:10) | vecino | cash envelope system | cash envelope system (US GB CA AU) | ninguna (novelas; red «Money Saving Binder» del 30-nov [<4]) | — |
+| 2026-12-01 | EN (mar 01:10) | vecino | savings challenge printable | savings challenge printable (US GB CA AU) | Digital Planner Sheets [cerca AU 7 / 7] | — |
+| 2026-12-01 | EN (mar 01:10) | vocabulario | blueprint bonuses | blueprint bonuses (US GB CA AU) | ninguna (marketing; Digital Entrepreneurship < 7 d) | — |
+| 2026-12-01 | EN (mar 01:10) | operadores | chicken coop plans | chicken coop plans (US GB CA AU) | ninguna (novelas) | — |
+| 2026-12-01 | EN (mar 01:10) | operadores | sauna build plans | sauna build plans (US GB CA AU) | ninguna (Realfinnishsauna [<4], Modern Sauna [<4]) | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-molde | hvac fault codes | hvac fault codes (US GB CA AU) | VRF Codex [apagada], VRF Made Visual [apagada], Carlos Medina [gate: D] | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-molde | washer error codes | washer error codes (US GB CA AU) | ninguna | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-molde | boiler fault codes | boiler fault codes (US GB CA AU) | ninguna (Ebooks Planet apagada) | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-molde | heat pump troubleshooting | heat pump troubleshooting (US GB CA AU) | Hvac Technician [<4] | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-molde | anger management workbook | anger management workbook (US GB CA AU) | ninguna | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-molde | daycare forms | daycare forms (US GB CA AU) | ninguna (Useful by BK < 7 d) | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-huella | swipe file | swipe file (US GB CA AU) | ninguna (novelas) | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-huella | field guide | field guide (US GB CA AU) | ninguna (Clearfront.store < 7 d) | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-molde | foraging identification guide | foraging identification guide (US GB CA AU) | ninguna | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-molde | coin identification guide | coin identification guide (US GB CA AU) | ninguna (Best Books World < 7 d) | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-momento | eviction notice templates | eviction notice templates (US GB CA AU) | ninguna (0 activos) | — |
+| 2026-12-01 | EN (mar 01:10) | exploración-momento | bankruptcy checklist | bankruptcy checklist (US GB CA AU) | ninguna | — |
