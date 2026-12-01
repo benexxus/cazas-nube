@@ -43,6 +43,16 @@ Firecrawl no abrió. **El re-conteo de la PC hace solo esta lista y las tarjetas
 - 2026-11-24 · EN · Labdigital · `1332998043219880` · 🇺🇸 · «Psychology Mastery Atlas» ≥ 15 sobrev. / 76 activos (piso, tope 50) pero la landing no se encontró (no sale en los links del snapshot) → Filtro B por verificar; también «Anesthesia Study System» y «Heavy Equipment & Diesel» sin cortar · `search_terms`: «Psychology Mastery Atlas», «ANESTHESIA STUDY SYSTEM», «Heavy Equipment» + `page_ids` + US · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1332998043219880&search_type=page&media_type=all
 - 2026-11-24 · EN · Digital books · `1324311660754895` · 🇬🇧 🇨🇦 🇦🇺 · NEUROMAP y FARMSTEAD solo contados en US; en GB CA AU salen 3-4 ads por oferta, sin contar · `search_terms`: «NEUROMAP», «FARMSTEAD BLUEPRINT» + `page_ids` + país · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1324311660754895&search_type=page&media_type=all
 
+### 🔎 Correcciones del informe Opus 2026-12-01 (tarjetas del día, lista «Para re-contar», vencidos y señales 🟠)
+- Chrome no conectado: web con el navegador integrado (sesión de Facebook, panel oculto → ~30 tarjetas por página), filtrando `start_date[max]` = corte para ver solo sobrevivientes; ≥ = piso. Informe: `Cerebro/RAW/cazas/2026-12-01-cazas-nube-informe.md`.
+- Lista «Para re-contar»: **Nutri em Ordem** 🇧🇷 0 sobrev. (todo 29-30 nov) ⚪ · **Edital Master** 🇧🇷 16 tarjetas sobrev. en 10 apostilas, ≤ 3 por cargo ⚪ (+ cursos en video) · Sr. SMS sin re-contar.
+- **Fenix Library** 🇭🇺 «Lélegeztetés érthetően» 10 / 10 (API) ✅ — la nube no lo separó (anuncios sin título).
+- **Le trauma** 🇧🇪 (`1396189266918590`) 8 / 41 🟠 → **≥ 16 / ~40 ✅** (web). Landing `traumainmaps.com/offre`: 100 cartes PDF, US$ 27, sin persona; entrega por email y WhatsApp (no venta). Re-conteo 2026-12-04.
+- Vencidos ✅: Circuit Bench 🇺🇸 19 / 37 · German Grammar MV 🇺🇸 14 / 28 · KINEA 🇩🇪 27 / 27 (web 0 apagadas) · 🇮🇹 ≥ 30 · Visueller 🇩🇪 ≥ 31 / 65 · 🇦🇹 ≥ 35 / 51 · Fichas Foto Pro 🇨🇴 25 / 28 · Pautas Listas 🇪🇸 ≥ 28 · Estudia Sencillo GLP-1 🇲🇽 🇨🇴 ≥ 13 · Farmacología ≥ 14 · Welder's 🇺🇸 ≥ 29 · Spanish Mapped 🇺🇸 ≥ 24 · Classeur 🇨🇭 ≥ 30 · Carte de l'Anglais 🇫🇷 🇧🇪 ≥ 25 · Office Facile 🇧🇪 ≥ 22 · Thomas Bernard 🇫🇷 Neuroanatomie ≥ 18 · Informatique ≥ 24 · Atril 🇨🇴 Inglés ≥ 16 · Psicología ≥ 11 · Labdigital VAN BUILD ≥ 12 · Anesthesia ≥ 11 · FARMSTEAD ×4 ≥ 20 · NEUROMAP ×4 ≥ 10 · Sprachfluss 🇩🇪 Spanisch ≥ 12 (mismo operador que Fluent Maps: `*.fluentmaps.com`) · Notion Biologia 🇧🇷 48 / 48. Re-conteo 2026-12-04.
+- Bajan: **Céline Moreau** 🇫🇷 0 / 9 ⚪ · **Fluent Maps** 🇺🇸 🇬🇧 🇨🇦 🇦🇺 por landing German 5 / 5, Korean 4 / 4 🔵 (el 12 / 12 era la página) · **Spanish Made Visual** 🇺🇸 French 0 / 3, Spanish 6 / 14 🔵 · **BBQ Smoker** 🇺🇸 0 / 5 ⚪ · Notion Química ≤ 5 🔵 · Notion Português piso 5 tarjetas / techo 25 (falta API) · Sprachfluss Italienisch ≥ 7 🟠 piso. Re-conteo 2026-12-04.
+- 🟠: Croba 🇨🇿 9 / 9 = · Biblioteca Clínica PSI 🇧🇷 5 / 10 🔵 · Digital Planner Sheets 🇦🇺 ≤ 3 por oferta ⚪ · Claire Dubois 🇨🇿 0 activos ⏹️ · French Mapped 🇺🇸 ≥ 6 🔵. Re-conteo 2026-12-04.
+- Sin re-contar (pasan al 2026-12-04): Doctor PDF, Gabarito Antecipado, Upleaf, Family Folder, Laura Martin, Download Studio, Veronica Rose, Kinfold, Allenamenti Calcio, Amelie Hatherley, Rowan House Press, Natsai R, Van Build Made Visual, Facilitaê, Labdigital SKUs nuevos.
+
 ### 🔎 Correcciones del informe Opus 2026-11-30 (tarjetas del día, lista «Para re-contar» y vencidos)
 Informe completo en el cerebro (`RAW/cazas/2026-11-30-cazas-nube-informe.md`). Web leída con el navegador integrado sin sesión (carga ~30 tarjetas por página).
 - Tarjetas: KINEA 🇧🇷 19 / 19 ✅ y 🇺🇸 22 / 22 ✅ (misma oferta) · Kit Deuil 🇧🇪 10 / 10 ✅ · 🇫🇷 10 / 10 ✅ · 🇨🇭 9 / 9 🟠 · Lunara 🇨🇿 12 / 12 ✅ (A por verificar) · My Nerdy Teacher ❌ marca personal.
@@ -349,6 +359,7 @@ EN 2026-11-20 (2ª corrida, B perforar `idiomas`): nada que pase la vara; se bar
 - **Score:** 2/4 · ① 21 sobrev. a 45+ d (≈54 d) · ② volumen < 50 · ③ no medido · ④ no medido.
 - **Decisión:** —
 - Evidencia: API (conteo por `page_ids` + BR, 39 < 50, sin cortes); longevidad por API, snapshot no verificado desde la nube como imagen; snapshot (anuncio 1089637487022050), landing partes 1 y 2 verificadas con Firecrawl. Filtro A: marca «NeuroKit» sin persona ni redes en la landing ni el pie (por confirmar en la PC que no haya perfil detrás); B ✅ checkout Hotmart; C sin back-end visible; D ✅ PDF. No se corrió `ALL`.
+- **Re-conteo Opus 2026-12-01 (API):** ✅ 🇧🇷 **21 / 21** confirmado (más viejo 08-oct). TCC infantil 9 / 9 y luto 9 / 9 = 🟠 (re-conteo 2026-12-04). Gate: PDF, Hotmart, sin persona ✅. Luto = mismo producto que el Kit Deuil FR (mismo dominio).
 
 ### 🎯 Planner Digital 2027 (PDF interactivo para iPad / tablet, R$ 97,65) — Planner Lovers 🇧🇷 BR · `productividad-organizacion/planners-digitales` 🆕 molde nuevo · 2026-12-01 · sesión BR
 - **Qué es:** planner digital 2027 en PDF interactivo con pestañas e hipervínculos (1.500+ páginas clicables, 9 versiones de color, 45 portadas) para GoodNotes / Noteful / Samsung Notes; bonos: agenda 2027, planner de manifestación, planner de Navidad, 237 stickers; **R$ 97,65** (tachado R$ 174,75), Pix o tarjeta. También vende un «Caderno Digital de Estudos» (`/pt/studyplanner`, no contado).
@@ -359,6 +370,7 @@ EN 2026-11-20 (2ª corrida, B perforar `idiomas`): nada que pase la vara; se bar
 - **Score:** 2/4 · ① 25 sobrev. a 45+ d · ② volumen < 50 sobrev. (piso 26) · ③ no medido · ④ no medido.
 - **Decisión:** —
 - Evidencia: API (tope de 50 visibles de 55 estimados, piso `≥`; sin corte por oferta porque hay una sola); longevidad por API, snapshot no verificado desde la nube como imagen; snapshot (anuncio 1160027750325095), landing partes 1 y 2 verificadas con Firecrawl. ⚠ Filtro D a revisar en la PC: el paquete incluye un **área de miembros con 30+ videos** como bono (el producto central es el PDF); Filtro A: marca de producto + empresa LLC, sin persona en landing ni pie. Los anuncios aparecen en USD (cuenta publicitaria en dólares). No se corrió `ALL`.
+- **Re-conteo Opus 2026-12-01 (API + web):** ⏹️ **0 activos** en 🇧🇷 (la Library web dice «No hay ningún anuncio») y 0 en 🇨🇴 🇲🇽 🇨🇱 🇵🇪 🇪🇸: apagó todo entre la caza (01:35) y el re-conteo. Re-conteo 2026-12-04 por si relanza.
 
 ### 🎯 52 Estudos Bíblicos Prontos para Homens (PDF, R$ 27,90) — 52 Estudos Bíblicos para Homens 🇧🇷 BR · `religioso/estudios-biblicos-pdf` · 2026-12-01 · sesión BR
 - **Qué es:** 52 estudios bíblicos de 4 páginas (escena de la vida de Jesús, versículo clave, 3 principios, aplicación, preguntas, desafío y oración) + Guía del Líder para conducir en 30 / 60 / 90 min, en PDF; Plan Ano Completo **R$ 27,90** (tachado R$ 97) con 3 bonos (libro «30 Conversas…», test anónimo «Raio-X do Homem», entrega y actualizaciones por WhatsApp); Plan Básico R$ 17,90 (26 estudios, sin bonos). Garantía 15 d, pago por Pix.
@@ -369,6 +381,7 @@ EN 2026-11-20 (2ª corrida, B perforar `idiomas`): nada que pase la vara; se bar
 - **Score:** 1/4 · ① 0 sobrev. a 45+ d (más viejo ~24 d) · ② < 50 · ③ no medido · ④ no medido.
 - **Decisión:** —
 - Evidencia: API (46 < 50, sin cortes); longevidad por API, snapshot no verificado desde la nube como imagen; snapshot (anuncio 1155028920432687) y landing (partes 1 y 2, la parte 2 trajo solo el © del pie) verificados con Firecrawl. ⚠ A revisar en la PC: la **entrega por WhatsApp** es un bono del Plan Completo (la venta es por checkout con Pix, no por mensaje directo; el gate de WhatsApp aplica a la venta) y el dominio del checkout; Filtro A: sin persona en landing (por confirmar el perfil `61596510052321` de la página). No se corrió `ALL`.
+- **Re-conteo Opus 2026-12-01 (API):** ✅ 🇧🇷 **25 / 46** confirmado (más viejo 07-nov). Gate: PDF, Pix; el grupo de WhatsApp es bono de entrega. Por verificar: dominio del checkout y perfil de la fanpage.
 
 
 ### 🎯 Atlas de Anatomia para Professores de Yoga — KINEA Yoga Anatomie 🇧🇷 BR · `fitness-docentes/atlas-anatomia-movimiento` · 2026-11-30 · sesión BR
@@ -511,6 +524,7 @@ BR 2026-11-20 (C operadores): nada que pase la vara; se barrió Packs & Moldes P
 - **Landing:** https://mapas-mentales-portugues.impultienda.ar/ (checkout en `/checkout`; pie sin persona, solo «Todos los derechos reservados»)
 - Score 1/4 (② ③ sin medir desde la nube) · Decisión: —
 - Evidencia: API; longevidad por API, snapshot no verificado desde la nube; snapshot (ad `29098747273080641`) y landing leídos con Firecrawl (partes 1 y 2) · keywords: `mapas mentales bonos` (CO MX ES CL PE), motor vocabulario.
+- **Re-conteo Opus 2026-12-01 (API):** ✅ 🇨🇴 **16 / 21** · 🇲🇽 **16 / 21** por creación (11 por entrega; mismos 21 anuncios). Gate ✅ (PDF, Impultienda, sin persona).
 
 ### 🎯 Mapa Fiscal 2027 México (guía PDF de 47 págs + 7 bonos, US$ 19) — Mapa Fiscal 🇲🇽 · `profesiones/contadores-fiscal-visual` · 2026-12-01 · sesión ES
 - **Qué es:** PDF de 47 páginas en mapas visuales sobre la reforma fiscal 2027 de México (RESICO, IVA del 7 %, buzón tributario, anual, CFDI, calendario) con cuentas hechas + 7 bonos (póster 2026→2027, tabla UMA, checklist del contador, 40 preguntas de clientes, guía freelancer). US$ 19 («48 → 19»), PDF por correo, tienda Impultienda; para contadores, auxiliares, estudiantes de Contaduría y personas con ingresos propios.
@@ -520,6 +534,7 @@ BR 2026-11-20 (C operadores): nada que pase la vara; se barrió Packs & Moldes P
 - **Landing:** https://mapa-fiscal-mx.impultienda.ar/version-b
 - Score 0/4 medible desde la nube (④ hueco por evaluar: otro país con reforma o actualización en 2027) · Decisión: —
 - Evidencia: API; longevidad por API, snapshot no verificado desde la nube; snapshot (ad `1199217526387105`) y landing leídos con Firecrawl (partes 1 y 2) · keyword: `mapas mentales ingeniería` / `mapas mentales bonos` (CO MX ES CL PE), motores operadores y vocabulario.
+- **Re-conteo Opus 2026-12-01 (API):** ✅ 🇲🇽 **11 / 42** confirmado (más viejo 22-nov UTC). Gate ✅. Re-conteo 2026-12-04.
 
 **Señales del día ES (1-dic, mar — A huella + embudo 20)**
 - **Ya en bandeja, país nuevo:** Planner Lovers `128972030308501` «Planner Digital 2027» 🇨🇴 17 / 18 (por creación y por entrega, desde 10-28; más viejo 17 d) y 13 ads en 🇲🇽 🇨🇱 🇵🇪, 5 en 🇪🇸 (sin contar en esos cuatro) · antes solo 🇧🇷 (tarjeta BR 12-01). No es tarjeta nueva.
@@ -886,6 +901,7 @@ EU 2026-11-21 (mañana, C operadores): nada que pase la vara como tarjeta nueva;
 - **Landing:** https://happymondayplanners.pl/ (producto «Planer cyfrowy 2027 Glam Monday – 530 stron»)
 - **Evidencia:** API; snapshot (id 1092912703651689) y landing verificados con Firecrawl; longevidad por API, snapshot no verificado desde la nube. Sin tope de 50 (10 activos). Filtro A: marca de tienda sin persona ni cara (pie con IG/TikTok/Pinterest de marca, «A soft place to land your busy little life»); «O nas» no abierto → por verificar en la PC. Estacional (planner 2027). `ALL` corrido: 50 visibles de 261 históricos.
 - Score 1/4 (① ads de 27-35 d < 45, ② 10 < 50, ③ título ×8 < 10, ④ nicho con 16 páginas en PL: saturado) · Decisión: —
+- **Re-conteo Opus 2026-12-01 (API + web):** ✅ 🇵🇱 **10 / 10** (API); la web muestra 9 tarjetas activas (10 con versiones) y 0 apagadas: no son zombis. Gate A por verificar («O nas»). Re-conteo 2026-12-04.
 
 **Señales del día ESTE (1-dic, martes: C operadores + 20 keywords en 5 motores)**
 - **Atlas Terapeutic Vizual** (RO, `1408033785736088`, operador de la ronda): **SKU nuevo «FizioHarta · 54 de teme pe hărți vizuale»**, 8 activos creados el 11-30 (< 7 d) y la oferta anterior bajó de 50 visibles (91 est.) a 0 en `ACTIVE`; re-conteo 2026-12-04.
