@@ -118,8 +118,8 @@ navegador; acá no hay navegador y el disco es un clon de git.
 
 ## 5. Una corrida por día y su modo
 
-- **Desde el 2026-11-22 hay una sola corrida por día**, de madrugada (03:00 a 05:00 Europe/Madrid, una
-  sesión cada 30 minutos; ver `cazas/nube/rutinas.md`). La corrida de la tarde ya no existe. Hace el modo del
+- **Desde el 2026-11-22 hay una sola corrida por día**, de madrugada (de 01:00 a 06:30 Europe/Madrid; los
+  horarios exactos están en `cazas/nube/rutinas.md`). La corrida de la tarde ya no existe. Hace el modo del
   día de la tabla «Rotación vigente» de `cazas/cola.md` (columna de tu sesión).
 - **Lo que hacía la corrida de la tarde entra en la única:** si hay nodos `virgen` de tu mercado que entraron
   a la cola en los últimos días (por semilla o por catálogo de operador) y que ninguna sesión tocó en 7 días,
@@ -242,7 +242,7 @@ subagentes de la Etapa 1** (es el trabajo útil de §7.3).
    en el mismo mensaje** (desde el 2026-11-29; los 4 Haiku de antes devolvían tablas incompletas casi todos los
    días y se repetían con Sonnet, o sea se pagaban dos veces). Son de solo lectura. El prompt de cada uno le pide:
    - usar `ads_library_search` (cargarla con `ToolSearch` «select:<nombre completo>»), con
-     `ad_active_status: "ACTIVE"`, `limit: 50`, **un país por llamada**, solo en los países del idioma de esa keyword (EN, BR y ES: todos los de la sesión; EU y ESTE: la tabla idioma → países de tu prompt; nunca una keyword italiana en Alemania) y el mismo
+     `ad_active_status: "ACTIVE"`, `limit: 50`, **un país por llamada**, solo en los países del idioma de esa keyword (EN, BR y ES: todos los de la sesión; EU, ESTE y ASIA: la tabla idioma → países de tu prompt; nunca una keyword italiana en Alemania) y el mismo
      `client_conversation_id` en todas;
    - ante un cero, repetir esa keyword con `ad_active_status: "ALL"` y marcarla «cero activo»;
    - devolver **solo una tabla**, sin veredictos ni conteos de cohorte: keyword · país · page_id · página ·

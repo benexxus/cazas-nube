@@ -1072,6 +1072,8 @@ ESTE 2026-11-21 (A huella): nada que pase la vara; se barrió `PDF do druku`/`ka
 
 ---
 
+<!-- TARJETAS-ASIA: la sesión ASIA inserta sus tarjetas del día justo debajo de esta línea -->
+
 ## Revisiones
 
 | Fecha | Tarjetas revisadas | `Idea` | `tirar` | `re-cazar` | `profundizar` | Tasa |

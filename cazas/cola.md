@@ -235,6 +235,7 @@ títulos nuevos a «Ofertas conocidas»; las páginas que reciben tarjeta entran
 | ESTE | Emocjonalna Równowaga (alta 11-29) | `985782267945804` | PL | «Sekret Szczęśliwych Żon» (`magiaprzyciagania.pl/kup`) · títulos «Odzyskaj Wsparcie i Miłość Męża», «Odzyskaj Czułość Męża» · 11-29: ≥ 31 / 71 · 11-30: ≥ 34 / 64 | 2026-11-30 |
 | ESTE | Lunara (alta 11-30) | `1477176142147581` | CZ | «Nikdo mi to neřekl» (`nikdo-mi-to-nerekl.impultienda.ar`) · 11-30: CZ 12 / 12 (tanda del 11-18), ALL 28; re-conteo 12-03 | 2026-11-30 |
 | ESTE | Happy Monday Planners (alta 12-01) | `444522892081056` | PL | «Planer cyfrowy 2027 – 530 stron» (`happymondayplanners.pl`) · 12-01: PL 10 / 10 (tanda 10-27/31; Black Week 11-23 apagada), re-conteo 12-04 | 2026-12-01 |
+| ASIA | Northpage (alta 12-01, barrido de prueba en Japón) | `109412195383990` | JP | «スイムコーチ ドリル大全200» (`swimcoach-jp.impultienda.ar`) · «セラピー・ビジュアル・アトラス» (`therapy-atlas-jp.impultienda.ar`) · también `lgjpilates-jp`, `facial-esthe-jp`, `ef-shien-jp`, `sportsmental-jp`, `ikiiki-rec-jp`, `legestejuste-jp` · 12-01: natación 20 / 21, atlas 30 / 40; re-conteo 12-04 | 2026-12-01 |
 
 ## Operadores a seguir (modo C)
 
@@ -244,6 +245,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Operador | page_id | País | Por qué se lo sigue |
 |---|---|---|---|
 | Studio Facile (rota fanpages) | `1232011766670582 · 1272162682644374` | IT RO FR | red de cuadernos ilustrados; 546 activos, lanza por idioma |
+| Northpage | `109412195383990` | JP | portafolio que traduce PDFs de estudio para profesiones al japonés (Impultienda en yenes, cobra Whop); 202 activos en 8 tiendas; muestra qué molde se lleva a Asia |
 | Fenix Books | `1311482932059218` | IT | misma plantilla de certificaciones que Diagram Books |
 | Diagram Books | `1499263639932513` | FR GB | certificaciones ilustradas; vigilar si sobrevive |
 | Rowan House Press (In pictures books) | `103448682074390` | GB PL | certificaciones en imágenes, 569 activos, ya en hindi |
@@ -279,15 +281,15 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 
 ## Rotación vigente
 
-| Día | EN | BR | ES | EU | ESTE |
-|---|---|---|---|---|---|
-| Lun | A huella | B perforar | C operadores | A huella | B perforar |
-| Mar | B perforar | C operadores | A huella | B perforar | C operadores |
-| Mié | C operadores | A huella | B perforar | C operadores | A huella |
-| Jue | A huella | B perforar | C operadores | A huella | B perforar |
-| Vie | B perforar | C operadores | A huella | B perforar | C operadores |
-| Sáb | C agenda | A huella | B perforar | C agenda | A huella |
-| Dom | lint de la cola | lint de la cola | lint de la cola | lint de la cola | lint de la cola |
+| Día | EN | BR | ES | EU | ESTE | ASIA |
+|---|---|---|---|---|---|---|
+| Lun | A huella | B perforar | C operadores | A huella | B perforar | A huella |
+| Mar | B perforar | C operadores | A huella | B perforar | C operadores | C operadores |
+| Mié | C operadores | A huella | B perforar | C operadores | A huella | B perforar |
+| Jue | A huella | B perforar | C operadores | A huella | B perforar | A huella |
+| Vie | B perforar | C operadores | A huella | B perforar | C operadores | C operadores |
+| Sáb | C agenda | A huella | B perforar | C agenda | A huella | A huella |
+| Dom | lint de la cola | lint de la cola | lint de la cola | lint de la cola | lint de la cola | lint de la cola |
 
 ## Bitácora de la cola
 

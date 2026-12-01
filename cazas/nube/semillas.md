@@ -167,6 +167,29 @@ Pares de palabras que delatan un infoproducto sin decir de qué tema es. El tema
 `csak 4990 Ft` · `csak 4.990 Ft` · `sabloncsomag` · `étrend pdf` · `edzésterv pdf` · `digitális termék` ·
 `pdf formátumban` · `vásárlás után azonnal` · `Ft helyett` · `nyomtatható feladatlapok`
 
+**Japonés (ASIA: JP)** — 2026-12-01, revisadas por revisor-traducciones (de 30 quedaron 18, más 5 propuestas suyas)
+`PDF ダウンロード` · `印刷して使える` · `テンプレート集` · `ワークシート` · `早見表` · `図解でわかる` · `一覧表 PDF` ·
+`チェックリスト PDF` · `問題集 PDF` · `過去問 解説` · `まとめノート` · `完全ガイド` · `書き込み式 シート` · `PDF教材` ·
+`すぐに使える テンプレート` · `買い切り` · `視聴期限なし` · `プリント 教材` · `完全マニュアル` · `ノウハウ PDF` ·
+`Notion テンプレート` · `Canva テンプレート` · `PDF版`
+
+**Chino tradicional (ASIA: TW)** — 2026-12-01, revisadas (de 25 quedaron 18, más 5 propuestas). Vocabulario de Taiwán, nunca simplificado
+`PDF 下載` · `可列印` · `模板` · `範本 下載` · `學習單` · `懶人包 PDF` · `心智圖` · `電子書 PDF` · `講義 PDF` · `考古題 PDF` ·
+`題庫 PDF` · `筆記 PDF` · `速查表` · `檢查清單` · `教案` · `手冊 PDF` · `一次買斷` · `永久觀看` · `電子檔` · `數位商品` ·
+`Notion 模板` · `GoodNotes 模板` · `線上課程`
+
+**Coreano (ASIA: KR)** — 2026-12-01, revisadas (de 22 quedaron 14, más 5 propuestas)
+`PDF 다운로드` · `출력용` · `템플릿` · `양식 다운로드` · `워크시트` · `요약노트` · `PDF 전자책` · `기출문제 PDF` ·
+`체크리스트 PDF` · `교안` · `플래너 PDF` · `핵심정리` · `평생 소장` · `즉시 다운로드` · `굿노트 속지` · `노션 템플릿` ·
+`디지털 플래너` · `인쇄용 PDF` · `온라인 클래스`
+
+> **Espacios en japonés y chino (ASIA).** Los anuncios en japonés y chino no llevan espacios. No está comprobado
+> si la Biblioteca trata `PDF 教材` y `PDF教材` como lo mismo. La primera corrida ASIA prueba una huella con y sin
+> espacio y lo anota en `cazas/nube/log-nube.md`, una sola vez por idioma. **Sacadas por el revisor** (no volver a
+> cargarlas): las que traen academias o institutos presenciales (指導案, 학습지, 요양보호사, 보모 證照), servicios
+> locales (mudanzas, bodas, posparto), apps y plataformas (マインドマップ, 電子書 sola, 전자책 sola), productos físicos
+> (印刷用シート, 暗記カード) y ganchos de venta directa de cosmética (今だけ 1,980円).
+
 > **Diacríticos y flexión (RO, PL, CZ, HU).** No está comprobado si el buscador de la Biblioteca ignora los
 > diacríticos o reconoce las formas flexionadas (`Excelu`, `jegyzetek`). Si una huella con diacríticos da
 > cero, probá antes la variante sin diacríticos (`descarcare imediata`) y anotá en `cazas/nube/log-nube.md`
@@ -362,3 +385,19 @@ música, ajedrez y dibujo, «para principiantes» traía tiendas, así que van c
 
 > Para mirar en la primera corrida: `szkoła rodzenia online` (muchas son gratis por el NFZ) y `szakmai irányító vizsga`
 > (la preparación es sobre todo presencial). Con este refuerzo el Este suma 93 de exploración: unas dos semanas a 6 por corrida.
+
+**Japonés (ASIA: JP)** — 2026-12-01, revisadas por revisor-traducciones (sin pasar por Trends)
+- *vecino* (15): `宅建 過去問` · `簿記3級` · `看護師国家試験` · `保育士試験` · `FP3級` · `登録販売者 試験` · `管理栄養士 国家試験` · `介護福祉士 試験` · `電気工事士 過去問` · `危険物 乙4` · `行政書士 試験` · `ITパスポート` · `社労士 試験` · `理学療法士 国家試験` · `薬剤師 国家試験`
+- *exploración* (6): `ねんねトレーニング` · `犬 しつけ` · `子育て 声かけ` · `英会話 フレーズ集` · `中学英語 文法` · `心理カウンセラー 資格`
+
+**Chino tradicional (ASIA: TW)**
+- *vecino* (10): `公職 考古題` · `國考 筆記` · `多益 單字` · `學測 筆記` · `會考 複習` · `護理師 國考` · `社工師 考試` · `不動產經紀人 考試` · `記帳士 考試` · `導遊 領隊 考試`
+- *exploración* (4): `育兒 懶人包` · `日文 自學` · `韓文 自學` · `狗狗 訓練`
+
+**Coreano (ASIA: KR)**
+- *vecino* (10): `공무원 기출` · `토익 단어` · `수능 요약노트` · `한능검` · `공인중개사 기출` · `전기기사 필기` · `사회복지사 1급` · `간호사 국시` · `컴활 1급` · `정보처리기사 필기`
+- *exploración* (5): `굿노트 가계부` · `심리상담사 자격증` · `영어회화 패턴` · `일본어 독학` · `강아지 훈련`
+
+> Asia tiene poca exploración propia (15): el resto sale de §2-§4 en el idioma nativo. En los exámenes de Japón y Corea
+> es probable que dominen las plataformas grandes (スタディング, ユーキャン, 해커스, 공단기): se cuentan igual, sin suponer.
+> Para más, Carlos pide «armá keywords nuevas» para Asia (la fábrica con Trends).

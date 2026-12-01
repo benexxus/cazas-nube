@@ -1,6 +1,6 @@
 ---
 name: cazar
-description: Busca productos winner en Facebook Ads Library en 22 mercados (🇺🇸 🇬🇧 🇨🇦 🇦🇺 · 🇧🇷 · 🇨🇴 🇲🇽 🇪🇸 🇨🇱 🇵🇪 · 🇮🇹 🇫🇷 🇩🇪 🇵🇹 🇦🇹 🇨🇭 🇳🇱 🇧🇪 · 🇷🇴 🇵🇱 🇨🇿 🇭🇺) y te trae los mejores anunciantes (10+ ads de una misma oferta que llevan 7+ días corriendo en el país cazado). Usar cuando el usuario dice "cazar", "buscar winner", "buscar whales", "analizar nicho" o "espiar ads".
+description: Busca productos winner en Facebook Ads Library en 25 mercados (🇺🇸 🇬🇧 🇨🇦 🇦🇺 · 🇧🇷 · 🇨🇴 🇲🇽 🇪🇸 🇨🇱 🇵🇪 · 🇮🇹 🇫🇷 🇩🇪 🇵🇹 🇦🇹 🇨🇭 🇳🇱 🇧🇪 · 🇷🇴 🇵🇱 🇨🇿 🇭🇺 · 🇯🇵 🇹🇼 🇰🇷) y te trae los mejores anunciantes (10+ ads de una misma oferta que llevan 7+ días corriendo en el país cazado). Usar cuando el usuario dice "cazar", "buscar winner", "buscar whales", "analizar nicho" o "espiar ads".
 ---
 
 # Cazar winners en Ads Library
@@ -9,10 +9,10 @@ Skill autónoma. El argumento es el **nicho o keyword** a investigar (ej: "recet
 
 ## Qué hace por defecto
 
-1. **Barre 22 mercados, los mismos que la nube** (Carlos, 2026-11-29), en cinco bloques:
+1. **Barre 25 mercados, los mismos que la nube** (Carlos, 2026-11-29; **ASIA** sumada el 2026-12-01), en seis bloques:
    **EN** 🇺🇸🇬🇧🇨🇦🇦🇺 · **BR** 🇧🇷 · **ES** 🇨🇴🇲🇽🇪🇸🇨🇱🇵🇪 · **EU** 🇮🇹🇫🇷🇩🇪🇵🇹🇦🇹🇨🇭🇳🇱🇧🇪 ·
-   **ESTE** 🇷🇴🇵🇱🇨🇿🇭🇺. Idiomas: inglés, portugués, español, italiano, francés, alemán,
-   neerlandés, rumano, polaco, checo y húngaro. Si Carlos pide un bloque o un país, se barre
+   **ESTE** 🇷🇴🇵🇱🇨🇿🇭🇺 · **ASIA** 🇯🇵🇹🇼🇰🇷. Idiomas: inglés, portugués, español, italiano, francés, alemán,
+   neerlandés, rumano, polaco, checo, húngaro, japonés, chino tradicional y coreano. Si Carlos pide un bloque o un país, se barre
    solo eso.
 
 > 📌 **Cambio del 2026-11-15, decidido por Carlos: *«Quiero agregar Brasil, Colombia y
@@ -45,8 +45,8 @@ nicho.
 
 > 🔁 **Esta skill es la misma en la PC y en la nube** (`benexxus/cazas-nube`, `skills/cazar/SKILL.md`).
 > Se sincronizó el 2026-11-29 a pedido de Carlos. Si cambia un parámetro, cambia en los dos
-> lados y en `cazas/nube/CEREBRO.md`. Desde el mismo día barren también **los mismos 22
-> mercados**.
+> lados y en `cazas/nube/CEREBRO.md`. Desde el mismo día barren también **los mismos mercados**
+> (22 hasta el 2026-12-01; 25 con ASIA).
 
 ## Requisito ⚠️
 
@@ -56,7 +56,7 @@ Usa la herramienta **`ads_library_search` del conector oficial de Meta** (el de 
 
 También se usa el **navegador (Browser MCP o Chrome MCP)** para el Paso 3 · Filtro B: entrar al embudo de cada candidato y verificar que sea una VSL/TSL/checkout real. Sin navegador no se puede cerrar la verificación de embudo → avisar y no dar candidatos por válidos.
 
-## Paso 1 — Barrido en los 22 mercados
+## Paso 1 — Barrido en los 25 mercados
 
 ⚠️ La tool **solo permite INCLUIR países, no excluirlos**. El mercado se elige con dos palancas: (a) keywords en el idioma de cada mercado y (b) la lista de países del bloque.
 
@@ -71,6 +71,7 @@ Llamar a `ads_library_search` con:
 | ES | español → `CO` `MX` `ES` `CL` `PE` |
 | EU | italiano → `IT` `CH` · francés → `FR` `BE` `CH` · alemán → `DE` `AT` `CH` · portugués → `PT` · neerlandés → `NL` `BE` |
 | ESTE | rumano → `RO` · polaco → `PL` · checo → `CZ` · húngaro → `HU` |
+| ASIA | japonés → `JP` · chino tradicional → `TW` · coreano → `KR` (nunca chino simplificado) |
 
   En 🇨🇭 y 🇧🇪 conviven idiomas: leer el idioma de cada creativo y contar la oferta en el idioma en que se vende. Omitir `countries` solo para un barrido global.
 
@@ -185,11 +186,19 @@ cuando la nube avisa «huellas agotadas en <idioma>».
 
 Costo de referencia: unos 5 créditos de Firecrawl por consulta a Trends. La tanda de 4 idiomas usó 16 consultas y la de 7 usó 20.
 
-> 🌍 **Los 22 son los mismos que barre la nube**, una rutina por bloque (EN · BR · ES · EU · ESTE).
+> 🌍 **Los 25 son los mismos que barre la nube**, una rutina por bloque (EN · BR · ES · EU · ESTE · ASIA).
 > Lo dicho arriba para 🇧🇷 🇨🇴 🇲🇽 vale igual para 🇪🇸 🇨🇱 🇵🇪 y el Este: **mucho volumen con 0
 > sobrevivientes es timing, no demanda**, y pesan más los Filtros A y B. El rumano comparte raíces
 > con IT/ES/PT y trae creativos de esos mercados. Precios en lei, złoty, coronas y forint (o EUR):
 > la moneda no dice el país del operador.
+
+> 🌏 **Cómo se lee ASIA (barrido de prueba en Japón, 2026-12-01).** Las apps de mini-dramas
+> (DramaBox, NetShort y sus clones, títulos con «（吹き替え）») ensucian casi cualquier keyword: se
+> ignoran y se busca angosto. Lo local vende casi todo por **LINE** (Corea: **KakaoTalk**), con
+> lectura o consulta gratis → sitio pago: **cuenta como WhatsApp, descarte sin excepciones**. Lo que
+> sí pasó fue el molde de estudio para profesiones de un operador extranjero (Northpage
+> `109412195383990`, Impultienda en yenes): el **espejo** de los ganadores es el motor que más rinde.
+> En Firecrawl, `location` con el país: algunos sitios japoneses bloquean visitas de afuera.
 
 Generar keywords por 5 ejes (**en el idioma nativo del mercado, nunca traducidas palabra por palabra del inglés**): **formato** (ebook, guia, template, kit, método, protocolo...), **disparadores de compra impulsiva**, **footprints técnicos**, **keywords del nicho traducidas al idioma destino** y **footprints de formato PDF** (ver abajo).
 
@@ -220,6 +229,9 @@ estos como `search_terms` combinados con el nicho:
 | 🇨🇿 | `k vytištění` · `pracovní listy` · `hotové šablony` · `okamžité stažení` · `ve formátu pdf` · `pracovní sešit` |
 | 🇭🇺 | `nyomtatható pdf` · `feladatlapok` · `kész sablonok` · `azonnali letöltés` · `pdf útmutató` |
 | 🇳🇱🇧🇪 | `printbare werkbladen` · `werkbladen pdf` · `kant-en-klare sjablonen` · `direct downloaden` · `stappenplan pdf` |
+| 🇯🇵 | `印刷して使える` · `PDF教材` · `テンプレート集` · `ワークシート` · `早見表` · `書き込み式 シート` · `問題集 PDF` · `買い切り` |
+| 🇹🇼 | `可列印` · `PDF 下載` · `學習單` · `範本 下載` · `懶人包 PDF` · `考古題 PDF` · `電子檔` · `一次買斷` |
+| 🇰🇷 | `출력용` · `인쇄용 PDF` · `PDF 다운로드` · `워크시트` · `요약노트` · `굿노트 속지` · `기출문제 PDF` · `평생 소장` |
 
 > La nube tiene unas 40 huellas por idioma (`cazas/nube/semillas.md` §1, revisadas por
 > revisor-traducciones). Estas son las de formato PDF; para barrer a fondo un mercado del Este
@@ -372,7 +384,7 @@ Las marcas personales fuertes (un coach/gurú con nombre propio, cara, autoridad
 > ⚠️ **No descartar por "no veo botón".** En VSL/TSL el CTA aparece tarde a propósito. La pregunta correcta no es "¿hay botón ahora?" sino **"¿esta página está diseñada para venderme algo?"**: ¿hay un video con una promesa, una oferta insinuada, un producto prometido adelante? Si sí → PASA (anotar "VSL con botón diferido"). Confirmar el precio/checkout es ideal, pero su ausencia en los primeros minutos **no** lo invalida.
 
 **Qué es PASA vs FALSO POSITIVO:**
-- ⛔ **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** si el clic va a `api.whatsapp.com` / `wa.me` o el anuncio es de «enviar mensaje», es **❌ WhatsApp** aunque tenga 10+ con 7+ días. No hay ficha ni re-conteo.
+- ⛔ **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** si el clic va a `api.whatsapp.com` / `wa.me` o el anuncio es de «enviar mensaje», es **❌ WhatsApp** aunque tenga 10+ con 7+ días. No hay ficha ni re-conteo. **LINE** (`line.me`, `lin.ee`) y **KakaoTalk** (`pf.kakao.com`) cuentan igual desde el 2026-12-01.
 - ✅ **PASA**: el clic termina en una VSL/TSL/quiz/checkout **diseñada para vender un infoproducto** — hay promesa + video/oferta, aunque el botón esté diferido.
 > 🚩 **Falso positivo nuevo: AD ARBITRAGE disfrazado de nicho.** Páginas que parecen estar en el nicho pero son **granjas de contenido monetizadas con display**: no venden, cobran por el clic. **Se detecta en un segundo mirando los títulos de creativo de la misma página**: si mezclan temas sin relación, es arbitraje.
 >
@@ -593,9 +605,10 @@ Si encontrás un winner fuerte, chequeá si el mismo ángulo está libre en otro
 - 🇺🇸 🇬🇧 🇨🇦 🇦🇺 — el bloque inglés
 - 🇮🇹 🇫🇷 🇩🇪 🇵🇹 🇦🇹 🇨🇭 🇳🇱 🇧🇪 — Europa occidental
 - 🇷🇴 🇵🇱 🇨🇿 🇭🇺 — el Este
+- 🇯🇵 🇹🇼 🇰🇷 — Asia (sumada el 2026-12-01)
 
-**Los 22 son destino y fuente** (igual que en las rutinas de la nube): se vende en cualquiera de
-ellos. **Orden de prioridad de destino:** 1) inglés (US/GB/CA/AU), 2) Europa occidental, 3) el
+**Los 25 son destino y fuente** (igual que en las rutinas de la nube): se vende en cualquiera de
+ellos. Asia todavía no tiene lugar en el orden de prioridad: lo fija Carlos. **Orden de prioridad de destino:** 1) inglés (US/GB/CA/AU), 2) Europa occidental, 3) el
 Este, 4) Latam (BR y el bloque hispano). Latam va último por **ticket**, no por demanda: R$ 9,90-37
 en 🇧🇷 contra los US$ 30-109 de 🇺🇸🇪🇺. El ticket se anota siempre en moneda local.
 

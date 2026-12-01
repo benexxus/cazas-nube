@@ -37,7 +37,7 @@ evidencia.
 | Señal | < 4 | a lo sumo una línea de señal, sin re-conteo |
 
 - **Re-conteo cada 3 días (Carlos, 2026-11-23):** toda fecha de re-conteo es **hoy + 3 d**. Al re-contar, la oferta sigue si conserva **10+ con 7+ días** en ese país, sin importar cuántos apagó. **Nunca un porcentaje.** Si baja de 10 → cerca o vigilancia con nueva fecha a +3 d.
-- **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** venta por WhatsApp/Messenger o mensaje directo = descarte, aunque pase la vara.
+- **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** venta por WhatsApp/Messenger o mensaje directo = descarte, aunque pase la vara. **Desde el 2026-12-01 vale igual para LINE y KakaoTalk** (Asia: «LINEで無料鑑定», «카카오톡 채널»).
 - **Un solo número en todos los países**, sin vara por región.
 - **Whale = 100+ sobrevivientes**, una oferta, un país. Un whale **no se salta el gate**.
 - **Reporte:** el veredicto — «pasa», «cerca», «vigilancia». El conteo crudo
@@ -174,6 +174,7 @@ cambió, no se menciona.
 | Producto (ficha en el cerebro) | Operador | `page_id` | Estado |
 |---|---|---|---|
 | 60 Esercizi per Ciclisti | Lorenz Varen | `1351005084760173` | Idea · candidata B |
+| スイムコーチ ドリル大全200 · セラピー・ビジュアル・アトラス (🇯🇵) | Northpage (portafolio, Impultienda en yenes) | `109412195383990` | Observar · re-conteo 2026-12-04 |
 | Adult Voice & Resonance Clinical System | Adult Voice & Resonance | `1239610002573947` | Idea |
 | Begin Early Activities | Rachel Bennett | `280579905138659` | Idea |
 | Building Defects Atlas | Fernanda Oller | `1262265860313000` | Idea |
