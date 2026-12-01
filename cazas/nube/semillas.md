@@ -398,6 +398,25 @@ música, ajedrez y dibujo, «para principiantes» traía tiendas, así que van c
 - *vecino* (10): `공무원 기출` · `토익 단어` · `수능 요약노트` · `한능검` · `공인중개사 기출` · `전기기사 필기` · `사회복지사 1급` · `간호사 국시` · `컴활 1급` · `정보처리기사 필기`
 - *exploración* (5): `굿노트 가계부` · `심리상담사 자격증` · `영어회화 패턴` · `일본어 독학` · `강아지 훈련`
 
-> Asia tiene poca exploración propia (15): el resto sale de §2-§4 en el idioma nativo. En los exámenes de Japón y Corea
-> es probable que dominen las plataformas grandes (スタディング, ユーキャン, 해커스, 공단기): se cuentan igual, sin suponer.
-> Para más, Carlos pide «armá keywords nuevas» para Asia (la fábrica con Trends).
+> **Tanda 2 de Asia (2026-12-01, abajo):** Google Trends de los últimos 3 meses en JP, TW y KR (18 consultas, 90 créditos),
+> más el calendario de exámenes; la revisó revisor-traducciones (82 → 60 tal cual, 7 corregidas, 15 sacadas). En los
+> exámenes de Japón y Corea es probable que dominen las plataformas grandes (スタディング, ユーキャン, 해커스, 공단기): se
+> cuentan igual, sin suponer. **Sacadas, no volver a cargarlas:** exámenes con curso presencial obligatorio (美容師,
+> 整理師, 社區總幹事), franquicias y apertura de locales (飲食店 開業, 餐飲 開店, 카페 창업), vender en Shopee / Smart Store /
+> Coupang (captan por LINE o KakaoTalk), nudos de pesca (gratis y tiendas), plantillas de manuales (apps), 在家自學 (niños).
+
+**Japonés (ASIA: JP) — tanda 2**
+- *exploración* (12): `足つぼ 図解` · `ツボ 早見表` · `ストレッチ 図解` · `筋トレ メニュー表` · `ゴルフ スイング 図解` · `果樹 剪定 図解` · `家庭菜園 栽培カレンダー` · `ギター 独学 教材` · `営業 トーク スクリプト` · `クレーム対応 マニュアル` · `接客 マニュアル` · `手話 独学`
+- *vecino* (14): `愛玩動物看護師 国家試験` · `臨床検査技師 国家試験` · `作業療法士 国家試験` · `歯科衛生士 国家試験` · `医療事務 独学` · `応用情報 過去問` · `基本情報 過去問` · `英検 ライティング` · `英検 準2級` · `小学校教員 資格認定試験` · `インテリアコーディネーター 独学` · `MOS 独学` · `漢検 過去問` · `給水装置工事主任技術者 過去問`
+
+**Chino tradicional (ASIA: TW) — tanda 2**
+- *exploración* (10): `鋼琴 自學 教材` · `吉他 自學 教材` · `重訓 菜單` · `穴位 圖解` · `伸展 圖解` · `果樹 修剪` · `銷售 話術` · `客訴 處理 SOP` · `手語 自學` · `微積分 自學`
+- *vecino* (11): `備審資料 模板` · `理財規劃 證照` · `信託 證照` · `職安 考古題` · `TQC 證照` · `學測 英文作文` · `營養師 國考` · `物理治療 國考` · `藥師 國考` · `醫檢師 國考` · `放射師 國考`
+
+**Coreano (ASIA: KR) — tanda 2**
+- *exploración* (9): `기타 독학 교재` · `피아노 독학 교재` · `그림 독학 교재` · `지압 혈자리` · `스트레칭 루틴` · `과일나무 가지치기` · `영업 화법` · `고객 응대 매뉴얼` · `수어 독학`
+- *vecino* (11): `GSAT 기출` · `인적성 기출` · `NCS 기출` · `SKCT 기출` · `JLPT N3 기출` · `임용고시 기출` · `SQLD 기출` · `ADsP 기출` · `ITQ 기출` · `토익스피킹 템플릿` · `검정고시 기출`
+
+> Con las dos tandas, Asia tiene **46 de exploración** (unas 7-8 corridas a 6 por día) y **71 vecino**. Lengua de señas
+> (手話, 手語, 수어) salió en alza en los tres países: es el molde de [[50-aulas-prontas-de-libras]] 🇧🇷. Cuando la nube
+> avise «huellas agotadas» en japonés, chino o coreano, Carlos pide otra tanda.

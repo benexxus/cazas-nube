@@ -228,17 +228,18 @@ con un molde fuera de esta lista es **🆕 molde nuevo** y se suma acá en el pr
 El reparto lo cambia **solo Carlos**, mirando el tablero semanal de motores (`NUBE.md` §7, Etapa 2.6), que
 incluye una alarma si en la semana no apareció ningún molde nuevo.
 
-## 10. Fábrica de keywords — los 11 idiomas tienen lista (Carlos, 2026-11-29; PC y nube)
+## 10. Fábrica de keywords — los 14 idiomas tienen lista (Carlos, 2026-11-29; Asia el 2026-12-01; PC y nube)
 
 Las 6 keywords de la fábrica que lleva cada corrida en exploración (y las «vecino» del motor 2) salen de
 `semillas.md` §5. Las arma Opus en la PC, a pedido de Carlos («armá keywords nuevas»), con Google Trends
-sembrado con un tema concreto, el calendario de exámenes y el revisor nativo. Hoy hay **365**:
+sembrado con un tema concreto, el calendario de exámenes y el revisor nativo. Hoy hay **482**:
 
 | Tanda | Idiomas | Keywords |
 |---|---|---|
 | 1 | EN · PT · FR · IT | 148 |
 | 2 | ES · DE · NL · RO · PL · CZ · HU | 166 |
 | Refuerzo | RO · PL · CZ · HU (el Este tiene 93 de exploración) | 51 |
+| ASIA 1 y 2 | JA · ZH-TW · KO (2026-12-01; 46 de exploración, 71 vecino, más 65 huellas en §1) | 117 |
 
 **Cuando armes vos una keyword** (huella, molde × tema, momento), evitá lo que el revisor sacó en la fábrica.
 Esto trae servicios, apps o productos físicos en vez de un infoproducto:

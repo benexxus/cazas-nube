@@ -147,7 +147,7 @@ las 5 sesiones de la nube.**
 ### 🏭 Fábrica de keywords (en la PC, a pedido: «armá keywords nuevas»)
 
 Las 12 de exploración salen primero de una lista ya filtrada (`cazas/nube/semillas.md` §5), no del
-azar. Las dos primeras tandas se armaron el 2026-11-29 y cubren los 11 idiomas. Se rehace cuando Carlos la pide o
+azar. Las dos primeras tandas se armaron el 2026-11-29 y cubren los 11 idiomas; ASIA (japonés, chino tradicional y coreano) tiene dos tandas desde el 2026-12-01. Se rehace cuando Carlos la pide o
 cuando la nube avisa «huellas agotadas en <idioma>».
 
 1. **Fuentes, en este orden:**
