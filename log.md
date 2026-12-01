@@ -93,3 +93,5 @@
 ## [2026-11-30] caza-auto | ESTE B perforar educacion-especial + embudo 20 keywords en 5 motores → 1 candidato a bandeja
 
 ## [2026-12-01] caza-auto | EN B perforar planillas + diy + embudo 20 keywords en 5 motores → 0 candidatos a bandeja
+
+## [2026-12-01] caza-auto | BR C operadores + embudo 20 keywords en 5 motores → 3 candidatos a bandeja

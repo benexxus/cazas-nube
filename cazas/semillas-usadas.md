@@ -855,3 +855,23 @@ nunca se reescribe.
 | 2026-12-01 | EN (mar 01:10) | exploración-molde | coin identification guide | coin identification guide (US GB CA AU) | ninguna (Best Books World < 7 d) | — |
 | 2026-12-01 | EN (mar 01:10) | exploración-momento | eviction notice templates | eviction notice templates (US GB CA AU) | ninguna (0 activos) | — |
 | 2026-12-01 | EN (mar 01:10) | exploración-momento | bankruptcy checklist | bankruptcy checklist (US GB CA AU) | ninguna | — |
+| 2026-12-01 | BR (mar 01:35) | espejo | kit luto | kit luto (BR) | NeuroKit Clínico [pasa 9 / 9 luto; TCC 21 / 21], Biblioteca Clínica PSI [cerca 8 / 9], Psicóloga Gracy Yasmin [<4] | material-clinico-psicologos (alta tarjeta) |
+| 2026-12-01 | BR (mar 01:35) | espejo | atlas ventilação mecânica | atlas ventilação mecânica (BR) | Visualiza Estudos [vigilancia 9 / 12 página] | — |
+| 2026-12-01 | BR (mar 01:35) | espejo | caderno de sentimentos | caderno de sentimentos (BR) | ninguna (novelas, cursos; Sofía Ramírez 14 [no verificada, curso]) | — |
+| 2026-12-01 | BR (mar 01:35) | vecino | concurso PRF | concurso PRF (BR) | Ouse Passar 15 [no verificada, cursos], Elite Concursos [<4] | — |
+| 2026-12-01 | BR (mar 01:35) | vecino | concurso Banco do Brasil | concurso Banco do Brasil (BR) | ninguna (ruido: la frase no aparece) | — |
+| 2026-12-01 | BR (mar 01:35) | vocabulario | bônus incluso | bônus incluso (BR) | ninguna (cursos; Instituto Filipe Ferrara 9 [gate C]) | — |
+| 2026-12-01 | BR (mar 01:35) | operadores | caderno terapia ocupacional | caderno terapia ocupacional (BR) | Notion Estudos [10 / 10 de 11-29, re-conteo 12-04] | — |
+| 2026-12-01 | BR (mar 01:35) | operadores | atlas anatomia | atlas anatomia (BR) | Guia do Fisioterapeuta [0 / 10, de hoy], Ana Julia [<7 d] | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-fábrica | planilha orçamento obra | planilha orçamento obra (BR) | Engenharia do Orçamento [vigilancia 0 / 35, re-conteo 12-04], Gestão de obra na prática [0 / 12 hoy] | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-fábrica | diagnóstico automotivo | diagnóstico automotivo (BR) | ninguna (talleres y escáneres) | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-fábrica | dinâmicas de grupo | dinâmicas de grupo (BR) | 52 Estudos Bíblicos para Homens [pasa 25 / 46] | religioso/estudios-biblicos-pdf |
+| 2026-12-01 | BR (mar 01:35) | exploración-fábrica | declarar imposto de renda | declarar imposto de renda (BR) | ninguna (contadores; Declarando Bitcoin 4 [<10], GJ Treinamentos 9 [curso, no verificada]) | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-fábrica | modelos segurança do trabalho | modelos segurança do trabalho (BR) | Sr. SMS [recontar PC, plataforma SST] | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-fábrica | planilha controle de estoque | planilha controle de estoque (BR) | ninguna (software de gestión; AMG Fiscal 2 [<4]) | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-huella | material em pdf | material em pdf (BR) | Nutri em Ordem [recontar PC, 50 visibles de hoy], Edital Master [recontar PC], Cinara Pavesi [excluido: manualidades] | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-huella | planner digital | planner digital (BR) | Planner Lovers [pasa ≥ 26 / 50] 🆕 | productividad-organizacion/planners-digitales |
+| 2026-12-01 | BR (mar 01:35) | exploración-molde | modelos contrato aluguel | modelos contrato aluguel (BR) | Kit Contrato Pronto 2 [<4], Gerador de Contratos 2 [<4], Contrato Agora 1 [<4] | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-molde | planilha de precificação salão | planilha de precificação salão (BR) | Impulso Consultoria 3 [<4], Lucro Na Mesa 1 [<4] | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-momento | perda de pet | perda de pet (BR) | ninguna (veterinarias y red de cuentas falsas) | — |
+| 2026-12-01 | BR (mar 01:35) | exploración-momento | aposentadoria planejamento | aposentadoria planejamento (BR) | SimplesInvest 5 «Mapas do Método MAIS» [<10, mapas FIIs] | — |
