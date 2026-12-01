@@ -895,3 +895,23 @@ nunca se reescribe.
 | 2026-12-01 | ES (mar 02:05) | exploración-molde | plantillas tatuador | plantillas tatuador (CO MX ES CL PE) | Kit Tatuador Digital 0 activos (ALL 306) [cementerio] | — |
 | 2026-12-01 | ES (mar 02:05) | exploración-momento | quiebra | quiebra (CO MX ES CL PE) | ninguna (micro-dramas y subastas) | — |
 | 2026-12-01 | ES (mar 02:05) | exploración-momento | emigrar con hijos | emigrar con hijos (CO MX ES CL PE) | ninguna (despachos migratorios; Renata Sujto 2 [<4]) | — |
+| 2026-12-01 | ESTE (mar 06:05) | espejo | studii biblice | studii biblice (RO) | ninguna (editoriales/iglesias gratis) [<4] | — |
+| 2026-12-01 | ESTE (mar 06:05) | espejo | planer cyfrowy | planer cyfrowy (PL) | Happy Monday Planners 10 / 10 [pasa] · Eplanery PL 11 partido en 4 SKUs [<4 por oferta] | planners-digitales PL (tarjeta) |
+| 2026-12-01 | ESTE (mar 06:05) | espejo | myšlenkové mapy angličtina | myšlenkové mapy angličtina (CZ) | ninguna (0 activos, ALL 5) | — |
+| 2026-12-01 | ESTE (mar 06:05) | vecino | matura matematyka | matura matematyka (PL) | ninguna con PDF (academias y tutoría; Matematyka bez Strachu 6 [<4]) | — |
+| 2026-12-01 | ESTE (mar 06:05) | vecino | érettségi tételek | érettségi tételek (HU) | ninguna (4 ads) | — |
+| 2026-12-01 | ESTE (mar 06:05) | vocabulario | v obrázcích | v obrázcích (CZ) | Fenix Library 12 [<10 por oferta] · Studio Facile 7+3 [ya cazado] · Expert Guides 11 [<4 sobrev.] | — |
+| 2026-12-01 | ESTE (mar 06:05) | operadores | fenix-books | fenix-books (HU) | Fenix Library 35 [ya en bandeja] | — |
+| 2026-12-01 | ESTE (mar 06:05) | operadores | atlas terapeutic | atlas terapeutic (RO) | Atlas Terapeutic Vizual 8 [<10, SKU nuevo] | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-huella | curs video | curs video (RO) | ninguna (cursos de marca personal/acreditados; 50 de 211) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-huella | tabulka v excelu | tabulka v excelu (CZ) | ninguna (SaaS y físicos) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-molde | wzory umów najmu | wzory umów najmu (PL) | ninguna (Legalny Lokal 1 ad [<4]) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-molde | HACCP sablonok | HACCP sablonok (HU) | ninguna (consultoría) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-momento | ghid divorț | ghid divorț (RO) | ninguna (Impulso Digital 6, < 7 d) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-momento | nyugdíjba vonulás | nyugdíjba vonulás (HU) | ninguna (ruido) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-fábrica | somnul bebelușului | somnul bebelușului (RO) | ninguna (físico; Somnorila HUB 2 [<4]) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-fábrica | szkoła rodzenia online | szkoła rodzenia online (PL) | ninguna (Szkoła Rodzenia Supermama 4 [<4]) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-fábrica | zavádění příkrmů | zavádění příkrmů (CZ) | ninguna (marca personal) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-fábrica | hozzátáplálás | hozzátáplálás (HU) | ninguna (marcas y tiendas; Nestlé 10 no infoproducto) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-fábrica | coduri eroare centrală | coduri eroare centrală (RO) | ninguna (0 activos, ALL 7) | — |
+| 2026-12-01 | ESTE (mar 06:05) | exploración-fábrica | zarządzanie gniewem | zarządzanie gniewem (PL) | ninguna (0 activos, ALL 105: novelas) | — |
