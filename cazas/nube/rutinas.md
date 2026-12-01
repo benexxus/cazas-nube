@@ -12,7 +12,7 @@ Entorno: `env_01HHJfWCw4kCngd7cw3uj5Lq` (Default). Creadas el 2026-11-20. Conect
 | ES (CO, MX, ES, CL, PE) | `trig_01LiEvqkcztqFh7GXYYUykL9` | `0 2 * * *` | 02:00 | claude-sonnet-5-5 |
 | EU (IT, FR, DE, PT, AT, CH, NL, BE) | `trig_019k6LjHpK6CZdz7WPeVaDka` | `30 2 * * *` | 02:30 | claude-sonnet-5-5 |
 | ESTE (RO, PL, CZ, HU) | `trig_01BoJZKpXC27ThoBVTDXipJM` | `0 6 * * *` | 06:00 | claude-sonnet-5-5 |
-| ASIA (JP, TW, KR) | `ASIA_ID` | `30 6 * * *` | 06:30 | claude-sonnet-5-5 |
+| ASIA (JP, TW, KR) | `trig_0176UXG94z72UBCKQCCwTuXS` | `30 6 * * *` | 06:30 | claude-sonnet-5-5 |
 
 > Tabla corregida el 2026-12-01 con los cron reales de la API (desde el 23/24-nov usan `CRON_TZ=Europe/Madrid`, así que
 > no cambian con el horario de verano). ASIA sumada por Carlos el mismo día, a las 06:30.
