@@ -235,7 +235,7 @@ títulos nuevos a «Ofertas conocidas»; las páginas que reciben tarjeta entran
 | ESTE | Emocjonalna Równowaga (alta 11-29) | `985782267945804` | PL | «Sekret Szczęśliwych Żon» (`magiaprzyciagania.pl/kup`) · títulos «Odzyskaj Wsparcie i Miłość Męża», «Odzyskaj Czułość Męża» · 11-29: ≥ 31 / 71 · 11-30: ≥ 34 / 64 | 2026-11-30 |
 | ESTE | Lunara (alta 11-30) | `1477176142147581` | CZ | «Nikdo mi to neřekl» (`nikdo-mi-to-nerekl.impultienda.ar`) · 11-30: CZ 12 / 12 (tanda del 11-18), ALL 28; re-conteo 12-03 | 2026-11-30 |
 | ESTE | Happy Monday Planners (alta 12-01) | `444522892081056` | PL | «Planer cyfrowy 2027 – 530 stron» (`happymondayplanners.pl`) · 12-01: PL 10 / 10 (tanda 10-27/31; Black Week 11-23 apagada), re-conteo 12-04 | 2026-12-01 |
-| ASIA | Northpage (alta 12-01, barrido de prueba en Japón) | `109412195383990` | JP | «スイムコーチ ドリル大全200» (`swimcoach-jp.impultienda.ar`) · «セラピー・ビジュアル・アトラス» (`therapy-atlas-jp.impultienda.ar`) · también `lgjpilates-jp`, `facial-esthe-jp`, `ef-shien-jp`, `sportsmental-jp`, `ikiiki-rec-jp`, `legestejuste-jp` · 12-01: natación 20 / 21, atlas 30 / 40; re-conteo 12-04 | 2026-12-01 |
+| ASIA | Northpage (alta 12-01, barrido de prueba en Japón) | `109412195383990` | JP KR | «スイムコーチ ドリル大全200» (`swimcoach-jp.impultienda.ar`) · «セラピー・ビジュアル・アトラス» (`therapy-atlas-jp.impultienda.ar`) · también `lgjpilates-jp`, `facial-esthe-jp`, `ef-shien-jp`, `sportsmental-jp`, `ikiiki-rec-jp`, `legestejuste-jp` · 12-01: natación 20 / 21, atlas 30 / 40, pilates con anatomía («重いスプリングより、中殿筋を») 16 / 20, esteticistas («自信のあるエステティシャンへ、¥3,980で。») 20 / 26; 🇰🇷 «심리상담 비주얼 아틀라스» 20 / 22; 🇹🇼 sin anuncios; re-conteo 12-04 | 2026-12-01 |
 
 ## Operadores a seguir (modo C)
 

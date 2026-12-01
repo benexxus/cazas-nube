@@ -174,7 +174,7 @@ cambió, no se menciona.
 | Producto (ficha en el cerebro) | Operador | `page_id` | Estado |
 |---|---|---|---|
 | 60 Esercizi per Ciclisti | Lorenz Varen | `1351005084760173` | Idea · candidata B |
-| スイムコーチ ドリル大全200 · セラピー・ビジュアル・アトラス (🇯🇵) | Northpage (portafolio, Impultienda en yenes) | `109412195383990` | Observar · re-conteo 2026-12-04 |
+| スイムコーチ ドリル大全200 · セラピー・ビジュアル・アトラス (🇯🇵, el atlas también 🇰🇷 20 / 22) · pilates 16 / 20 y esteticistas 20 / 26 (🇯🇵, señal) | Northpage (portafolio, Impultienda en yenes) | `109412195383990` | Observar · re-conteo 2026-12-04 |
 | Adult Voice & Resonance Clinical System | Adult Voice & Resonance | `1239610002573947` | Idea |
 | Begin Early Activities | Rachel Bennett | `280579905138659` | Idea |
 | Building Defects Atlas | Fernanda Oller | `1262265860313000` | Idea |
