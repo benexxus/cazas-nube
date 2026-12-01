@@ -99,3 +99,5 @@
 ## [2026-12-01] caza-auto | ES A huella + embudo 20 keywords en 5 motores → 2 candidatos a bandeja
 
 ## [2026-12-01] caza-auto | ESTE C operadores + embudo 20 keywords en 5 motores → 1 candidato a bandeja
+
+## [2026-12-01] caza-auto | EU B perforar + embudo 20 keywords en 5 motores → 1 candidato a bandeja

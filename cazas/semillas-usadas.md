@@ -915,3 +915,23 @@ nunca se reescribe.
 | 2026-12-01 | ESTE (mar 06:05) | exploración-fábrica | hozzátáplálás | hozzátáplálás (HU) | ninguna (marcas y tiendas; Nestlé 10 no infoproducto) | — |
 | 2026-12-01 | ESTE (mar 06:05) | exploración-fábrica | coduri eroare centrală | coduri eroare centrală (RO) | ninguna (0 activos, ALL 7) | — |
 | 2026-12-01 | ESTE (mar 06:05) | exploración-fábrica | zarządzanie gniewem | zarządzanie gniewem (PL) | ninguna (0 activos, ALL 105: novelas) | — |
+| 2026-12-01 | EU (mar 02:50) | espejo | lutto schede | lutto schede (IT CH) | Therapy Toolkit 21 [vista], ABA Tools 8 [kits infantiles], Impulso Digital CH 47 [<4] | — |
+| 2026-12-01 | EU (mar 02:50) | espejo | Trauerbewältigung Arbeitsblätter | Trauerbewältigung Arbeitsblätter (DE AT CH) | ninguna (cero también con ALL) [hueco] | — |
+| 2026-12-01 | EU (mar 02:50) | espejo | atlas anatomia yoga | atlas anatomia yoga (PT) | Atlas Asana Yoga Anatomia 10 [<4: todo del 11-30] | — |
+| 2026-12-01 | EU (mar 02:50) | vecino | exercices TCC | exercices TCC (FR BE CH) | Mindeva 17 [no: test], Cahiers Premium ≤2 [<4] | — |
+| 2026-12-01 | EU (mar 02:50) | vecino | schede psicopatologia | schede psicopatologia (IT CH) | Visiva Psicologia e Medicina 11 [vista], Elena Marchetti 5 [<4], Nexora CH 0 act. [recontar PC no] | — |
+| 2026-12-01 | EU (mar 02:50) | vocabulario | schede illustrate | schede illustrate (IT CH) | Marco Rinaldi CH 23 [vista], Martina Rossi CH 21 [vista], Tajtar IT 14 [<4: lote 11-29] | — |
+| 2026-12-01 | EU (mar 02:50) | operadores | impultienda schede | impultienda schede (IT CH) | Impulso Digital CH 47 [<4], Da Principiante a Fotografo 10 [<4: 11-30], Sillabe a Colori 6 | — |
+| 2026-12-01 | EU (mar 02:50) | operadores | impultienda Vorlagen | impultienda Vorlagen (DE AT CH) | Griffbereit 16 [vista], Bookbay Digital AT/CH 6 [<4: 11-27] | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-fábrica | modèle devis artisan | modèle devis artisan (FR BE CH) | ninguna (obras y artesanos) | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-fábrica | manuale HACCP | manuale HACCP (IT CH) | It Formazione 11 [gate: servicio/consultoría], Kapidea 5 | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-fábrica | Gefährdungsbeurteilung Vorlage | Gefährdungsbeurteilung Vorlage (DE AT CH) | ninguna (software 1) [hueco] | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-fábrica | businessplan schrijven | businessplan schrijven (NL BE) | ninguna (≤2 ads) | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-fábrica | controlo de stock | controlo de stock (PT) | ninguna (software) | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-fábrica | Kaltakquise Leitfaden | Kaltakquise Leitfaden (DE AT CH) | ninguna (empleo y gratis, ≤6) | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-huella | minicursus | minicursus (NL BE) | Irismedia BE 18 [<4: 11-28, gratis/lead] | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-huella | modèles prêts | modèles prêts (FR BE CH) | EDT Labs CH 17 / FR 27 [pasa] | profesiones/material-de-clase-listo/eu-matematicas-fr |
+| 2026-12-01 | EU (mar 02:50) | exploración-molde | lista prezzi idraulico | lista prezzi idraulico (IT CH) | ninguna (ALL: Franco Bellini 2, apps) | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-molde | Preisliste Handwerker | Preisliste Handwerker (DE AT CH) | ninguna (software) | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-momento | eerste baby checklist | eerste baby checklist (NL BE) | ninguna (≤4) | — |
+| 2026-12-01 | EU (mar 02:50) | exploración-momento | casamento checklist | casamento checklist (PT) | ninguna (servicios, ≤3) | — |
