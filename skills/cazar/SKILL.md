@@ -31,7 +31,7 @@ Skill autónoma. El argumento es el **nicho o keyword** a investigar (ej: "recet
 > de US$ 5-15 contra los 30-109 de 🇺🇸🇪🇺, así que la economía de la oferta cambia.
 2. Agrupa los resultados por anunciante y cuenta cuántos ads activos tiene cada uno.
 3. Se queda con los **winners duros**: **10+ ads que llevan 7+ días corriendo sobre LA MISMA OFERTA** (no por anunciante), contados **en el país cazado**, igual en todos los mercados. Los ads creados hoy no cuentan. Con 7-9 queda **cerca** y con 4-6 **en vigilancia**: no se descarta ni se entrega, se fija fecha de re-conteo.
-4. Les pasa el **gate de 5 filtros** (A marca personal · A-bis marketplace de expertos · B embudo · C back-end · **D entregable**) y descarta sin piedad lo que no podamos producir.
+4. Les pasa el **gate de 5 filtros** (A marca personal · A-bis marketplace de expertos · B embudo · C back-end · **D entregable**) más dos chequeos fijos (**WhatsApp afuera** y **local, no escala**) y descarta sin piedad lo que no podamos producir ni escalar.
 5. Los rankea por señales de escala y te devuelve la shortlist con link a la landing, cantidad de ads, antigüedad, el ángulo y **qué habría que producir para replicarlo**.
 6. **Cosecha los descartados** (Paso 4): ángulos, avatares, huecos geográficos, huecos de formato, anclas de precio y keywords probadas. Una caza sin candidatos modelables no es una caza fallida.
 
@@ -443,6 +443,23 @@ Buscar literalmente estas palabras en el texto de la página:
 1. **El creativo es video pero el entregable es PDF.** Pasa siempre: los anuncios se filman y el producto se imprime. Mirar el entregable en la landing, no el formato del anuncio. *(Caso: The Ascent Club entrega "Instant PDF download, 300 print-ready pages" con creativos en video.)*
 2. **"Video" como tema adentro del producto.** Un módulo llamado "cómo dar tu sesión por videollamada" dentro de un PDF no lo convierte en curso de video.
 
+### Chequeo fijo — ¿Escala a varios países? → si es local, DESCARTAR 🌍
+
+**Regla de Carlos del 2026-12-02. Es eliminatoria, aunque pase la vara.** El método es testear → escalar →
+**traducir**, así que la oferta tiene que poder venderse en otros mercados. Pregunta: *¿el producto se
+traduce a otro mercado sin reescribir el contenido?*
+
+- ❌ **«local, no escala»:** el contenido depende de **la ley, los impuestos, los trámites, un examen o una
+  certificación de un solo país**. Casos: *Mapa Fiscal 2027* 🇲🇽 (reforma fiscal, 13/32), *Guia
+  Reforma Tributária* 🇧🇷 (17/26), *Guia do Imóvel Rural* 🇧🇷 (CCIR, ITR y CAR, 10/21), *Edital
+  Ilustrado OAB* 🇧🇷 (14/55) y, el 23-nov, *416 mapas GCM Santana* 🇧🇷 (edital local).
+- ✅ **Escala:** el tema existe en todos los mercados aunque cambien los detalles. Por ejemplo, herencia,
+  anatomía, idiomas, oficios y pareja. Si una parte cita leyes de un país (*My Executor Kit* 🇦🇺),
+  se anota para adaptarla al modelar. No es descarte.
+- Lo que no escala es **el contenido, no el país**: ver [[ningun-pais-se-descarta]].
+- Va a la cosecha (Paso 4) como cualquier descarte. El ángulo y el formato se rescatan aunque la oferta no
+  sirva. Ejemplo: *«Cientos de páginas… o un mapa»*, rescatado de Mapa Fiscal.
+
 ## Señales de winner — escalera de certeza
 
 Cuanto más arriba, menos apuesta:
@@ -706,6 +723,10 @@ Cerrar con el veredicto (ENTRAR / SUBNICHO / DESCARTAR / WHALE) y, si aplica, el
 | **B** | Embudo | ¿La página está diseñada para vender un infoproducto? | Recorrer el funnel con el navegador hasta el precio |
 | **C** | Back-end | ¿El front-end se sostiene solo o es carnada? | Upsells, membresía, escalera visible |
 | **D** | **Entregable** | **¿Qué tendríamos que producir para replicarlo?** | Bloque "Course includes / What you get" + FAQ |
+
+Además van los dos chequeos fijos, también eliminatorios: **WhatsApp afuera** (venta por WhatsApp, LINE,
+KakaoTalk o mensaje directo) y **local, no escala** (ley, impuestos, trámites o examen de un solo país,
+Carlos 2026-12-02).
 
 Si falla uno, queda afuera **por más score que sacaría**. Un whale de 1.000 ads con marca personal, un advertorial que no vende nada, o una oferta de 41/41 sobrevivientes y 77 días que entrega **video**, NO son candidatos.
 

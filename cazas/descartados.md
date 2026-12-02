@@ -35,3 +35,8 @@ cierra el nicho.
 | Denise Hughes | `822503157602235` | dolor-y-movilidad | US | fábrica de churn (40+ activos del mismo día, 0 sobrev.) (importado del cerebro) | 🟡 re-medible | 2026-11-20 |
 | Impulso Digital — The Home Repair Notebook | `561844597003885` | profesiones/manuales-de-oficio | MX US | la oferta murió (0/0) (importado del cerebro) | 🟡 re-medible | 2026-11-20 |
 | Decoración con Globos de Cero a Pro (Magic Hands Creations Studio) | `1355989277604026` | manualidades (decoración con globos) | todos | nicho excluido: Carlos decidió que decorar con globos es manualidades (pasaba la vara en CO 45 / 45 y ES ≥ 32) | 🔴 permanente | 2026-11-30 |
+| Mapa Fiscal — «Mapa Fiscal 2027» | `1387458961125724` | impuestos | MX (y su copia en CO) | **local, no escala**: reforma fiscal de un solo país (13 / 32 MX el 02-12) | 🔴 permanente | 2026-12-02 |
+| Facilitaê — «Guia Visual da Reforma Tributária» | `220873114449117` | impuestos | BR | **local, no escala**: reforma tributaria brasileña (17 / 26 el 02-12) | 🔴 permanente | 2026-12-02 |
+| Facilitaê — «Guia Visual do Imóvel Rural» (CCIR, ITR, CAR) | `220873114449117` | impuestos | BR | **local, no escala**: trámites rurales que solo existen en Brasil (10 / 21 el 02-12) | 🔴 permanente | 2026-12-02 |
+| O Concurseiro Aprova — «Edital Ilustrado OAB» | `1113714935158012` | concursos | BR | **local, no escala**: examen de la OAB, solo Brasil (14 / 55 el 02-12) | 🔴 permanente | 2026-12-02 |
+| Happy Monday Planners | `444522892081056` | planners | PL | **marca personal**: la fundadora vende con su cara (TikTok revisado por Carlos) | 🔴 permanente | 2026-12-02 |

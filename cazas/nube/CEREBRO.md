@@ -38,6 +38,7 @@ evidencia.
 
 - **Re-conteo cada 3 días (Carlos, 2026-11-23):** toda fecha de re-conteo es **hoy + 3 d**. Al re-contar, la oferta sigue si conserva **10+ con 7+ días** en ese país, sin importar cuántos apagó. **Nunca un porcentaje.** Si baja de 10 → cerca o vigilancia con nueva fecha a +3 d.
 - **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** venta por WhatsApp/Messenger o mensaje directo = descarte, aunque pase la vara. **Desde el 2026-12-01 vale igual para LINE y KakaoTalk** (Asia: «LINEで無料鑑定», «카카오톡 채널»).
+- **Local, no escala, sin excepciones (Carlos, 2026-12-02):** si el contenido depende de la ley, los impuestos, los trámites, un examen o una certificación de **un solo país** (reforma fiscal, edital de concurso, examen de la orden, trámites rurales), es **descarte `[gate: local]`** aunque pase la vara. Ni tarjeta ni señal. Pregunta: ¿el producto se traduce a otro mercado sin reescribir el contenido? Lo que no escala es el contenido, no el país (ningún país se descarta). Casos: Mapa Fiscal 🇲🇽 13/32, Reforma Tributária 17/26, Imóvel Rural 10/21 y Edital OAB 14/55 🇧🇷.
 - **Un solo número en todos los países**, sin vara por región.
 - **Whale = 100+ sobrevivientes**, una oferta, un país. Un whale **no se salta el gate**.
 - **Reporte:** el veredicto — «pasa», «cerca», «vigilancia». El conteo crudo

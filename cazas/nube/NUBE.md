@@ -96,6 +96,10 @@ navegador; acá no hay navegador y el disco es un clon de git.
   desde la nube): con la landing que trajo `firecrawl_scrape`, anotá qué vende, el precio y el tipo
   (checkout / VSL; **WhatsApp = descarte `[gate: WhatsApp]`, sin excepciones**). Solo si Firecrawl falla en el snapshot y en la landing, la tarjeta dice
   «embudo no verificado desde la nube: verificar en la PC antes de decidir», con el motivo. Nunca se inventa.
+- **Local, no escala (Carlos, 2026-12-02):** con la landing abierta, preguntá si el producto se traduce a otro
+  mercado sin reescribir el contenido. Si depende de la ley, los impuestos, los trámites, un examen o una
+  certificación de **un solo país**, es **descarte `[gate: local]`**, aunque pase la vara. Casos: Mapa Fiscal 🇲🇽,
+  Reforma Tributária, Imóvel Rural y Edital OAB 🇧🇷. El ángulo se cosecha igual.
 - **Marca personal** se juzga en los anuncios (nombre de página = persona + cara en los títulos) **y en la
   landing**: pie de página, «quiénes somos» y links a redes que trajo Firecrawl. Si detrás hay una persona
   real que vende con su nombre o su cara, no clasifica. **Nunca escribirle a un vendedor** (ni WhatsApp, ni
