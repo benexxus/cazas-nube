@@ -4,20 +4,21 @@ Sos la sesión **FÁBRICA** del programa de caza de Carlos, corriendo **en la nu
 
 ## Arranque (en este orden)
 1. `NUBE.md` §2 pasos 1-2: pasarte a `main`, `git pull --rebase`, fecha en `Europe/Madrid`.
-2. Leé `skills/cazar/SKILL.md` §«🏭 Fábrica de keywords», `cazas/nube/semillas.md` §0 y §5 y `cazas/nube/CEREBRO.md` §0 (gate, nichos excluidos, «local, no escala»).
+2. Leé `skills/cazar/SKILL.md` §«🏭 Fábrica de keywords» y `cazas/nube/CEREBRO.md` §0 (gate, nichos excluidos, «local, no escala»). **`semillas.md` §5, la cola y los usados no se leen enteros** (pesan ~170 KB): el stock y los repetidos salen de `python3 cazas/nube/stock_fabrica.py` (§1 y §2). Si el script falla, volvé a la lectura completa y anotalo en `cazas/nube/log-nube.md`.
 3. Cargá con ToolSearch la herramienta de Google Trends de Firecrawl (`trends` / `related_queries`) y `ads_library_search`. Si Trends no aparece, la tanda se hace igual con las otras fuentes (así se hizo la tanda 1 de Asia) y lo anotás en `cazas/nube/log-nube.md`.
 
 ## 1. Qué idiomas se reponen
 - Los 14 idiomas con lista en §5: inglés · portugués · español · italiano · francés · alemán · neerlandés · rumano · polaco · checo · húngaro · japonés · chino tradicional · coreano.
-- Para cada idioma, contá sus keywords **«exploración» nunca usadas**: una keyword está usada si aparece en `cazas/semillas-usadas.md`, en `cazas/cola.md` o en `RAW/cazas-auto/` (`grep -rlFi -- "<keyword>"`).
-- Se reponen **los 3 idiomas con menos stock**, y solo si tienen **menos de 20** nunca usadas. Si ninguno baja de 20: una línea en `log.md` («fábrica <fecha>: stock suficiente, <idioma más bajo> con <n>»), commit, push y salir. No se fabrica por fabricar.
+- `python3 cazas/nube/stock_fabrica.py 20 3` cuenta, por idioma, las keywords **«exploración» nunca usadas** (usada = aparece en `cazas/semillas-usadas.md`, `cazas/cola.md` o `RAW/cazas-auto/`) y devuelve la línea `REPONER:`.
+- Se reponen **los idiomas de esa línea** (los 3 con menos stock, solo si tienen **menos de 20** nunca usadas). Si dice `REPONER: nada`: una línea en `log.md` («fábrica <fecha>: stock suficiente, <idioma más bajo> con <n>»), commit, push y salir. No se fabrica por fabricar.
 
 ## 2. La tanda (por idioma elegido)
 - Meta: **~30 keywords nuevas por idioma antes del revisor**, de las fuentes de la skill, en su orden. Trends **sembrado con un tema o molde concreto**, últimos 3 meses; **tope de 20 consultas a Trends por corrida** (≈ 100 créditos de Firecrawl). En ASIA, el foco es el material de trabajo para profesionales (`semillas.md` §5, Tanda 3) y la «Tanda 🟣» solo para ASIA.
 - **Filtro de potencial, 3 de 5**, y la lista de lo que no pasa, tal cual están en la skill.
 - **Local, no escala (Carlos, 2026-12-02):** nada cuyo contenido dependa de la ley, los impuestos, los trámites o un examen de **un solo país**. Las «vecino» (exámenes y concursos con fecha) solo si el examen existe en varios países o es una certificación internacional; si no, no entra.
 - Nichos excluidos fuera de ASIA: neurokids, recetarios, actividades para adulto mayor, manualidades. No se generan keywords de esos nichos salvo para la «Tanda 🟣» de ASIA.
-- Cruzá cada keyword contra lo ya usado y lo ya escrito (`semillas.md` entero, `semillas-usadas.md`, `cola.md`, `bandeja.md` vía `python3 cazas/nube/indice-cazas.py bandeja`, `descartados.md`) y sacá lo repetido.
+- **Repetidos, por script:** escribí las candidatas en un archivo temporal (una por línea, fuera del repo) y corré `python3 cazas/nube/stock_fabrica.py dup < /tmp/candidatas.txt`. Busca en `semillas.md`, `semillas-usadas.md`, `cola.md`, `bandeja.md`, `descartados.md` y `RAW/cazas-auto/`. Toda `REPETIDA` sale; solo siguen las `NUEVA`.
+- Para el formato del bloque nuevo no leas §5 entero: `grep -n "^\*\*<Idioma> (" cazas/nube/semillas.md` y Read de esas líneas con offset.
 - **Prueba de humo, opcional y barata:** si dudás de una keyword, una sola consulta `ads_library_search` en el país principal del idioma, `limit: 10`. Si trae solo academias, apps, servicios locales o ruido (mini-dramas en Asia), sale. Máximo 15 consultas en toda la corrida.
 
 ## 3. Revisión nativa (obligatoria)

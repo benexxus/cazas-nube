@@ -23,6 +23,7 @@ y al final la lista de consultas hechas (una línea cada una). Si son más de 20
 - Nada de Firecrawl ni de landings: esto es conteo. Tampoco se abren ofertas nuevas que aparezcan en la página: si hay un título nuevo con 10+ activos, va como una línea «SKU nuevo» en tu bloque, para que la caza o el barrido Opus lo vean.
 
 ## Veredicto (nunca un porcentaje: sigue si conserva 10+, sin importar cuántos apagó)
+**No lo calculás vos:** lo aplica `cazas/nube/agenda_cerrar.py` con esta tabla, igual en cada corrida (ver Salida). La tabla queda acá para que sepas qué significa cada emoji.
 | Ahora | Veredicto | Próxima fecha |
 |---|---|---|
 | 10+ sobrevivientes | ✅ sigue | hoy + 3 |
@@ -33,8 +34,9 @@ y al final la lista de consultas hechas (una línea cada una). Si son más de 20
 | 0 activos | ⏹️ apagada | sin fecha: se cierra |
 
 ## Salida
-- **Agenda:** con el número de línea del script, Read de esa línea (offset) y Edit; cada fila re-contada pasa a `hecho <hoy>` con el resultado en su columna; si lleva próxima fecha, **fila nueva** `pendiente` con esa fecha. Nunca se borran filas.
-- **Bandeja:** un bloque `### 🔁 Re-conteos de la nube <DD-MM-AA>` insertado justo debajo de `<!-- RECONTEOS-NUBE: ... -->` (`grep -n "RECONTEOS-NUBE"`, Read de esas líneas, Edit). Una línea por oferta × país: `Anunciante «oferta» 🇽🇽 antes → ahora veredicto · tandas · próxima fecha`, con ✅ primero, después 🟡 🔵 ⚪ ⏹️. Si no había nada vencido: una sola línea «<DD-MM-AA>: nada vencido».
+- **Agenda, en una sola llamada de Bash para todas las filas** (nunca Read + Edit fila por fila):
+  `python3 cazas/nube/agenda_cerrar.py <línea> <sobrevivientes> <activos> <tandas> <hoy> [joven] [nota]`, una línea por fila, con `<línea>` = el número que dio `indice-cazas.py agenda` y `joven` = fecha de inicio de la tanda activa más nueva que todavía no cumple 7 días (solo cuando hay 0-3 sobrevivientes y activos jóvenes). `nota` = el `⚠️ motivo` o el `SKU nuevo` del subagente. El script pone la fila en `hecho <hoy>`, agrega la fila `pendiente` siguiente si corresponde (nunca borra) y escribe por archivo temporal. Si una fila da error, se anota en el informe de RAW y se sigue con las demás.
+- **Bandeja:** un bloque `### 🔁 Re-conteos de la nube <DD-MM-AA>` insertado justo debajo de `<!-- RECONTEOS-NUBE: ... -->` (`grep -n "RECONTEOS-NUBE"`, Read de esas líneas, Edit). Las líneas son **las que imprimió el script, tal cual**, ordenadas ✅ 🟡 🔵 ⚪ ⏹️. Si no había nada vencido: una sola línea «<DD-MM-AA>: nada vencido».
 - Informe completo (cada consulta, conteos crudos, cortes) en `RAW/cazas-auto/YYYY-MM-DD-reconteos.md` con Write.
 - `log.md` al final (append): `## [YYYY-MM-DD] reconteos-nube | <n> re-contados → <a> ✅ <b> 🟡 <c> 🔵 <d> ⚪/⏹️`.
 - No tocás `cazas/cola.md`, `cazas/descartados.md`, `wiki/`, `skills/` ni `cazas/nube/`. Escribís solo `cazas/agenda-reconteos.md`, la bandeja (tu bloque y la lista «Para re-contar»), tu informe de RAW y `log.md`.
