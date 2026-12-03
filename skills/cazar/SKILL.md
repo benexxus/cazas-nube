@@ -148,7 +148,12 @@ lanzar ahí, no una búsqueda fallida. Una oferta que pasa con un molde fuera de
 **🆕 molde nuevo** y desde ahí alimenta los motores 1 a 3. **Total: 60 keywords nuevas por día entre
 las 5 sesiones de la nube.**
 
-### 🏭 Fábrica de keywords (en la PC, a pedido: «armá keywords nuevas»)
+### 🏭 Fábrica de keywords (en la PC a pedido: «armá keywords nuevas»; en la nube, los sábados)
+
+> Desde el 2026-12-03 también corre sola en la nube, los sábados a las 10:00 (Madrid), con
+> `cazas/nube/prompts/fabrica.md`: repone los 3 idiomas con menos de 20 keywords de exploración sin
+> usar. Stock y repetidos con `python3 cazas/nube/stock_fabrica.py` (y su modo `dup`); en la PC
+> conviene usar el mismo script en vez de leer los archivos enteros.
 
 Las 12 de exploración salen primero de una lista ya filtrada (`cazas/nube/semillas.md` §5), no del
 azar. Las dos primeras tandas se armaron el 2026-11-29 y cubren los 11 idiomas; ASIA (japonés, chino tradicional y coreano) tiene dos tandas desde el 2026-12-01. Se rehace cuando Carlos la pide o
