@@ -685,6 +685,27 @@ Juntas pesan ~6 k caracteres contra ~17 k de la página entera. Si una parte vue
 trae la página entera; nunca se descarta por un dato que no vino. El veredicto va a la tarjeta de la
 bandeja con una línea «Re-conteo PC <fecha>». Lo que la nube contó bien no se toca.
 
+## Scripts de tablero y mantenimiento (2026-12-03, auditoría de proceso) 🧰
+
+Salen de la auto-auditoría del 03-12: lo que antes se hacía a mano en cada pedido, ahora es un comando
+que da siempre el mismo resultado. Python real: `C:\Users\Carlos\AppData\Local\Programs\Python\Python312\python.exe -I`
+(nunca `python` del PATH). Los `.js` se pegan tal cual en `javascript_tool`.
+
+| Script | Para qué | Uso |
+|---|---|---|
+| [scripts/tablero.py](scripts/tablero.py) | ranking de «Candidatos vivos» (score ↓ · sobrevivientes ↓ · días ↓ · ticket ↓, con cambio fijo fechado) y chequeo tabla ↔ ficha ↔ índice | `tablero.py ranking --min-usd 13 --top 20` · `tablero.py chequear` |
+| [scripts/simbolos.py](scripts/simbolos.py) | cambiar un símbolo de la [[leyenda]] en todo lo vivo (nunca RAW/ ni log.md), pares a la vez para intercambios, con contexto y texto protegido | sin `--aplicar` simula; ver la ayuda del archivo |
+| [scripts/nube-sync.sh](scripts/nube-sync.sh) | clon/pull de `benexxus/cazas-nube` → comando → skill PC → repo → commit → push → verifica `origin/main` | `SCRATCH=<scratchpad> bash nube-sync.sh "<mensaje>" <comando>` |
+| [scripts/extraer-landing.js](scripts/extraer-landing.js) | precios, páginas, bumps, marca, testimonios en chat y salida a WhatsApp / LINE / Kakao de una landing en ~400 tokens | si `precios` sale vacío, recién ahí leer la página entera |
+
+- **La leyenda única** de símbolos vive en `Cerebro/wiki/estrategias/leyenda.md`; un cambio de símbolo
+  empieza ahí.
+- `tablero.py ranking` **no reemplaza el criterio**: ordena lo guardado. Las notas «① hoy» / «② hoy»
+  avisan que el último conteo ya cumple una señal que el score guardado no tiene: re-puntuar a pedido.
+- `extraer-landing.js` muestra el precio que la página le da a **esta** conexión (Impultienda
+  localiza: la landing de Pilates JP mostró US$ 24 desde acá y ¥3.980 en el checkout `?country=JP`). El
+  precio del mercado se toma del checkout con `?country=<XX>`.
+
 ## Output
 
 Devolver en el chat la **shortlist rankeada de 3-5 anunciantes** que pasaron TODOS los filtros (sobrevivientes suficiente **en el país cazado**, **+ Paso 3: no es marca personal, embudo verificado que vende un infoproducto**), cada uno con:
