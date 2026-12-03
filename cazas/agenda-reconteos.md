@@ -2,7 +2,28 @@
 
 Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, domingos 07:15 Madrid, pedida por Carlos el 2026-12-03) re-cuenta una vez por semana todo lo que venció y deja el antes → ahora en la bandeja (`🔁 Re-conteos de la nube`). Instrucciones: `cazas/nube/prompts/reconteos.md`.
 
-**Quién escribe acá:** toda rutina de caza que deja una señal 🟡 🔵 u observación con fecha de re-conteo agrega su fila (`NUBE.md` §6). Las filas no se borran: una fila re-contada pasa a `hecho` y, si sigue, se abre otra con la fecha nueva.
+**Quién escribe acá:** toda rutina de caza que deja una señal 🟡 🔵 u observación con fecha de re-conteo agrega su fila (`NUBE.md` §6). La PC también carga filas cuando Carlos pide una auditoría (Origen «PC · auditoría <fecha>»). Las filas no se borran: una fila re-contada pasa a `hecho` y, si sigue, se abre otra con la fecha nueva.
 
 | Fecha | Estado | Anunciante | page_id | País | Oferta (search_terms) | Antes | Ahora | Origen |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-06 | pendiente | Equilia | 1372790255922822 | CH | — (una sola oferta) | 183 / 224 · 29 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Acordes en Claro | 1205940002609789 | ES | bajo (landing elbajorevelado; la de guitarra no suma) | 154 / 166 · 25 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Labdigital | 1332998043219880 | US | van build | 117 / 125 · 19 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | KINEA / Didactalab | 1304154212788791 | IT | — (una sola oferta) | 79 / 79 · 17 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Labdigital | 1332998043219880 | US | anesthesia | 57 / 64 · 12 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Digital books | 1324311660754895 | US | farmstead | 48 / 55 · 9 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Sprachfluss-Karten | 1173721545831519 | DE | spanisch | 30 / 30 · 7 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Atril Estudio | 1282575998279080 | CO | psicología (la versión en inglés no suma) | 111 / 116 · 18 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Digital books | 1324311660754895 | US | neuromap | 50 / 55 · 10 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Sprachfluss-Karten | 1173721545831519 | DE | italienisch | 29 / 29 · 8 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Wren & Folio | 1512183731970548 | US | — (una sola oferta) | 32 / 36 · 7 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Visueller Therapie-Atlas | 1489239604267149 | DE | — (una sola oferta) | 48 / 75 · 22 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Camille Laurent | 1407481519105013 | BE | anatomie musculation (los packs bíblicos no suman) | 24 / 24 · 2 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Business Explained | 105964635528739 | US | consulting (solo la página del ebook; el quiz no suma) | 28 / 34 (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | セラピー · landing therapy-atlas-jp | 36 / 66 · 4 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | レク · landing ikiiki-rec-jp 🟣 | 30 / 32 · 2 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | ピラティス · landing lgjpilates-jp | 16 / 16 · 8 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | スイム · landing swimcoach-jp | 20 / 30 · 2 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | エステ · landing facial-esthe-jp | 20 / 30 · 2 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | 実行機能 · landing ef-shien-jp 🟣 | 20 / 33 · 2 tandas (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | 解剖学 · landing legestejuste-jp (👀 observación: valida con 2.ª tanda viva o 14+ d con 10+) | 20 / 24 · 1 tanda (03-12) | | PC · auditoría 03-12 |

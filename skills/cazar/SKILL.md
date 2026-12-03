@@ -465,6 +465,7 @@ traduce a otro mercado sin reescribir el contenido?*
 - ✅ **Escala:** el tema existe en todos los mercados aunque cambien los detalles. Por ejemplo, herencia,
   anatomía, idiomas, oficios y pareja. Si una parte cita leyes de un país (*My Executor Kit* 🇦🇺),
   se anota para adaptarla al modelar. No es descarte.
+- ✅ **Adaptado al país no es local (Carlos, 2026-12-03):** si el mismo formato se vende igual en otros mercados y solo cambia la parte legal (guías por cantón o estado, modelos de testamento del país), **clasifica**. Caso: Le Classeur Si Demain 🇨🇭 (Equilia, 183 / 224), el mismo molde que los kits de herencia y papeles de 🇬🇧 y 🇦🇺. Local es solo lo que no tiene equivalente afuera: un examen, una reforma o un trámite de un solo país.
 - Lo que no escala es **el contenido, no el país**: ver [[ningun-pais-se-descarta]].
 - Va a la cosecha (Paso 4) como cualquier descarte. El ángulo y el formato se rescatan aunque la oferta no
   sirva. Ejemplo: *«Cientos de páginas… o un mapa»*, rescatado de Mapa Fiscal.

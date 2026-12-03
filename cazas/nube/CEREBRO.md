@@ -43,6 +43,7 @@ evidencia.
 - **Re-conteo cada 3 días (Carlos, 2026-11-23):** toda fecha de re-conteo es **hoy + 3 d**. Al re-contar, la oferta sigue si conserva **10+ con 7+ días** en ese país, sin importar cuántos apagó. **Nunca un porcentaje.** Si baja de 10 → cerca o vigilancia con nueva fecha a +3 d.
 - **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** venta por WhatsApp/Messenger o mensaje directo = descarte, aunque pase la vara. **Desde el 2026-12-01 vale igual para LINE y KakaoTalk** (Asia: «LINEで無料鑑定», «카카오톡 채널»).
 - **Local, no escala, sin excepciones (Carlos, 2026-12-02):** si el contenido depende de la ley, los impuestos, los trámites, un examen o una certificación de **un solo país** (reforma fiscal, edital de concurso, examen de la orden, trámites rurales), es **descarte `[gate: local]`** aunque pase la vara. Ni tarjeta ni señal. Pregunta: ¿el producto se traduce a otro mercado sin reescribir el contenido? Lo que no escala es el contenido, no el país (ningún país se descarta). Casos: Mapa Fiscal 🇲🇽 13/32, Reforma Tributária 17/26, Imóvel Rural 10/21 y Edital OAB 14/55 🇧🇷.
+- **Adaptado al país no es local (Carlos, 2026-12-03):** si el mismo formato se vende igual en otros mercados y solo cambia la parte legal (guías por cantón o estado, modelos de testamento del país), **clasifica**. Caso: Le Classeur Si Demain 🇨🇭 (Equilia, 183 / 224), el mismo molde que los kits de herencia y papeles de 🇬🇧 y 🇦🇺. Local es solo lo que no tiene equivalente afuera: un examen, una reforma o un trámite de un solo país.
 - **Un solo número en todos los países**, sin vara por región.
 - **Whale = 100+ sobrevivientes**, una oferta, un país. Un whale **no se salta el gate**.
 - **Reporte:** el veredicto — «pasa», «cerca», «vigilancia». El conteo crudo
@@ -179,7 +180,18 @@ cambió, no se menciona.
 | Producto (ficha en el cerebro) | Operador | `page_id` | Estado |
 |---|---|---|---|
 | 60 Esercizi per Ciclisti | Lorenz Varen | `1351005084760173` | Idea · candidata B |
-| スイムコーチ ドリル大全200 · セラピー・ビジュアル・アトラス (🇯🇵, el atlas también 🇰🇷 20 / 22) · pilates 16 / 20 y esteticistas 20 / 26 (🇯🇵, señal) | Northpage (portafolio, Impultienda en yenes) | `109412195383990` | Observar · re-conteo 2026-12-04 |
+| therapy-atlas-jp 36 / 66 · 🟣 ikiiki-rec-jp 30 / 32 · lgjpilates-jp 16 / 16 · swimcoach-jp 20 / 30 · facial-esthe-jp 20 / 30 · 🟣 ef-shien-jp 20 / 33 (🇯🇵, auditoría 03-12; el atlas 🇰🇷 ~2 activos) · legestejuste-jp 20 / 24 en observación | Northpage (portafolio, Impultienda en yenes) | `109412195383990` | Idea · 6 candidatos vivos (auditoría 03-12) · re-conteo 2026-12-06 |
+| Le Classeur Si Demain 🇨🇭 183 / 224 | Equilia | `1372790255922822` | Idea · auditoría 03-12 ✅ #1 · whale |
+| El Bajo Revelado 🇪🇸 154 / 166 (+ guitarra mastilrevelado 11 / 15) | Acordes en Claro | `1205940002609789` | Idea · auditoría 03-12 ✅ #2 · whale |
+| Van Build Blueprint 🇺🇸 117 / 125 · Anesthesia Study System 🇺🇸 57 / 64 (+ cli 55 / 65, physioquickmaps 31 / 40) | Labdigital (red dgdownload) | `1332998043219880` | Idea · auditoría 03-12 ✅ #3 y #5 · whales |
+| Atlas de anatomía del yoga 🇮🇹 79 / 79 | KINEA / Didactalab | `1304154212788791` | Idea · auditoría 03-12 ✅ #4 · whale |
+| Farmstead 120 Projects 48 / 55 · Neuromap 50 / 55 🇺🇸 | Digital books (red dgdownload) | `1324311660754895` | Idea · auditoría 03-12 ✅ #6 y #9 · Farmstead whale |
+| Spanisch Illustriert 30 / 30 · Italienisch Illustriert 29 / 29 🇩🇪 | Sprachfluss-Karten | `1173721545831519` | Idea · auditoría 03-12 ✅ #7 y #10 · Spanisch whale |
+| Psicología en Mapas 🇨🇴 111 / 116 (+ inglés 69 / 75) | Atril Estudio | `1282575998279080` | Idea · auditoría 03-12 ✅ #8 · whale |
+| Circuit Bench 🇺🇸 32 / 36 | Wren & Folio | `1512183731970548` | Idea · auditoría 03-12 ✅ #11 |
+| Visueller Therapie-Atlas 🇩🇪 48 / 75 | Visueller Therapie-Atlas | `1489239604267149` | Idea · auditoría 03-12 ✅ #12 |
+| 150 fiches d'anatomie de la musculation 🇧🇪 24 / 24 (+ packs bíblicos 14 / 14 y 12 / 14) | Camille Laurent | `1407481519105013` | Idea · auditoría 03-12 ✅ #13 |
+| Consulting Management Explained 🇺🇸 28 / 34 | Business Explained | `105964635528739` | Idea · auditoría 03-12 ✅ #14 |
 | Adult Voice & Resonance Clinical System | Adult Voice & Resonance | `1239610002573947` | Idea |
 | Begin Early Activities | Rachel Bennett | `280579905138659` | Idea |
 | Building Defects Atlas | Fernanda Oller | `1262265860313000` | Idea |
