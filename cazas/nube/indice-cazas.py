@@ -21,6 +21,11 @@ Correr desde la raíz del clon. Solo librería estándar (Python 3.8+). No escri
 
   python3 cazas/nube/indice-cazas.py ids
       Todos los page_id ya vistos (bandeja + descartados + histórico), uno por línea.
+
+  python3 cazas/nube/indice-cazas.py agenda [AAAA-MM-DD] [máximo]
+      Lo que vence en cazas/agenda-reconteos.md: filas «pendiente» con fecha <= ese día (por defecto hoy),
+      la más vieja primero, hasta «máximo» (por defecto 40), cada una con su número de línea para editarla
+      sin leer la agenda entera. Al final, cuántas quedan para después y cuántas pendientes futuras hay.
 """
 import re, sys, datetime, pathlib, collections
 
@@ -154,6 +159,24 @@ def ids():
                            {i for f in FUENTES for i in re.findall(r"`(\d{13,17})`", leer(f)) if f.endswith("descartados.md")})))
 
 
+def agenda(fecha, maximo):
+    """Filas vencidas de la agenda de re-conteos, sin leerla entera."""
+    vencidas, futuras = [], 0
+    for i, l in enumerate(leer("cazas/agenda-reconteos.md").splitlines(), 1):
+        c = [x.strip() for x in l.strip().strip("|").split("|")]
+        if len(c) < 6 or not RX_FECHA.fullmatch(c[0]) or not c[1].lower().startswith("pendiente"):
+            continue
+        if c[0] <= fecha:
+            vencidas.append((c[0], i, l.strip()))
+        else:
+            futuras += 1
+    vencidas.sort()
+    for _, i, l in vencidas[:maximo]:
+        print(f"{i}: {l}")
+    print(f"{min(len(vencidas), maximo)} para hoy · {max(len(vencidas) - maximo, 0)} vencidas quedan para mañana"
+          f" · {futuras} pendientes futuras")
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
     a = sys.argv[1:]
@@ -170,5 +193,7 @@ if __name__ == "__main__":
         ya_visto(a[1:])
     elif a[0] == "ids":
         ids()
+    elif a[0] == "agenda":
+        agenda(a[1] if len(a) > 1 else hoy_iso, int(a[2]) if len(a) > 2 else 40)
     else:
         sys.exit(__doc__)

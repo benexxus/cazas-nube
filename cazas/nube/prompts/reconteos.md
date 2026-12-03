@@ -4,13 +4,18 @@ Sos la sesión **RECONTEOS** del programa de caza de Carlos, corriendo **en la n
 
 ## Arranque (en este orden)
 1. `NUBE.md` §2 pasos 1-3: pasarte a `main`, `git pull --rebase`, fecha en `Europe/Madrid`, cargar `ads_library_search` con ToolSearch (si falta: línea en `log.md` «reconteos — sin conector de Meta, no corrió», commit, push, salir).
-2. Leé `cazas/nube/CEREBRO.md` §1 (vara y conteo) y `cazas/agenda-reconteos.md` entero.
-3. **Primera corrida (la agenda no tiene filas):** armala vos. Buscá con `grep -n "e-conteo 20[0-9-]*\|re-contar 20[0-9-]*"` en `cazas/bandeja.md` (solo la parte de «Pendientes de revisión», hasta el primer `## ` siguiente) y en `cazas/cola.md` (árbol y «Ronda diaria de operadores») las fechas desde **hoy − 3** en adelante. Una fila por oferta × país con fecha; si una línea nombra varias ofertas o países, una fila por cada una. El page_id sale de la misma línea o de `python3 cazas/nube/indice-cazas.py ya-visto "<anunciante>"`. Sin page_id posible → la fila va igual con `page_id: ?` y en la corrida se busca por nombre con `search_terms` + país.
+2. Leé `cazas/nube/CEREBRO.md` §1 (vara y conteo). **La agenda no se lee entera:** `python3 cazas/nube/indice-cazas.py agenda <fecha Madrid>` devuelve solo lo vencido, con su número de línea. Si el script falla, leé la agenda entera y anotalo en `cazas/nube/log-nube.md`.
+3. **Primera corrida (la tabla no tiene ninguna fila: `grep -c "^| 20" cazas/agenda-reconteos.md` da 0):** armala vos. Buscá con `grep -n "e-conteo 20[0-9-]*\|re-contar 20[0-9-]*"` en `cazas/bandeja.md` (solo la parte de «Pendientes de revisión», hasta el primer `## ` siguiente) y en `cazas/cola.md` (árbol y «Ronda diaria de operadores») las fechas desde **hoy − 3** en adelante. Una fila por oferta × país con fecha; si una línea nombra varias ofertas o países, una fila por cada una. El page_id sale de la misma línea o de `python3 cazas/nube/indice-cazas.py ya-visto "<anunciante>"`. Sin page_id posible → la fila va igual con `page_id: ?` y en la corrida se busca por nombre con `search_terms` + país.
 
 ## Qué se re-cuenta
-Las filas de la agenda con estado `pendiente` y fecha ≤ hoy, **la más vieja primero, hasta 40 por corrida** (las que sobran quedan para mañana, sin cambiar la fecha).
+Lo que devuelve el script: filas `pendiente` con fecha ≤ hoy, **la más vieja primero, hasta 40 por corrida** (las que sobran quedan para mañana, sin cambiar la fecha). Si devuelve 0: la línea «nada vencido» en la bandeja, `log.md`, git y salir.
 
-## Cómo se cuenta (igual que la caza, `NUBE.md` §4 y `CEREBRO.md` §1)
+## Quién cuenta: un subagente Sonnet (decisión de Carlos, 2026-12-03, para ahorrar tokens)
+Las respuestas crudas de la API (hasta 50 anuncios cada una) **no entran a tu hilo**: se quedan en un subagente. Lanzá **un** `Agent` con `model: "sonnet"` (nunca Haiku: en las cazas fallaba y se pagaba dos veces) y pasale las filas vencidas tal cual, la fecha de hoy y las reglas de conteo de abajo. Su respuesta, **una línea por oferta × país y nada más**:
+`<línea de la agenda> · <sobrevivientes> / <activos> · <tandas> tandas · más vieja <fecha> · más nueva <fecha> · <⚠️ motivo si hay tope de 50 tras 3 cortes, zombi o relanzamiento, o «—»> · <SKU nuevo con 10+ activos, si vio alguno, o «—»>`
+y al final la lista de consultas hechas (una línea cada una). Si son más de 20 filas, dos subagentes de hasta 20 cada uno, en paralelo. Esperá a que vuelvan (`NUBE.md` §7.3); si uno falla, relanzá solo las filas que faltan. El veredicto, la próxima fecha y todas las escrituras las hacés vos.
+
+## Cómo se cuenta (lo que le pasás al subagente; igual que la caza, `NUBE.md` §4 y `CEREBRO.md` §1)
 - `ads_library_search` con `page_ids` + `countries: ["<país>"]` + `ad_active_status: ACTIVE`, y `search_terms` con el título de la oferta cuando la página vende más de una. **Siempre por oferta × país, cada anuncio una vez, con su propia fecha.**
 - Sobrevivientes = activos con `ad_delivery_start_time` ≤ hoy − 7 días. Se anota `sobrevivientes / activos` y la cantidad de tandas (fechas de inicio distintas entre los sobrevivientes).
 - Tope de 50 → cortar por oferta con `search_terms` (máximo 3 cortes, `NUBE.md` §7 Etapa 2.3). Si no baja de 50 y el piso no llega a 10 → línea en «Para re-contar en la PC» de la bandeja (`grep -n "RECONTAR:"`).
@@ -28,7 +33,7 @@ Las filas de la agenda con estado `pendiente` y fecha ≤ hoy, **la más vieja p
 | 0 activos | ⏹️ apagada | sin fecha: se cierra |
 
 ## Salida
-- **Agenda:** cada fila re-contada pasa a `hecho <hoy>` con el resultado en su columna; si lleva próxima fecha, **fila nueva** `pendiente` con esa fecha. Nunca se borran filas.
+- **Agenda:** con el número de línea del script, Read de esa línea (offset) y Edit; cada fila re-contada pasa a `hecho <hoy>` con el resultado en su columna; si lleva próxima fecha, **fila nueva** `pendiente` con esa fecha. Nunca se borran filas.
 - **Bandeja:** un bloque `### 🔁 Re-conteos de la nube <DD-MM-AA>` insertado justo debajo de `<!-- RECONTEOS-NUBE: ... -->` (`grep -n "RECONTEOS-NUBE"`, Read de esas líneas, Edit). Una línea por oferta × país: `Anunciante «oferta» 🇽🇽 antes → ahora veredicto · tandas · próxima fecha`, con ✅ primero, después 🟡 🔵 ⚪ ⏹️. Si no había nada vencido: una sola línea «<DD-MM-AA>: nada vencido».
 - Informe completo (cada consulta, conteos crudos, cortes) en `RAW/cazas-auto/YYYY-MM-DD-reconteos.md` con Write.
 - `log.md` al final (append): `## [YYYY-MM-DD] reconteos-nube | <n> re-contados → <a> ✅ <b> 🟡 <c> 🔵 <d> ⚪/⏹️`.
