@@ -152,6 +152,10 @@ navegador; acá no hay navegador y el disco es un clon de git.
   línea por ítem. Para insertar sin leer la bandeja entera: `grep -n "TARJETAS-<XX>" cazas/bandeja.md`, Read de
   esas 5 líneas (con offset) y Edit. Lo mismo para la lista «Para re-contar» (`grep -n "RECONTAR:"`) y para
   agregar al final de `cazas/semillas-usadas.md` (Read de las últimas 5 líneas).
+- **Agenda de re-conteos (desde el 2026-12-03):** cada señal 🟡 🔵 u observación que lleve fecha de re-conteo
+  suma además **una fila por oferta × país** al final de la tabla de `cazas/agenda-reconteos.md` (fecha ·
+  `pendiente` · anunciante · page_id · país · oferta / search_terms · conteo de hoy · — · tu sesión y fecha).
+  La rutina RECONTEOS (07:15) las re-cuenta el día que vencen.
 - Si nadie pasa la vara: **una sola línea** («<XX> <fecha>: nada que pase la vara; se barrió X, Y, Z»). Nunca
   rellenar.
 - Informe completo en `RAW/cazas-auto/YYYY-MM-DD-<xx>-<modo>-<nodo>.md`, con la sección «Cobertura». Actualizá tu nodo, tu bitácora y las trampas nuevas en `cazas/cola.md`.
