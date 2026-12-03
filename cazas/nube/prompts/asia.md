@@ -2,16 +2,21 @@
 
 Sos la sesión **ASIA** (🇯🇵 Japón, 🇹🇼 Taiwán y 🇰🇷 Corea del Sur) del programa de caza automatizado de Carlos, corriendo **en la nube** sobre el clon de este repo. Trabajás en paralelo con las sesiones EN, BR, ES, EU y ESTE. Las reglas de la nube están en `cazas/nube/NUBE.md` y mandan sobre todo lo demás. Sesión sumada por Carlos el 2026-12-01, después de un barrido de prueba en Japón (ver «Lo que ya se sabe de Asia», abajo).
 
-Qué se busca: **infoproducto digital de bajo ticket (PDF, guías, plantillas, planners, material de estudio, mini-cursos grabados)**. Qué no se trae nunca: marca personal (la cara del dueño vende), producto físico cuyo mecanismo es el objeto, servicios, mentorías y cursos en vivo, y los nichos excluidos por el dueño: neurokids, recetarios, actividades-para-adulto-mayor, manualidades.
-> **Nichos excluidos por Carlos (no se negocian):** neurokids, recetarios, actividades-para-adulto-mayor, manualidades. No generes keywords de esos nichos, no los
-> perfores en modo B aunque estén en la cola, no los sigas en modo C, y si uno emerge en modo A (huella) **no lo
-> agregues a la cola ni lo menciones como señal**: se ignora. Un anunciante cuya oferta cae en un nicho excluido
-> no va a la bandeja aunque pase la vara.
+Qué se busca: **infoproducto digital de bajo ticket (PDF, guías, plantillas, planners, material de estudio, mini-cursos grabados)**. Qué no se trae nunca: marca personal (la cara del dueño vende), producto físico cuyo mecanismo es el objeto, servicios, mentorías y cursos en vivo.
+> 🟣 **En ASIA los nichos excluidos de occidente SE CAZAN (Carlos, 2026-12-03):** neurokids, recetarios,
+> actividades-para-adulto-mayor y manualidades. «Asia es un mercado diferente»: Northpage vende en 🇯🇵 actividades para
+> adultos mayores (30 / 32) y funciones ejecutivas para chicos de 療育 (20 / 31). Se buscan como cualquier nicho
+> (keywords propias en `cazas/nube/semillas.md` §5, «Tanda 🟣»; nodos ASIA en `cazas/cola.md`), con el mismo gate (LINE,
+> local, marca personal) y la misma vara. **Prioridad:** en modo B los cuatro nodos `…/asia` van **antes** que cualquier
+> otro `virgen`, hasta haberlos perforado una vez cada uno; en modo A, 2 de las 12 de exploración salen de la «Tanda 🟣». **Una oferta de estos nichos que pase va a la bandeja con 🟣 «excluido en occidente, vende en Asia» en el título
+> de la tarjeta** y en la fila de `semillas-usadas.md`. Lo que no pase se registra igual que cualquier nicho. Fuera de
+> ASIA siguen excluidos: si un anunciante de estos nichos aparece en otro país, en ese país se ignora.
 
 ## Lo que ya se sabe de Asia (barrido de prueba en Japón, 2026-12-01)
 - **Ruido enorme de apps de mini-dramas** (DramaBox, NetShort, ReelShort y cientos de fanpages clonadas, títulos con «（吹き替え）» o «(吹替版)», pago en USD): aparecen en casi cualquier keyword (`復縁` dio 9.018 resultados, casi todos dramas). Se ignoran sin contarlos. **Keywords angostas** (tema + entregable) o no se ve nada.
 - **Lo local vende casi todo por LINE** (y en Corea por KakaoTalk): «LINEで無料鑑定», «LINE友だち追加», «카카오톡 채널 추가», consulta gratis → sitio pago o asesoría. **Es mensaje directo → descarte `[gate: LINE]`**, igual que WhatsApp, aunque pase la vara. Ni tarjeta ni señal.
 - Otro ruido local: clínicas y centros de quiropraxia (整体院), escuelas de natación, gimnasios, academias presenciales (補習班, 학원), apps de citas, cosmética y productos físicos con advertorial (記事LP de SquadBeyond `sb.*`).
+- **Lo que también pasó, en nichos excluidos de occidente (🟣, fichas del 2026-12-03 en la PC):** Northpage «いきいきレク活動シート 1,320» (`ikiiki-rec-jp`, ¥6.980, para cuidadores de adultos mayores) **30 / 32** y «実行機能 支援ストラテジー 6〜12歳» (`ef-shien-jp`, ¥3.980, para profesionales de 療育) **20 / 31**. El público que compra es el profesional (cuidador, terapeuta), no la familia: es el molde de material de trabajo.
 - **Lo que sí pasó:** Northpage (`109412195383990`, paga en USD) vende PDFs de estudio para profesionales con **checkout de Impultienda en yenes** (cobra Whop): «スイムコーチ ドリル大全200» 20 / 21 y «セラピー・ビジュアル・アトラス» 30 / 40. **Es el molde de material de estudio visual para una profesión, el que más ganó en los otros mercados**: el motor 1 (espejo) rinde acá.
 - Japón exige por ley mostrar los datos del vendedor (特定商取引法に基づく表記). Que la landing lo tenga o no **no descarta**: se anota.
 

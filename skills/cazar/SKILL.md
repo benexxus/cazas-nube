@@ -43,6 +43,10 @@ página mezcla una oferta excluida con otras, se cuentan solo las otras. El áng
 cosechar (Paso 4). **Religioso dejó de estar excluido** el 2026-11-29: se caza como cualquier
 nicho.
 
+🟣 **Excepción en Asia (Carlos, 2026-12-03):** en 🇯🇵 🇹🇼 🇰🇷 estos cuatro nichos **se cazan** como
+cualquier otro («Asia es un mercado diferente»). Si pasan la vara y el gate, se entregan con la marca
+🟣 «excluido en occidente, vende en Asia». En los demás mercados siguen excluidos.
+
 > 🔁 **Esta skill es la misma en la PC y en la nube** (`benexxus/cazas-nube`, `skills/cazar/SKILL.md`).
 > Se sincronizó el 2026-11-29 a pedido de Carlos. Si cambia un parámetro, cambia en los dos
 > lados y en `cazas/nube/CEREBRO.md`. Desde el mismo día barren también **los mismos mercados**
@@ -239,7 +243,7 @@ estos como `search_terms` combinados con el nicho:
 >
 > **El formato que más rinde hoy: el «cuaderno ilustrado»** — PDF de 50-92 páginas, una idea
 > por página, dibujada («in pictures», «made visual», «in mappe», «în imagini»,
-> «illustriert»). Hay decenas de operadores: está en 🟡.
+> «illustriert»). Hay decenas de operadores: está en 🟠.
 
 Y los **anti-footprints**: si la keyword del nicho solo trae resultados con `video
 lessons`, `masterclass`, `coaching`, `membership` o `subscription`, el nicho está servido
@@ -575,14 +579,14 @@ vos seguís sin saber si la oferta funciona.
 
 Contar cuántos anunciantes distintos atacan la misma promesa:
 - **ENTRAR** 🟢: 2-6 anunciantes activos con gasto sostenido y ninguno domina → demanda validada y espacio.
-- **SUBNICHO** 🟡: 7+ anunciantes con creativos muy parecidos → validado pero **altamente competido**. **NO se descarta** (ver abajo). Proponer 3 subnichos concretos (mismo dolor, avatar más específico).
+- **SUBNICHO** 🟠: 7+ anunciantes con creativos muy parecidos → validado pero **altamente competido**. **NO se descarta** (ver abajo). Proponer 3 subnichos concretos (mismo dolor, avatar más específico).
 - **DESCARTAR** 🔴: 0-1 anunciantes o ads que mueren a los pocos días → demanda no validada. O falla el gate de 5 filtros.
 - **WHALE DOMINANTE**: un jugador domina con señales de Nivel 3 → no competirle de frente en su mercado. Modelar su oferta y lanzarla traducida en otro mercado con hueco (ver abajo).
 
-### 🟡 Nunca declarar un nicho "quemado"
+### 🟠 Nunca declarar un nicho "quemado"
 
 ⛔ **La palabra "quemado" está prohibida en el output de esta skill.** Un nicho muy
-competido **no se descarta**: se clasifica 🟡 **evaluable** y se decide en la capa de
+competido **no se descarta**: se clasifica 🟠 **evaluable** y se decide en la capa de
 **ángulo y avatar**.
 
 > **Corrección del usuario, 2026-11-05:** *«No lo considero quemado al 100 % pero sí
@@ -596,7 +600,7 @@ producir** —imprimibles, plantillas, guías— y eso es señal de **demanda**,
 techo. Ahí ya escaló mucha gente. **Lo que se agota es el ángulo, no el nicho.** Declararlo
 quemado tira la demanda probada junto con el ángulo gastado.
 
-**Procedimiento obligatorio ante un 🟡 — el mapa de ángulos y avatares.**
+**Procedimiento obligatorio ante un 🟠 — el mapa de ángulos y avatares.**
 Antes de bajar un nicho competido, armar esta tabla con los jugadores activos:
 
 | Anunciante | Sobrevivientes | Mecanismo / ángulo | A quién le habla | Precio |
@@ -610,7 +614,7 @@ Y después responder las tres preguntas:
 **Solo si los tres están cubiertos se baja a 🔴.** Si queda uno libre, el nicho es entrable
 con ese hueco como diferencial, y así se entrega.
 
-> En un 🟡 el diferencial **no puede ser el producto** (es fácil de copiar, por eso está
+> En un 🟠 el diferencial **no puede ser el producto** (es fácil de copiar, por eso está
 > saturado): tiene que ser el **ángulo**, el **avatar** o el **mercado**.
 
 ## (Opcional) Arbitraje multi-mercado

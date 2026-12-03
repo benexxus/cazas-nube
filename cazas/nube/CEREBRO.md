@@ -12,6 +12,10 @@
 no se perforan, no se siguen en modo C y no llevan tarjeta aunque pasen la vara. Si emergen en
 modo A, se ignoran. En una página multi-oferta se cuentan solo las ofertas no excluidas.
 **Religioso dejó de estar excluido el 2026-11-29**: se caza como cualquier nicho.
+
+🟣 **Excepción ASIA (Carlos, 2026-12-03):** en 🇯🇵 🇹🇼 🇰🇷 estos cuatro nichos **se cazan** como cualquier otro («Asia
+es un mercado diferente»). Lo que pase la vara y el gate va a la bandeja con la marca 🟣 «excluido en occidente, vende en Asia».
+En los otros 22 países siguen excluidos.
 >
 > **Jerarquía:** en **evidencia y criterio** (vara, gate, score, cómo se cuenta, cómo se
 > escribe) **este archivo manda sobre `skills/cazar/` y `modos-y-bandeja.md`**. En lo
@@ -128,7 +132,7 @@ sobrevivientes** · ④ hueco de arbitraje en un destino. 4/4 = A · 3 = B · �
 - **Ningún país se descarta.** Prohibido «DESCARTAR», «vacío», «quemado», «no volver» sobre
   un país. Se escribe el hecho con su alcance: *«🇭🇺: 5 anunciantes en 4 días, 0
   sobrevivientes, nicho X, fecha»*.
-- **Nunca «quemado» sobre un nicho.** Semáforo: 🟢 2-6 anunciantes, ninguno domina · 🟡
+- **Nunca «quemado» sobre un nicho.** Semáforo: 🟢 2-6 anunciantes, ninguno domina · 🟠
   7+ con ofertas parecidas = **evaluable** (el diferencial es ángulo, avatar o mercado) ·
   🔴 solo si falla el gate o no hay demanda.
 - **Un tester no es un hallazgo.** Algo con 0 sobrevivientes y horas de vida se escribe
@@ -164,7 +168,7 @@ La lista larga por idioma (~40) sigue en `semillas.md` §1; esta tabla es la mis
 
 **El formato que más rinde hoy en el cerebro: el «cuaderno ilustrado»** — PDF de 50-92 páginas,
 una idea por página, dibujada («in pictures», «made visual», «in mappe», «în imagini»,
-«illustriert»). Hay decenas de operadores; está en 🟡.
+«illustriert»). Hay decenas de operadores; está en 🟠.
 
 ## 7. Ya cazados — van como SEÑAL, nunca como tarjeta nueva
 
@@ -181,13 +185,13 @@ cambió, no se menciona.
 | Building Defects Atlas | Fernanda Oller | `1262265860313000` | Idea |
 | Contabilitatea / Sudura / Teoria muzicii în imagini · Le Permis Bateau Illustré | Studio Facile (rota fanpages cada 2-3 semanas) | `1232011766670582` · `1272162682644374` | Idea |
 | Cuadernos de Oficio | Furgo Libre | `1405313469331346` | Idea |
-| The Electrical Controls Guide | Energy Profitable | `720903437767543` | Idea · 🟡 observar |
+| The Electrical Controls Guide | Energy Profitable | `720903437767543` | Idea · 🟠 observar |
 | Griffbereit | Griffbereit | `1395192210344917` | Idea |
 | Kit Comptable Pratique / Kit Contabile Pratico | Amélie Boissieu · Giulia Ferraresi | `1363004406903385` · `1299765756564104` | Idea |
 | Klarordner | Plainleaf Publishing | `1391989857327505` | Idea |
 | Leave It Sorted | Leave It Sorted | `1273987602462473` | Idea |
 | Lo Spagnolo in Mappe | Lingua Chiara | `1034177656443347` | Idea |
-| Manual Prático do Eletricista Residencial | Packs & Moldes Pro | `1227856100409706` | Idea · 🟡 vigilancia |
+| Manual Prático do Eletricista Residencial | Packs & Moldes Pro | `1227856100409706` | Idea · 🟠 vigilancia |
 | Planul Hashimoto 21 | Verde Guides | `1413675531823485` | Idea · oferta no validada |
 | Relief On Every Plate (recetario: nicho excluido) | Relief On Every Plate | `1191202924084648` | Idea |
 | The Resource Lab | The Resource Lab | `1123744187496255` | Idea |

@@ -19,7 +19,7 @@ Las reglas de evidencia (sobrevivientes 7+, gate de 5 filtros, links por país) 
    **y salir.** No se estima nada.
 3. Determinar **sesión** (`en` / `br` / `es`) y **modo** por la tabla de rotación de la cola (o el
    argumento explícito).
-4. Elegir el **nodo** por el orden de la cola: `virgen` más viejo → `superficial` más viejo → `🟡`
+4. Elegir el **nodo** por el orden de la cola: `virgen` más viejo → `superficial` más viejo → `🟠`
    vencido; primero los que tienen el mercado de la sesión; nunca uno tocado por otra sesión en los
    últimos 7 días (mirar la bitácora de la cola).
 5. Escribir la línea en la **bitácora de la cola ANTES de cazar** (así otra sesión no lo agarra).
@@ -62,7 +62,7 @@ Toma un nodo `superficial` (o `virgen` con hijos ya propuestos) y lo abre:
    página del cerebro: **¿SKU nuevo? ¿país nuevo? ¿cohorte creció o se apagó?**
 3. Un SKU nuevo que pasa el gate va a la bandeja como candidato; un país nuevo se anota como
    «señal de cierre de ventana» en la página del nicho **y** en la bandeja (fila de tipo `señal`).
-4. Un 🟡 vencido que sigue igual se re-fecha (+4 semanas) en el hub; si cambió, va a la bandeja.
+4. Un 🟠 vencido que sigue igual se re-fecha (+4 semanas) en el hub; si cambió, va a la bandeja.
 
 ## 4. El informe: `RAW/cazas-auto/YYYY-MM-DD-<sesión>-<modo>-<nodo>.md`
 

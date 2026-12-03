@@ -129,7 +129,7 @@ navegador; acá no hay navegador y el disco es un clon de git.
   a la cola en los últimos días (por semilla o por catálogo de operador) y que ninguna sesión tocó en 7 días,
   sus keywords de perforar (4-5 nativas por subnicho) van **dentro del motor 2, tema vecino** (§7), aunque el
   modo del día sea A o C.
-- Domingo: **lint de la cola** de tu mercado (nodos sin tocar > 30 días, 🟡 vencidos, re-mediciones con fecha
+- Domingo: **lint de la cola** de tu mercado (nodos sin tocar > 30 días, 🟠 vencidos, re-mediciones con fecha
   cumplida) y, después, el embudo de §7 con el reparto normal de los 5 motores; se cierra igual con git.
 - **Cualquier modo se corre con el embudo de dos etapas de §7** y el reparto de 20 keywords en 5 motores. El
   modo del día solo decide de dónde salen algunas: **B** → las 2 del motor 2 son la perforación del nodo del
@@ -145,7 +145,7 @@ navegador; acá no hay navegador y el disco es un clon de git.
   línea por oferta en «Por qué es ganador», con su conteo por país y su landing. Orden: más sobrevivientes
   primero. El techo práctico son las páginas verificadas (§7, hasta 10 + las de la ronda de operadores).
   Vara: pasa el gate (no marca personal, embudo verificado con checkout,
-  no WhatsApp, no excluido) **y** la vara de `cazas/nube/CEREBRO.md` §1 — **10+ sobrevivientes**, contados por oferta y por país, igual en todos los mercados; no se piden tandas.
+  no WhatsApp, no excluido; en ASIA los excluidos de occidente sí pasan, con 🟣: `CEREBRO.md` §0) **y** la vara de `cazas/nube/CEREBRO.md` §1 — **10+ sobrevivientes**, contados por oferta y por país, igual en todos los mercados; no se piden tandas.
 - Formato exacto: §5 de `skills/cazar/referencias/modos-y-bandeja.md`, diez líneas, en español, más la línea
   «Evidencia: API; snapshot y embudo <verificado por WebFetch | no verificados desde la nube>». Se inserta
   justo debajo de `<!-- TARJETAS-<XX>: ... -->` en `cazas/bandeja.md`. Debajo, «Señales del día <XX>», una
@@ -268,7 +268,7 @@ subagentes de la Etapa 1** (es el trabajo útil de §7.3).
 ### Etapa 2 — verificación (vos, en el hilo principal)
 
 1. Juntá las tablas y agrupá por página. Sacá lo que está en `cazas/descartados.md`, en los nichos
-   excluidos, en `CEREBRO.md` §7 (ya cazado) o que no es infoproducto.
+   excluidos (salvo en ASIA: `CEREBRO.md` §0, 🟣), en `CEREBRO.md` §7 (ya cazado) o que no es infoproducto.
 2. Elegí **hasta 10 páginas, primero las que nunca vimos**: buscá cada `page_id` con
    `grep -rl -- "<page_id>" cazas/ RAW/cazas-auto/`. Las que no aparecen en ningún lado van primero (más
    ads en la respuesta y fecha de creación más vieja primero); una página ya vista entra solo si sobra

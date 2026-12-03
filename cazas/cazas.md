@@ -13,7 +13,7 @@ Los que Carlos aprobó como `Idea` en una revisión de la bandeja.
 
 ## Agenda de re-caza
 
-Lo marcado `re-cazar <fecha>` o 🟡 con fecha. Las sesiones en modo C lo miran cuando la fecha vence o cae
+Lo marcado `re-cazar <fecha>` o 🟠 con fecha. Las sesiones en modo C lo miran cuando la fecha vence o cae
 dentro de la semana.
 
 | Fecha | Qué | Mercado | Por qué se re-mira |

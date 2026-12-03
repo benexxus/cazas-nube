@@ -43,7 +43,7 @@ en el hispano.
 |---|---|---|
 | **A · Descubrir por huella** | Barre la **huella del formato**, no un nicho: dominios de plataforma y frases de entrega/precio (ver §2.1). Agrupa por anunciante, aplica cohorte 7+ y el gate. | Los **nichos que emergen** de los datos, como nodos nuevos. Acá aparece «plantillas para veterinarios» sin que nadie lo pida. |
 | **B · Perforar un nicho** | Toma el nodo más viejo en estado *superficial* y lo baja un nivel: 4-6 subnichos concretos por **avatar, materia o formato** (estudiantes · pequeños animales · grandes animales · plantillas · examen), 4-5 keywords **nativas y angostas** por subnicho, `ALL` cuando da cero. | Los subnichos como hijos del nodo; el nodo pasa a *profundo*. |
-| **C · Seguir operadores + agenda** | Enumera con `page_ids` + `countries` las fábricas multi-SKU ya cazadas (Fluidità, Farmácia Mapeada, Tales, ABA Tools, Emma Neumann, Digital Ninja Black…) para ver **qué producto nuevo están probando** antes de que aparezca por keyword; y ejecuta la **agenda de re-caza** de [[cazas]] que hoy nadie corre. | SKUs nuevos de operadores conocidos; nichos 🟡 que reabren. |
+| **C · Seguir operadores + agenda** | Enumera con `page_ids` + `countries` las fábricas multi-SKU ya cazadas (Fluidità, Farmácia Mapeada, Tales, ABA Tools, Emma Neumann, Digital Ninja Black…) para ver **qué producto nuevo están probando** antes de que aparezca por keyword; y ejecuta la **agenda de re-caza** de [[cazas]] que hoy nadie corre. | SKUs nuevos de operadores conocidos; nichos 🟠 que reabren. |
 
 **Rotación semanal por defecto** (ajustable en la cola):
 
@@ -134,7 +134,7 @@ los descartes por nicho a descartes por eje (veterinaria → *superficial*, con 
 ```
 
 Estados: `virgen` · `superficial` · `profundo` · `ENTRAR` · `descartado-eje` (con mercado y motivo) ·
-`🟡 re-caza <fecha>`. La sesión elige por **estado + antigüedad**: primero lo virgen, después lo
+`🟠 re-caza <fecha>`. La sesión elige por **estado + antigüedad**: primero lo virgen, después lo
 superficial más viejo. Sección aparte: **trampas de keyword** (§2.1) y **operadores a seguir** (modo C).
 
 ### 5.2. `cazas/bandeja.md` — la bandeja de revisión (salida)

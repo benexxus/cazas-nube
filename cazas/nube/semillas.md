@@ -47,6 +47,7 @@ en `cazas/semillas-usadas.md`, para no repetir.
 
 > Nichos excluidos, siempre: neurokids, recetarios, actividades-para-adulto-mayor,
 > manualidades (religioso salió el 2026-11-29). Si una semilla los trae, se ignoran sin anotarlos.
+> 🟣 **Salvo en ASIA** (Carlos, 2026-12-03): en 🇯🇵 🇹🇼 🇰🇷 se cazan y tienen su «Tanda 🟣» en §5.
 
 ## 1. Huellas de formato, por idioma
 
@@ -452,3 +453,36 @@ al material.
 > Con las tres tandas, Asia tiene unas **285 de exploración** (unas 7 semanas a 6 por corrida) y **200 vecino**. Para
 > mirar en las primeras corridas: los exámenes de JP, TW y KR pueden traer solo grandes academias (スタディング, 志光, 해커스);
 > `FAT 1급` puede chocar con anuncios de dieta; `萬聖節 教案` ya pasó de fecha.
+
+### Tanda 🟣 de Asia (2026-12-03) — nichos excluidos en occidente, solo para ASIA
+
+Pedido de Carlos: «que no los descarte. Analicemos para ver si venden». En 🇯🇵 🇹🇼 🇰🇷 los cuatro nichos excluidos de
+occidente se cazan (`CEREBRO.md` §0). Base: Northpage pasa la vara en 🇯🇵 con actividades para cuidadores de adultos mayores
+(30 / 32) y funciones ejecutivas para profesionales de 療育 (20 / 31): **el público que compra es el profesional**, así que
+primero van las de material de trabajo. Revisadas por revisor-traducciones (de 101 quedaron 60, 21 corregidas, 20 sacadas,
+más sus propuestas). **Sacadas, no volver a cargarlas:** las que no llevan entregable (`活動` solo, `作り方`, `教學`, `만들기`,
+`体操`: traen kits, talleres, centros y empleo; en 🇹🇼 `活動` además es «promoción»), las de electrodomésticos (`氣炸鍋`,
+`에어프라이어`), las de puesto o servicio (`照顧服務員`, `日照中心`, `遊戲治療`, `感覺統合 遊戲`, `감각통합 놀이`) y las de crianza
+sin entregable (`ADHD 子ども 接し方`, `ADHD 孩子 教養`, `ADHD 아이 훈육`). Una oferta que pase lleva 🟣 en la tarjeta.
+
+**Japonés (ASIA: JP) — Tanda 🟣**
+- *adulto mayor*: `高齢者 レク` · `介護 レクリエーション` · `高齢者 脳トレ プリント` · `デイサービス レク` · `介護 レク ネタ` · `認知症予防 プリント` · `高齢者 塗り絵` · `高齢者 脳トレ クイズ` · `介護 レク 素材`
+- *neurokids*: `療育 教材` · `発達障害 教材` · `療育 プリント` · `ビジョントレーニング プリント` · `SST 教材` · `放デイ 教材` · `感覚統合 遊び` · `自閉症 絵カード` · `療育 手作り教材` · `発達支援 教材`
+- *recetarios*: `レシピ PDF` · `離乳食 献立表` · `作り置き レシピ集` · `糖質制限 レシピ集` · `腸活 レシピ集` · `1週間 献立表` · `ダイエット レシピ集` · `介護食 レシピ` · `幼児食 レシピ` · `献立表 テンプレート` · `レシピ 電子書籍`
+- *manualidades*: `かぎ針編み 編み図` · `棒針編み 編み図` · `刺繍 図案` · `ハンドメイド 型紙` · `洋服 型紙` · `パッチワーク 型紙` · `ビーズ レシピ` · `型紙 ダウンロード` · `あみぐるみ 編み図`
+
+**Chino tradicional (ASIA: TW) — Tanda 🟣**
+- *adulto mayor*: `長照 活動設計` · `預防失智 活動` · `懷舊治療 活動` · `長輩 認知訓練` · `長照 教案` · `延緩失能 教案`
+- *neurokids*: `早療 教材` · `情緒 圖卡` · `注意力 訓練 學習單` · `社交技巧 教材` · `特教 教材` · `特教 學習單` · `早療 圖卡`
+- *recetarios*: `食譜 電子書` · `副食品 食譜` · `減脂 食譜` · `便當 食譜` · `低醣 食譜` · `備餐 食譜` · `烘焙 食譜` · `減醣 食譜` · `一週 菜單`
+- *manualidades*: `鉤針 織圖` · `棒針 織圖` · `刺繡 圖案` · `手作 紙型` · `洋裁 紙型` · `拼布 紙型` · `串珠 圖解` · `電子紙型` · `刺繡 圖稿`
+
+**Coreano (ASIA: KR) — Tanda 🟣**
+- *adulto mayor*: `어르신 활동지` · `노인 인지활동` · `치매예방 활동지` · `주간보호 프로그램 자료` · `회상요법 자료` · `노인 레크리에이션 자료` · `노인 미술활동` · `어르신 색칠도안` · `인지활동 자료`
+- *neurokids*: `발달장애 활동지` · `특수교육 자료` · `언어치료 자료` · `사회성 훈련 자료` · `자폐 그림카드` · `느린학습자 자료` · `언어치료 활동지` · `특수교육 활동지`
+- *recetarios*: `레시피 전자책` · `이유식 식단표` · `다이어트 식단표` · `저탄고지 레시피` · `도시락 레시피` · `밀프렙 레시피` · `베이킹 레시피` · `일주일 식단표`
+- *manualidades*: `코바늘 도안` · `대바늘 도안` · `자수 도안` · `옷만들기 패턴` · `퀼트 도안` · `비즈공예 도안` · `뜨개질 도안` · `PDF 패턴`
+
+> 105 keywords (JP 39 · TW 31 · KR 35). Para mirar en las primeras corridas: `レシピ PDF` puede traer regalos por registro en
+> LINE (→ `[gate: LINE]`); `鉤針 織圖` y `棒針 織圖` quedaron con «confirmar» del revisor; `特教 資料` y `특수교육 자료` pueden traer
+> preparación de oposiciones docentes. El ruido anticipado no está comprobado en la Biblioteca.
