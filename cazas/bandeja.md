@@ -44,9 +44,9 @@ Firecrawl no abrió. **El re-conteo de la PC hace solo esta lista y las tarjetas
 - 2026-11-24 · EN · Digital books · `1324311660754895` · 🇬🇧 🇨🇦 🇦🇺 · NEUROMAP y FARMSTEAD solo contados en US; en GB CA AU salen 3-4 ads por oferta, sin contar · `search_terms`: «NEUROMAP», «FARMSTEAD BLUEPRINT» + `page_ids` + país · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1324311660754895&search_type=page&media_type=all
 
 ### 🔁 Re-conteos de la nube
-Lo que venció en `cazas/agenda-reconteos.md`, re-contado por API cada día a las 07:15 (rutina RECONTEOS, desde el
+Lo que venció en `cazas/agenda-reconteos.md`, re-contado por API los miércoles a las 07:15 (rutina RECONTEOS, semanal, desde el
 2026-12-03). Lo que la API no puede cerrar (tope de 50, zombis, relanzamientos) va además a «Para re-contar en la PC».
-<!-- RECONTEOS-NUBE: la rutina RECONTEOS inserta acá su bloque del día, el más nuevo arriba -->
+<!-- RECONTEOS-NUBE: la rutina RECONTEOS inserta acá su bloque de cada miércoles, el más nuevo arriba -->
 
 ### 🔎 Correcciones del informe Opus 2026-12-01 (tarjetas del día, lista «Para re-contar», vencidos y señales 🟡)
 - Chrome no conectado: web con el navegador integrado (sesión de Facebook, panel oculto → ~30 tarjetas por página), filtrando `start_date[max]` = corte para ver solo sobrevivientes; ≥ = piso. Informe: `Cerebro/RAW/cazas/2026-12-01-cazas-nube-informe.md`.

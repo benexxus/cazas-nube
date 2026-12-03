@@ -173,7 +173,7 @@ def agenda(fecha, maximo):
     vencidas.sort()
     for _, i, l in vencidas[:maximo]:
         print(f"{i}: {l}")
-    print(f"{min(len(vencidas), maximo)} para hoy · {max(len(vencidas) - maximo, 0)} vencidas quedan para mañana"
+    print(f"{min(len(vencidas), maximo)} para hoy · {max(len(vencidas) - maximo, 0)} vencidas quedan para la próxima corrida"
           f" · {futuras} pendientes futuras")
 
 
