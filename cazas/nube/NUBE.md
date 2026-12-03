@@ -155,7 +155,7 @@ navegador; acá no hay navegador y el disco es un clon de git.
 - **Agenda de re-conteos (desde el 2026-12-03):** cada señal 🟡 🔵 u observación que lleve fecha de re-conteo
   suma además **una fila por oferta × país** al final de la tabla de `cazas/agenda-reconteos.md` (fecha ·
   `pendiente` · anunciante · page_id · país · oferta / search_terms · conteo de hoy · — · tu sesión y fecha).
-  La rutina RECONTEOS (miércoles 07:15, semanal) re-cuenta todo lo vencido desde la corrida anterior.
+  La rutina RECONTEOS (domingos 07:15, semanal) re-cuenta todo lo vencido desde la corrida anterior.
 - Si nadie pasa la vara: **una sola línea** («<XX> <fecha>: nada que pase la vara; se barrió X, Y, Z»). Nunca
   rellenar.
 - Informe completo en `RAW/cazas-auto/YYYY-MM-DD-<xx>-<modo>-<nodo>.md`, con la sección «Cobertura». Actualizá tu nodo, tu bitácora y las trampas nuevas en `cazas/cola.md`.

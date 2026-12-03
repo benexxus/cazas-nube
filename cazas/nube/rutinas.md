@@ -14,7 +14,7 @@ Entorno: `env_01HHJfWCw4kCngd7cw3uj5Lq` (Default). Creadas el 2026-11-20. Conect
 | ESTE (RO, PL, CZ, HU) | `trig_01BoJZKpXC27ThoBVTDXipJM` | `0 6 * * *` | 06:00 | claude-sonnet-5-5 |
 | ASIA (JP, TW, KR) | `trig_0176UXG94z72UBCKQCCwTuXS` | `30 6 * * *` | 06:30 | claude-sonnet-5-5 |
 
-| RECONTEOS (agenda vencida) | *pendiente de crear* | `15 7 * * 3` | miércoles 07:15 | claude-sonnet-5-5 |
+| RECONTEOS (agenda vencida) | *pendiente de crear* | `15 7 * * 0` | domingos 07:15 | claude-sonnet-5-5 |
 | FÁBRICA de keywords (§5 de semillas) | *pendiente de crear* | `0 10 * * 6` | sábados 10:00 | claude-sonnet-5-5 (revisor en Opus) |
 
 > RECONTEOS y FÁBRICA, pedidas por Carlos el 2026-12-03; prompts en `prompts/reconteos.md` y `prompts/fabrica.md`.
