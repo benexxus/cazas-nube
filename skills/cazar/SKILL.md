@@ -388,7 +388,7 @@ Las marcas personales fuertes (un coach/gurú con nombre propio, cara, autoridad
 > ⚠️ **No descartar por "no veo botón".** En VSL/TSL el CTA aparece tarde a propósito. La pregunta correcta no es "¿hay botón ahora?" sino **"¿esta página está diseñada para venderme algo?"**: ¿hay un video con una promesa, una oferta insinuada, un producto prometido adelante? Si sí → PASA (anotar "VSL con botón diferido"). Confirmar el precio/checkout es ideal, pero su ausencia en los primeros minutos **no** lo invalida.
 
 **Qué es PASA vs FALSO POSITIVO:**
-- ⛔ **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** si el clic va a `api.whatsapp.com` / `wa.me` o el anuncio es de «enviar mensaje», es **❌ WhatsApp** aunque tenga 10+ con 7+ días. No hay ficha ni re-conteo. **LINE** (`line.me`, `lin.ee`) y **KakaoTalk** (`pf.kakao.com`) cuentan igual desde el 2026-12-01.
+- ⛔ **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** si el clic va a `api.whatsapp.com` / `wa.me` o el anuncio es de «enviar mensaje», es **🚫 WhatsApp** aunque tenga 10+ con 7+ días. No hay ficha ni re-conteo. **LINE** (`line.me`, `lin.ee`) y **KakaoTalk** (`pf.kakao.com`) cuentan igual desde el 2026-12-01.
 - ✅ **PASA**: el clic termina en una VSL/TSL/quiz/checkout **diseñada para vender un infoproducto** — hay promesa + video/oferta, aunque el botón esté diferido.
 > 🚩 **Falso positivo nuevo: AD ARBITRAGE disfrazado de nicho.** Páginas que parecen estar en el nicho pero son **granjas de contenido monetizadas con display**: no venden, cobran por el clic. **Se detecta en un segundo mirando los títulos de creativo de la misma página**: si mezclan temas sin relación, es arbitraje.
 >
@@ -453,7 +453,7 @@ Buscar literalmente estas palabras en el texto de la página:
 **traducir**, así que la oferta tiene que poder venderse en otros mercados. Pregunta: *¿el producto se
 traduce a otro mercado sin reescribir el contenido?*
 
-- ❌ **«local, no escala»:** el contenido depende de **la ley, los impuestos, los trámites, un examen o una
+- 🚫 **«local, no escala»:** el contenido depende de **la ley, los impuestos, los trámites, un examen o una
   certificación de un solo país**. Casos: *Mapa Fiscal 2027* 🇲🇽 (reforma fiscal, 13/32), *Guia
   Reforma Tributária* 🇧🇷 (17/26), *Guia do Imóvel Rural* 🇧🇷 (CCIR, ITR y CAR, 10/21), *Edital
   Ilustrado OAB* 🇧🇷 (14/55) y, el 23-nov, *416 mapas GCM Santana* 🇧🇷 (edital local).
