@@ -27,3 +27,8 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | エステ · landing facial-esthe-jp | 20 / 30 · 2 tandas (03-12) | | PC · auditoría 03-12 |
 | 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | 実行機能 · landing ef-shien-jp 🟣 | 20 / 33 · 2 tandas (03-12) | | PC · auditoría 03-12 |
 | 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | 解剖学 · landing legestejuste-jp (👀 observación: valida con 2.ª tanda viva o 14+ d con 10+) | 20 / 24 · 1 tanda (03-12) | | PC · auditoría 03-12 |
+| 2026-12-07 | pendiente | Church Sound EQ | 1452709891250933 | US GB CA AU | Stop EQing Blind (church-sound-eq.impultienda.ar) | US ≥ 40 · GB ≥ 41 (piso) · CA AU sin contar | | EN 2026-12-04 |
+| 2026-12-07 | pendiente | Ultimate Life OS | 258977330641466 | US | Cleaning Business Kit ≥ 18 · Book Tracker ≥ 18 · Travel Planner ≥ 14 | piso, 50 visibles | | EN 2026-12-04 |
+| 2026-12-07 | pendiente | Functional Medicine Fast Track | 170413810225595 | CA US GB AU | «The $791 Gift You Buy Yourself» $27 | CA 11 · US 9 · GB 7 · AU 7, todo del 12-04 (0 sobrev.) | | EN 2026-12-04 |
+| 2026-12-07 | pendiente | Clear Guides | 1311440805395222 | AU | Food Safety Binder A$ 45 | 9 (12-01/03, 0 sobrev.) | | EN 2026-12-04 |
+| 2026-12-07 | pendiente | Creativo Digital | 1291119130753272 | US | SKUs nuevos 12-01/04 (firewood trailer, fridge sin electricidad, 36 toys, plasma cutter cart) | 50 visibles, 0 sobrev. | | EN 2026-12-04 |

@@ -935,3 +935,23 @@ nunca se reescribe.
 | 2026-12-01 | EU (mar 02:50) | exploración-molde | Preisliste Handwerker | Preisliste Handwerker (DE AT CH) | ninguna (software) | — |
 | 2026-12-01 | EU (mar 02:50) | exploración-momento | eerste baby checklist | eerste baby checklist (NL BE) | ninguna (≤4) | — |
 | 2026-12-01 | EU (mar 02:50) | exploración-momento | casamento checklist | casamento checklist (PT) | ninguna (servicios, ≤3) | — |
+| 2026-12-04 | EN (vie) | espejo | bass guitar made visual | bass guitar made visual (US GB CA AU) | Church Sound EQ ≥ 40 US · ≥ 41 GB [pasa] · musiciangoods.com 11 [libro físico] | audio-iglesia/guia-visual-eq (tarjeta) |
+| 2026-12-04 | EN (vie) | espejo | cyclist exercises | cyclist exercises (US GB CA AU) | ninguna (clínicas, ≤ 4) | — |
+| 2026-12-04 | EN (vie) | espejo | boating license | boating license (US GB CA AU) | ninguna (cursos oficiales y Travelbinger presell) | — |
+| 2026-12-04 | EN (vie) | vecino | ecg cheat sheet | ecg cheat sheet (US GB CA AU) | ninguna (red de fanpages 1-6 ads, tarjeta posible física) | — |
+| 2026-12-04 | EN (vie) | vecino | pharmacology mind maps | pharmacology mind maps (US GB CA AU) | ninguna (≤ 2) | — |
+| 2026-12-04 | EN (vie) | vocabulario | six volumes bonuses | six volumes bonuses (US GB CA AU) | Music Solved 34 (0 sobrev., churn) · DigitalCenter.pro / Zonaebook.pro / Creativo Digital ya en bandeja [< 4 / known] | — |
+| 2026-12-04 | EN (vie) | operadores | build blueprint | build blueprint (US GB CA AU) | ninguna (Functional Medicine Fast Track 11 CA, todo 12-04 [<7d]) | — |
+| 2026-12-04 | EN (vie) | operadores | study system | study system (US GB CA AU) | ninguna (apps de ficción y salud) | — |
+| 2026-12-04 | EN (vie) | exploración-huella | pocket guide | pocket guide (US GB CA AU) | ninguna (ruido de ficción) | — |
+| 2026-12-04 | EN (vie) | exploración-huella | fill-in-the-blank | fill-in-the-blank (US GB CA AU) | ninguna (novelas) | — |
+| 2026-12-04 | EN (vie) | exploración-molde | tree identification guide | tree identification guide (US GB CA AU) | ninguna (≤ 1) | — |
+| 2026-12-04 | EN (vie) | exploración-molde | bird identification guide | bird identification guide (US GB CA AU) | ninguna (≤ 1) | — |
+| 2026-12-04 | EN (vie) | exploración-momento | moving abroad checklist | moving abroad checklist (US GB CA AU) | ninguna (≤ 4) | — |
+| 2026-12-04 | EN (vie) | exploración-momento | wedding planning binder | wedding planning binder (US GB CA AU) | ninguna (apps de ficción) | — |
+| 2026-12-04 | EN (vie) | exploración-fábrica | appliance error codes | appliance error codes (US GB CA AU) | ninguna (servicios y repuestos) | — |
+| 2026-12-04 | EN (vie) | exploración-fábrica | method statement template | method statement template (US GB CA AU) | ninguna (≤ 3) | — |
+| 2026-12-04 | EN (vie) | exploración-fábrica | contractor invoice templates | contractor invoice templates (US GB CA AU) | ninguna (0 activo en GB CA AU; 1 ad por página) | — |
+| 2026-12-04 | EN (vie) | exploración-fábrica | cleaning business templates | cleaning business templates (US GB CA AU) | Ultimate Life OS (cleaning kit, ≥ 18 US) [pasa] | plantillas-nicho-us9/ultimate-life-os (tarjeta) |
+| 2026-12-04 | EN (vie) | exploración-fábrica | car maintenance log | car maintenance log (US GB CA AU) | ninguna (salud y ficción) | — |
+| 2026-12-04 | EN (vie) | exploración-fábrica | rv maintenance checklist | rv maintenance checklist (US GB CA AU) | ninguna (≤ 1; Ebooks Planet solo con ALL) | — |
