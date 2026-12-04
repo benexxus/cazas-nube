@@ -50,6 +50,15 @@ Lo que venció en `cazas/agenda-reconteos.md`, re-contado por API los domingos a
 2026-12-03). Lo que la API no puede cerrar (tope de 50, zombis, relanzamientos) va además a «Para re-contar en la PC».
 <!-- RECONTEOS-NUBE: la rutina RECONTEOS inserta acá su bloque de cada domingo, el más nuevo arriba -->
 
+### 🔎 Correcciones del informe Opus 2026-12-04 (lista «Para re-contar», vencidos y señales 🟡; la nube no corrió el 03-12 ni el 04-12)
+- Library web en Chrome con `reconteo-auto.js` (piso por tarjeta). Informe: `Cerebro/RAW/cazas/2026-12-04-cazas-nube-informe.md`. Próximo re-conteo de todo lo de abajo: 2026-12-07.
+- Lista «Para re-contar»: **Dojrzała** 🇵🇱 27 / 40 ✅ · **Emocjonalna** 🇵🇱 41 / 51 ✅ · **Lunara** 🇨🇿 10 / 14 (API) ✅ al borde · **Fit with Emma** 🇨🇿 0 activos ⏹️ · **Mente Académica** 5 ofertas ✅ en 🇲🇽🇪🇸🇨🇱🇵🇪 · **Digital books** 🇬🇧🇨🇦🇦🇺 Neuromap 52 · 44 · 47, Farmstead 42 · 41 · 44 ✅ · **Labdigital** «Psychology Mastery Atlas» = landing `cli.dgdownload.com` (ya contada el 03-12) · `[gate]` **Brabo Editora** local (TJ-SP), **Sr. SMS** software por suscripción + NR, **Cuaderno de Medicina** app. Nutri em Ordem y Edital Master quedaron cerrados el 01-12 (⚪).
+- **Marco Rinaldi 🇮🇹** (`1438754135979298`): la nube dio 0 sobrev.; la web da 5 ofertas ✅ — What Would Jesus Do 32 / 32 · Clinical Laboratory Library 24 / 24 · Farm Building Plans 20 / 20 · PVC Pipe Projects 19 / 19 · Coro in Sintonia 15 / 15 (más viejas 29-oct). Acquario 0 / 32 (28-11). Mismo molde `.online/<idioma>/` que Shop Plans 🇺🇸; operador no corroborado. Gate A por verificar.
+- **Ultimate Budget Planner 🇺🇸**: son dos ofertas, Budget Planner 15 / 15 y Debt Payoff 13 / 13 (✅ cada una). **Afterpath 🇺🇸** 10 / 12 ✅ (D por verificar: 12 lecciones en video). **Le trauma 🇧🇪** 29 / 85 ✅. **German Grammar MV 🇺🇸** 13 / 13 ✅. **Pautas Listas 🇪🇸** 96 / 110 ✅. **Shop Plans 🇺🇸** Welder's 108 / 108 · House Plans 21 / 22 ✅. **Fluency Mapped 🇺🇸** Spanish 33 / 66 ✅, French 0 activos.
+- 🟡: Croba 🇨🇿 9 / 9 · Soul Made Press 🇺🇸 Witchy Planner 9 / 22 · Manual do Campo 🇧🇷 Pecuária 9 / 17, Leite 8 / 8, Café 8 / 17, Horta 8 / 8, Agropecuária 7 / 7, Avicultor 7 / 7 · Visualiza Estudos 🇧🇷 Ventilação 7 / 9.
+- 🔵 / ⚪ / ⏹️: Fluent Maps 🇺🇸 German 5 / 5, Korean 3 / 3, Spanish 2 / 2 · Nexora 🇺🇸 Nurse Atlas 5 / 10 (640 poses sin activos) · Kapidea 🇮🇹 ECG 5 / 5, Elettricista 5 / 5, HACCP 4 / 4, OSS 3 / 5 · Biblioteca Clínica PSI 🇧🇷 4 / 9 · Digital Planner Sheets 🇦🇺 3 / 3 · Info Digital 🇮🇹 1 / 5 · Inglese Facile 🇮🇹 0 / 2 · Tajtar 🇮🇹 0 / 40 (cumple 7 d el 06-12) · Classeur de Succession 🇫🇷 0 / 9 · Engenharia do Orçamento 🇧🇷 0 / 10 (relanzado 02-12) · Tonic Site Shop 🇬🇧, Lighter Mind 🇬🇧, Claire Dubois 🇨🇿 0 activos ⏹️ · `[gate]` Ester Caiafa 🇧🇷 consultora + WhatsApp · Maria Clara 🇧🇷 WhatsApp.
+- Sin re-contar (pasan al 2026-12-07): Amelie Hatherley, Self-Sufficient Handbook, Abuelos, Espacio para Crecer, Raquel Ferrero, Expert Guides, Curious Minds, Az élet, Ready Resources, FizioHarta, Atlas Asana PT/DE/ES, Allenamenti Calcio, Myera, Kit Contrato, Infograpia, Creativo Digital, DigitalCenter, Allsetvault, Rowan House, Véu & Planilha, Rogerio Pereira, Gabriel Barbosa, Bookbay, Marcos Vinicius, Doctor PDF, Gabarito Antecipado, Upleaf, Family Folder, Laura Martin, Download Studio, Veronica Rose, Kinfold, Natsai R, Van Build Made Visual, Labdigital SKUs nuevos, Notion Professores (web cortada).
+
 ### 🔎 Correcciones del informe Opus 2026-12-01 (tarjetas del día, lista «Para re-contar», vencidos y señales 🟡)
 - Chrome no conectado: web con el navegador integrado (sesión de Facebook, panel oculto → ~30 tarjetas por página), filtrando `start_date[max]` = corte para ver solo sobrevivientes; ≥ = piso. Informe: `Cerebro/RAW/cazas/2026-12-01-cazas-nube-informe.md`.
 - Lista «Para re-contar»: **Nutri em Ordem** 🇧🇷 0 sobrev. (todo 29-30 nov) ⚪ · **Edital Master** 🇧🇷 16 tarjetas sobrev. en 10 apostilas, ≤ 3 por cargo ⚪ (+ cursos en video) · Sr. SMS sin re-contar.
@@ -184,6 +193,7 @@ EN 2026-12-01: nada que pase la vara; se barrió `lost skills handbook`, `iep go
 - Gate: A ✅ (marca de producto; los anuncios USA usan un «Mark» y un funeral director de relato, sin persona real ni redes) · B ✅ (checkout Shopify, soporte por email, sin WhatsApp) · C ✅ (front-end sostenido: 3 niveles + productos sueltos Power of Attorney A$ 28 y Costos fúnebres A$ 21) · D ✅ PDF rellenable · Score 1/4 (① 27 d; volumen 12; sin duplicación medida; hueco AU↔otros por medir) · Decisión: —
 - Evidencia: API; snapshot (ad `1450136996635166`) y landing `myexecutorkit.store` abiertos con Firecrawl `maxAge: 0`; longevidad por API, snapshot no verificado desde la nube; checkout no recorrido. Cuenta por reloj de creación y de entrega (coinciden: 12 / 14); zombis por API: ≥ 3 fechas y ≥ 1 anuncio de los últimos 30 d ✅. Corte del conteo: 29-nov 01:50 Madrid. Re-conteo 2026-12-02.
 - **Re-conteo Opus 2026-11-29 (API, reloj de creación):** 🇦🇺 12 / 14. ✅ confirmado. Re-conteo 2026-12-02.
+- **Re-conteo Opus 2026-12-04 (Library web):** ✅ 🇦🇺 **13 / 15**. Re-conteo 2026-12-07.
 
 **Señales del día EN (29-nov)**
 - Afterpath (`1016389298235387`, 🇺🇸, guías «Named executor? Start here», 98 tareas en 5 etapas, 7 guías + 12 lecciones + 3 bonos, US$ 37): **8 / 24 sobrevivientes → cerca** (más viejo 29-oct); 9 anuncios del 21-nov cumplen 7 d el 30-nov (si siguen vivos: 17). Herencia-y-papeles. Re-conteo 2026-12-02. Filtro D por mirar (¿lecciones en video?).
@@ -206,6 +216,7 @@ EN 2026-12-01: nada que pase la vara; se barrió `lost skills handbook`, `iep go
 - Gate: A ✅ (marca de producto, correo genérico, sin persona) · B ✅ (checkout propio, sin WhatsApp) · C ✅ · D ✅ PDF · Score 1/4 (③ duplicación; longevidad ≈ 14 d, volumen 12) · Decisión: —
 - Evidencia: API; snapshot (ad `4599759286937866`) y landing abiertos con Firecrawl `maxAge: 0`; longevidad por API, snapshot no verificado desde la nube; checkout no recorrido. Cuenta por reloj de entrega (gana el que deja afuera al candidato); filtro de zombis por API: ≥ 3 fechas de creación y ≥ 1 anuncio de los últimos 30 d ✅. Fecha de corte del conteo: 28-nov 01:30 Madrid.
 - **Re-conteo Opus 2026-11-28 (API, reloj de creación):** 🇺🇸 17 / 26 · 🇬🇧 16 / 26 · 🇨🇦 17 / 26 · 🇦🇺 15 / 24 (por entrega 12 · 11 · 12 · 10). ✅ pasa. Re-conteo 2026-12-01.
+- **Re-conteo Opus 2026-12-04 (Library web):** 🇺🇸 French 0 activos · Spanish relanzado el 03-12 con landing nueva `spanish-maps.quicklyguide.com` **0 / 15**. ⚠️ relanzamiento. Re-conteo 2026-12-10.
 
 ### 🎯 FluentMaps «German Illustrated» — 500+ mapas mentales de idioma, PDF/imprimible (US$ 17, tachado 47) — Fluent Maps 🇺🇸🇬🇧🇨🇦🇦🇺 US·GB·CA·AU · `idiomas/mapas-visuales` · 2026-11-28 · sesión EN
 - **Qué es:** «+500 visual mind maps» para aprender un idioma (alemán en el anuncio; también español, coreano y japonés en subdominios `*.fluentmaps.com`), con 4 bonos (100 expresiones, guía de pronunciación, 200 frases, 50 ejercicios), imprimible o en pantalla, US$ 17 pago único (tachado 47), garantía de 30 días, checkout Hotmart. Es la versión en inglés de «Sprachfluss-Karten» (tarjeta EU del 23-nov).
@@ -391,6 +402,7 @@ EN 2026-11-20 (2ª corrida, B perforar `idiomas`): nada que pase la vara; se bar
 - **Decisión:** —
 - Evidencia: API (conteo por `page_ids` + BR, 39 < 50, sin cortes); longevidad por API, snapshot no verificado desde la nube como imagen; snapshot (anuncio 1089637487022050), landing partes 1 y 2 verificadas con Firecrawl. Filtro A: marca «NeuroKit» sin persona ni redes en la landing ni el pie (por confirmar en la PC que no haya perfil detrás); B ✅ checkout Hotmart; C sin back-end visible; D ✅ PDF. No se corrió `ALL`.
 - **Re-conteo Opus 2026-12-01 (API):** ✅ 🇧🇷 **21 / 21** confirmado (más viejo 08-oct). TCC infantil 9 / 9 y luto 9 / 9 = 🟡 (re-conteo 2026-12-04). Gate: PDF, Hotmart, sin persona ✅. Luto = mismo producto que el Kit Deuil FR (mismo dominio).
+- **Re-conteo Opus 2026-12-04 (Library web):** ✅ 🇧🇷 **18 / 28** (baja de 21 / 21; más viejo 08-oct). TCC infantil 9 / 9 y luto 8 / 18 = 🟡. SKUs nuevos del 04-12 (ansiedad/pánico 7, dependencia química 16, regulación 7). Re-conteo 2026-12-07.
 
 ### 🎯 Planner Digital 2027 (PDF interactivo para iPad / tablet, R$ 97,65) — Planner Lovers 🇧🇷 BR · `productividad-organizacion/planners-digitales` 🆕 molde nuevo · 2026-12-01 · sesión BR
 - **Qué es:** planner digital 2027 en PDF interactivo con pestañas e hipervínculos (1.500+ páginas clicables, 9 versiones de color, 45 portadas) para GoodNotes / Noteful / Samsung Notes; bonos: agenda 2027, planner de manifestación, planner de Navidad, 237 stickers; **R$ 97,65** (tachado R$ 174,75), Pix o tarjeta. También vende un «Caderno Digital de Estudos» (`/pt/studyplanner`, no contado).
@@ -402,6 +414,7 @@ EN 2026-11-20 (2ª corrida, B perforar `idiomas`): nada que pase la vara; se bar
 - **Decisión:** —
 - Evidencia: API (tope de 50 visibles de 55 estimados, piso `≥`; sin corte por oferta porque hay una sola); longevidad por API, snapshot no verificado desde la nube como imagen; snapshot (anuncio 1160027750325095), landing partes 1 y 2 verificadas con Firecrawl. ⚠ Filtro D a revisar en la PC: el paquete incluye un **área de miembros con 30+ videos** como bono (el producto central es el PDF); Filtro A: marca de producto + empresa LLC, sin persona en landing ni pie. Los anuncios aparecen en USD (cuenta publicitaria en dólares). No se corrió `ALL`.
 - **Re-conteo Opus 2026-12-01 (API + web):** ⏹️ **0 activos** en 🇧🇷 (la Library web dice «No hay ningún anuncio») y 0 en 🇨🇴 🇲🇽 🇨🇱 🇵🇪 🇪🇸: apagó todo entre la caza (01:35) y el re-conteo. Re-conteo 2026-12-04 por si relanza.
+- **Re-conteo Opus 2026-12-04 (Library web):** 🇨🇴 **≥ 17 / 34** ✅ (34 de 42 tarjetas cargadas; más vieja 28-oct). 🇧🇷 sin re-contar hoy. Re-conteo 2026-12-07.
 
 ### 🎯 52 Estudos Bíblicos Prontos para Homens (PDF, R$ 27,90) — 52 Estudos Bíblicos para Homens 🇧🇷 BR · `religioso/estudios-biblicos-pdf` · 2026-12-01 · sesión BR
 - **Qué es:** 52 estudios bíblicos de 4 páginas (escena de la vida de Jesús, versículo clave, 3 principios, aplicación, preguntas, desafío y oración) + Guía del Líder para conducir en 30 / 60 / 90 min, en PDF; Plan Ano Completo **R$ 27,90** (tachado R$ 97) con 3 bonos (libro «30 Conversas…», test anónimo «Raio-X do Homem», entrega y actualizaciones por WhatsApp); Plan Básico R$ 17,90 (26 estudios, sin bonos). Garantía 15 d, pago por Pix.
@@ -413,6 +426,7 @@ EN 2026-11-20 (2ª corrida, B perforar `idiomas`): nada que pase la vara; se bar
 - **Decisión:** —
 - Evidencia: API (46 < 50, sin cortes); longevidad por API, snapshot no verificado desde la nube como imagen; snapshot (anuncio 1155028920432687) y landing (partes 1 y 2, la parte 2 trajo solo el © del pie) verificados con Firecrawl. ⚠ A revisar en la PC: la **entrega por WhatsApp** es un bono del Plan Completo (la venta es por checkout con Pix, no por mensaje directo; el gate de WhatsApp aplica a la venta) y el dominio del checkout; Filtro A: sin persona en landing (por confirmar el perfil `61596510052321` de la página). No se corrió `ALL`.
 - **Re-conteo Opus 2026-12-01 (API):** ✅ 🇧🇷 **25 / 46** confirmado (más viejo 07-nov). Gate: PDF, Pix; el grupo de WhatsApp es bono de entrega. Por verificar: dominio del checkout y perfil de la fanpage.
+- **Re-conteo Opus 2026-12-04 (Library web):** ✅ 🇧🇷 **18 / 30** tarjetas (24 / 39 con versiones; baja de 25 / 46). Re-conteo 2026-12-07.
 
 
 ### 🎯 Atlas de Anatomia para Professores de Yoga — KINEA Yoga Anatomie 🇧🇷 BR · `fitness-docentes/atlas-anatomia-movimiento` · 2026-11-30 · sesión BR
@@ -466,6 +480,7 @@ BR 2026-11-29 (dom, lint de la cola + embudo con semillas): nada que pase la var
 - Score 1/4 (longevidad ~27 d < 45 ✗; volumen 48 < 50 ✗; duplicación ✓; arbitraje sin medir) · Decisión: —
 - Evidencia: API (`page_ids` + `BR` + `ACTIVE`; cortes `search_terms` «Professores Biologia Citologia» 48, «Professores Química» 14, «Professores Português» 25; `ALL` «Professores» 87); snapshots (2) y landings (2) verificados vía Firecrawl; checkout no recorrido; longevidad por API, snapshot no verificado desde la nube; informe `RAW/cazas-auto/2026-11-28-br-huella.md`.
 - **Re-conteo Opus 2026-11-28 (API):** 🇧🇷 Biologia 48 / 48 · Português 25 / 25 · Química 14 / 14. ✅ confirmado. Re-conteo 2026-12-01.
+- **Re-conteo Opus 2026-12-04 (Library web):** web frenada en 59 de ~150 tarjetas: Caderno Estética, Gastronomia, Nutrição y Serviço Social **10 / 10 cada uno ✅ (piso)**; Psicologia 0 / 9 y Terapia Ocupacional 0 / 10 (tandas del 29-11). Professores de Biologia / Química / Português no aparecieron en lo cargado: sin re-contar. Re-conteo 2026-12-07.
 
 BR 2026-11-28 (sáb, A huella + 20 semillas): una tarjeta (arriba); se barrió planilha editável, planilha excel, apostila completa, guia completo, cartilha digital, checklist imprimível, pack de planilhas, resumos prontos, bônus incluídos, garantia 7 dias, pagamento único, download imediato, material para imprimir, R$ 12,90 / 14,90 / 29,90, biblioteca digital, guia definitivo, banco de questões, ebook pdf, precificação marcenaria/manicure, identificação plantas/pássaros, atlas veterinária/odontologia, mapas mentais veterinária, planilha financeira casal, kit inventário, modelos prontos barbearia, códigos erro lavadora, manual mecânica moto, extensão cílios, paisagismo projetos, técnicas memorização, enxoval bebê, gestação semana a semana, orçamento obra planilha, instalação câmeras, reparo celular (40 keywords en 🇧🇷).
 
@@ -556,6 +571,7 @@ BR 2026-11-20 (C operadores): nada que pase la vara; se barrió Packs & Moldes P
 - Score 1/4 (② ③ sin medir desde la nube) · Decisión: —
 - Evidencia: API; longevidad por API, snapshot no verificado desde la nube; snapshot (ad `29098747273080641`) y landing leídos con Firecrawl (partes 1 y 2) · keywords: `mapas mentales bonos` (CO MX ES CL PE), motor vocabulario.
 - **Re-conteo Opus 2026-12-01 (API):** ✅ 🇨🇴 **16 / 21** · 🇲🇽 **16 / 21** por creación (11 por entrega; mismos 21 anuncios). Gate ✅ (PDF, Impultienda, sin persona).
+- **Re-conteo Opus 2026-12-04 (Library web):** ✅ 🇨🇴 **15 / 26** · 🇲🇽 **15 / 26**. Re-conteo 2026-12-07.
 
 ### 🎯 Mapa Fiscal 2027 México (guía PDF de 47 págs + 7 bonos, US$ 19) — Mapa Fiscal 🇲🇽 · `profesiones/contadores-fiscal-visual` · 2026-12-01 · sesión ES
 - **Qué es:** PDF de 47 páginas en mapas visuales sobre la reforma fiscal 2027 de México (RESICO, IVA del 7 %, buzón tributario, anual, CFDI, calendario) con cuentas hechas + 7 bonos (póster 2026→2027, tabla UMA, checklist del contador, 40 preguntas de clientes, guía freelancer). US$ 19 («48 → 19»), PDF por correo, tienda Impultienda; para contadores, auxiliares, estudiantes de Contaduría y personas con ingresos propios.
@@ -622,6 +638,7 @@ ES 2026-11-28: nada que pase la vara; se barrió acuario, adiestramiento canino,
 - Evidencia: API; snapshot y landing verificados con Firecrawl. Tope 50 en CO; MX ES CL PE sin contar (≈ 25-32 ads del molde «Anatomía Cardiovascular», más viejo 16-oct) → **re-contar en la PC por oferta** (`search_terms`: «Ingeniería Civil»).
 - **Re-conteo Opus 2026-11-23 (Library web, por landing):** **6 ofertas pasan en 5 países**, 0 apagadas — Trastornos 🇨🇴 94 / 95 · 🇲🇽 93 / 93 · 🇵🇪 87 / 87 · 🇨🇱 86 / 87 · 🇪🇸 75 / 75 (más vieja 23-sep); Neuroanatomía 59-62 por país (🇪🇸 49); Casos Endocrinológicos 38-61; Informática 31-62; Ingeniería Civil 🇨🇴 37 / 37 · 🇲🇽 39 · 🇨🇱 30 · 🇵🇪 25 · 🇪🇸 17; Anatomía Cardiovascular 26-34. Todas US$ 9,99 Hotmart, sin persona; Trastornos/Casos/Anatomía dicen «material digital» (formato por confirmar). ✅ pasa.
 - **Re-conteo Opus 2026-11-28 (Library web 🇨🇴, por landing):** Trastornos 96 / 96 · Neuroanatomía 62 / 62 · Endocrino 50 / 50 · Informática 48 / 49 · Ingeniería Civil 38 / 38 · Anatomía cardiovascular 32 / 32. ✅. 🇲🇽 🇵🇪 🇨🇱 🇪🇸 sin re-contar hoy (pendiente).
+- **Re-conteo Opus 2026-12-04 (Library web):** por oferta 🇲🇽 · 🇪🇸 · 🇨🇱 · 🇵🇪 — Trastornos 94 · 76 · 88 · 90 · Informática 70 · 48 · 38 · 46 · Neuroanatomía 69 · 58 · 59 · 66 · Endocrino (casos1) 63 · 42 · 39 · 56 · Anatomía cardiovascular 35 · 29 · 27 · 34. ✅ todas, 0 apagadas. Ingeniería Civil sin anuncios activos en esos 4 países. Re-conteo 2026-12-07.
 
 ### 🎯 Fichas Foto Pro (108 fichas PDF de ajustes de cámara y celular, US$ 14,90) — Fichas Foto Pro 🇨🇴 CO · `fotografia/fichas-camara-celular` · 2026-11-23 · sesión ES
 - **Qué es:** pack de 108 fichas en 4 PDF (una por escena: atardecer, noche, fuegos artificiales, mascotas…; ajustes de cámara ISO/apertura/velocidad y de celular modo pro/HDR) + 3 bonos; US$ 14,90 (tachado 99), pago único, PDF al email al instante, garantía 30 días; tienda Impultienda.
@@ -633,6 +650,7 @@ ES 2026-11-28: nada que pase la vara; se barrió acuario, adiestramiento canino,
 - Evidencia: API; snapshot y landing verificados con Firecrawl. MX CL PE sin contar por país → re-contar en la PC.
 - **Re-conteo Opus 2026-11-23 (API + web):** 🇨🇴 **26 / 30** (todos los títulos van a la misma landing; Sonnet contó uno solo) · 🇲🇽 26 / 30 · 🇨🇱 26 / 30 · 🇵🇪 24 / 27. ✅ pasa.
 - **Re-conteo Opus 2026-11-28 (API):** 🇨🇴 26 / 26 · 🇲🇽 26 / 26 · 🇨🇱 26 / 26 · 🇵🇪 25 / 25. ✅. Re-conteo 2026-12-01.
+- **Re-conteo Opus 2026-12-04 (Library web):** 🇨🇴 **0 / 8**: la cohorte vieja se apagó y hoy relanzó 8 anuncios con landing nueva `fichas-foto-pro.impultienda.ar`. ⚠️ relanzamiento. Re-conteo 2026-12-11.
 
 ### 🎯 Kit Contabilidad Sin Enredos (2 libros PDF + 2 bonos Excel, S/ 10 por WhatsApp) — Magnus · Recursos profesionales 🇵🇪 PE · `contabilidad-cuadernos` · 2026-11-23 · sesión ES
 - **Qué es:** kit para estudiantes de contabilidad: libro 1 de 110 páginas de teoría con ejemplos visuales, libro 2 de ejercicios y 2 bonos Excel con casos prácticos; acceso inmediato por Google Drive; **S/ 10** escrito en el anuncio («+1234 compras registradas»); venta por WhatsApp.
@@ -655,6 +673,7 @@ ES 2026-11-28: nada que pase la vara; se barrió acuario, adiestramiento canino,
 - Evidencia: API; snapshot y landing verificados con Firecrawl. ⚠️ **Marca personal parcial:** la landing cierra con «Moisés Santos, Farmacéutico y CEO de Estudia Sencillo» con foto; los anuncios son de marca, sin cara. Decide Carlos. Sin «posible relanzamiento» (tanda del 11-20 = 8 de 21 = 38 %).
 - **Re-conteo Opus 2026-11-23 (Library web):** el producto corre en 3 landings (v2, v3, `.com.mx`): 🇲🇽 **33 / 41** · 🇨🇴 **31 / 38**, igual que el 22-nov (Sonnet cortó por título). Misma página: Urgencias 🇨🇴 33 / 33 · 🇲🇽 32 / 33; GLP-1 🇨🇴 49 / 60 · 🇲🇽 50 / 63; Bioquímica 🇲🇽 12 / 12 · 🇨🇴 9 / 9. ✅ pasa.
 - **Re-conteo Opus 2026-11-28:** ver «Farmácia Mapeada»: 🇲🇽 42 / 60 · 🇨🇴 37 / 51 ✅ (v2 + v3).
+- **Re-conteo Opus 2026-12-04 (Library web):** 🇲🇽 / 🇨🇴 — Farmacología (v3 + v2) **59 / 59 · 57 / 57** · GLP-1 **≥ 35 / 44 · ≥ 33 / 40** · Urgencias Enfermería **30 / 46 · 30 / 38 ✅ (sube)** · Bioquímica **11 / 11 ✅ · 8 / 8 🟡**. Re-conteo 2026-12-07.
 
 **Señales del día ES (23-nov, lun — C operadores + semillas)**
 - Ronda de operadores (3 filas): Digi Aprende PE sin cambio (19 / 40 por API, el mismo título «Descárgalo HOY»); Pautas Listas para Urgencias ES: 128 activos, los 50 visibles son del 20-nov en adelante (sin cambio respecto de la corrección Opus del 22-nov); Estudia Sencillo pasó a tarjeta (arriba) — SKUs nuevos de la ronda: ninguno (los GLP-1 y «Bioquímica Ilustrada» ya figuraban).
@@ -726,6 +745,7 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 - **Decisión:** —
 - Evidencia: API (longevidad por API, snapshot no verificado desde la nube más allá del copy); páginas con 4 fechas de creación distintas y ads de los últimos 30 d; `page_ids` + país con < 50 (36 FR / 34 CH, sin tope); snapshot (anuncio 1668933581278079) y landing (partes 1 y 2) verificados con Firecrawl; CH con `ALL` = 35 (1 ad polaco apagado). Filtro A: marca EDT Labs sin persona en landing ni pie; por confirmar en la PC. Conteo por reloj de creación; la tanda más joven (11-19) ya tiene 12 d, el veredicto no depende de una tanda de 7-9 d.
 - **Re-conteo Opus 2026-12-01 (API):** ✅ 🇫🇷 **27 / 36** · 🇨🇭 **26 / 34** (la nube dio 25 en CH). Gate ✅ por la lectura de la nube. Re-conteo 2026-12-04.
+- **Re-conteo Opus 2026-12-04 (Library web):** 🇫🇷 **0 / 24** · 🇨🇭 **0 / 19**: la cohorte del 11-nov se apagó; todo lo activo es del 28-11 en adelante (cumple 7 d el 05-12). ⚠️ relanzamiento. Re-conteo 2026-12-07.
 
 **Señales del día EU 2026-12-01**
 - Hueco: «Trauerbewältigung Arbeitsblätter» 0 anuncios en 🇩🇪🇦🇹🇨🇭 (también con `ALL`): el kit de duelo para psicólogos (NeuroKit 🇫🇷🇧🇪 10 / 10) no existe en alemán; `lutto schede` 🇮🇹🇨🇭 solo trae Therapy Toolkit y ABA Tools (kits infantiles, ya vistos).
@@ -774,6 +794,7 @@ EU 2026-11-29: nada que pase la vara; se barrió corso registrato, manuale illus
 - Score 2/4 (① «Informatique» con 12 ads de ≈ 74 d; ③ título repetido ≥ 30 veces) · Filtros A parcial (nombre de página), B ✅, D ✅ · Decisión: —
 - Evidencia: API; snapshot (ad 1175658195415663) y landing verificados por Firecrawl; corte `search_terms` «Neuroanatomie» (FR) e «Informatique» (BE); `ALL` BE «Neuroanatomie» corrido; longevidad por API, snapshot no verificado desde la nube más allá del texto.
 - **Re-conteo Opus 2026-11-28 (API 🇫🇷, web 🇧🇪):** Neuroanatomie 🇫🇷 32 / 32 · 🇧🇪 24 / 26 ✅; misma página 🇧🇪: **«Office Facile»** (Word/Excel/PowerPoint, material digital 9,99 €, Hotmart, sin persona) 57 / 65 (más vieja 14-sep) ✅ y «310 Informatique» 23 / 29 ✅. Re-conteo 2026-12-01.
+- **Re-conteo Opus 2026-12-04 (Library web):** 🇫🇷 Neuroanatomie **35 / 35** · Informatique **31 / 37** · Office Facile **59 / 61** · 🇧🇪 Neuroanatomie 26 / 27 · Informatique 33 / 35 · Office Facile 68 / 70 ✅. Landing nueva `informatiquefr.lovable.app` 0 / 11 · 0 / 14 (01-12). Re-conteo 2026-12-07.
 
 ### 🎯 Anatomia dello Yoga: atlante visivo per insegnanti (PDF US$ 19,99) — KINEA · Anatomia dello Yoga 🇮🇹 IT · `fitness-docentes/atlas-anatomia-movimiento` · 2026-11-28 · sesión EU
 - **Qué es:** misma oferta que la tarjeta Didactalab (KINEA) del 23-nov, ahora en italiano y con otra fanpage: 120 asana con músculos en color, atlas de 28 músculos, 6 clases de 60 min, 4 bonos (embarazo, columna, suelo pélvico, kit docente), **PDF A4 imprimible + app de regalo**; US$ 19,99, pago único, garantía 30 d; «KINEA» sin persona (ilustraciones generadas con IA).
@@ -794,6 +815,7 @@ EU 2026-11-29: nada que pase la vara; se barrió corso registrato, manuale illus
 - Score 2/4 (① 34 d, ③ duplicación) · Filtros A, B ✅ · D con salvedad (PDF + app) · Decisión: —
 - Evidencia: API; landing por Firecrawl (resumen), snapshot no abierto para el ad de DE (solo el enlace de destino); `ALL` no corrido.
 - **Re-conteo Opus 2026-11-28 (API):** 🇩🇪 27 / 27. ✅ confirmado. 🇦🇹 🇨🇭 sin contar. Re-conteo 2026-12-01.
+- **Re-conteo Opus 2026-12-04 (Library web):** ✅ 🇩🇪 **27 / 37** (0 apagadas). Re-conteo 2026-12-07.
 
 **Señales del día EU (28-nov, sáb — modo C agenda + semillas)**
 - Ronda de operadores: **PhysioAtlas Visuell** (`1356253604249122`) bajó a **0 activos** en DE y CH (`ALL` DE 73 ads, el último creado 24-nov): oferta apagada, la tarjeta del 23-nov queda como histórica. Esprit Académique FR SKU nuevo «+300 Cartes Mentales pour Apprendre l'Espagnol» 17 activos del 25-26 nov, re-conteo 2026-12-02. Camille Dubois FR: tanda nueva del 26-nov (≈ 33 ads «520 cartes») sobre la del 20-nov → ⚠️ posible relanzamiento (La Carte de l'Anglais ya es tarjeta). Download Studio CH: packs docentes y «Complete Research Methods Course» < 7 d, re-conteo 12-02. Camille Laurent BE: sin SKU nuevo de infoproducto.
@@ -837,6 +859,7 @@ EU 2026-11-29: nada que pase la vara; se barrió corso registrato, manuale illus
 - Evidencia: API; snapshot (ad 29370935395859413, la API no devolvió texto: el copy salió de la landing) y landing verificados por Firecrawl; 🇨🇭 🇳🇱 🇧🇪 no contados; `ALL` no corrido.
 - **Re-conteo Opus 2026-11-23 (API):** 🇩🇪 **26 / 36** · 🇦🇹 **24 / 31** (la nube contó por entrega). ✅ pasa.
 - **Re-conteo Opus 2026-11-28 (API):** 🇩🇪 **40 / 48** · 🇦🇹 **31 / 39** ✅ (sube). Re-conteo 2026-12-01.
+- **Re-conteo Opus 2026-12-04 (Library web):** ✅ 🇦🇹 **41 / 61** (🇩🇪 48 / 75 en la auditoría del 03-12). Re-conteo 2026-12-07.
 
 ### 🎯 L'atlas d'anatomie du professeur de yoga (PDF US$ 19,99) — Didactalab (KINEA) 🇧🇪🇫🇷 BE·FR · `fitness-docentes/atlas-anatomia-movimiento` · 2026-11-23 · sesión EU
 - **Qué es:** atlas de anatomía para profesores de yoga: 120-200 posturas con los músculos en color, atlas de 28 músculos, columna/pelvis, 6 clases de 60 min listas + 4 bonos; **PDF A4 imprimible + aplicación de regalo**; US$ 19,99, pago único, garantía 30 d; marca «KINEA» («una disciplina del movimiento a la vez»).
@@ -889,6 +912,7 @@ EU 2026-11-29: nada que pase la vara; se barrió corso registrato, manuale illus
 - Evidencia: API; snapshot (ad 1988106355928314) y landing verificados por Firecrawl; ALL no corrido, `limit: 50` = piso.
 - **Re-conteo Opus 22-nov:** **dos ofertas que pasan**, no una — Carte de l'Anglais 🇫🇷 ≥ 84 / 280 · 🇧🇪 ≥ 44 / 240; **Carte de l'Espagnol** (`academyaxon.com/carteespagnol/`, 520 mapas, 12,90 €, Hotmart) 🇫🇷 ≥ 33 · 🇧🇪 15 / 15. La landing `-bf` (Black Friday) es lote del 20-nov. 100 % PDF, sin persona, sin footer. ✅ pasa.
 - **Re-conteo Opus 2026-11-28 (Library web 🇫🇷):** Carte de l'Anglais 166 / 183 + versión Black Friday 21 / 30 · Carte de l'Espagnol 57 / 57; 0 apagadas: la tanda del 26-nov **no es relanzamiento**. ✅. Re-conteo 2026-12-01.
+- **Re-conteo Opus 2026-12-04 (Library web):** ✅ Carte de l'Anglais 🇫🇷 **145 / 208** · 🇧🇪 **128 / 178** (con la versión Black Friday) · Carte de l'Espagnol 🇫🇷 13 / 13 · 🇧🇪 12 / 12. Re-conteo 2026-12-07.
 
 **Señales del día EU (22-nov, dom — lint + semillas)**
 - Camille Laurent (`1407481519105013`, 🇧🇪🇨🇭🇫🇷): «La Bibliothèque de Biologie Médicale» **≥ 18 / 50+** en 🇧🇪 (73 act. est., una sola tanda del 31-oct, 22 d) → **pasa la vara**, queda fuera por el tope de 2 tarjetas y porque el «À propos» muestra «Élise Varenne» con foto y testimonios fechados antes de la existencia del dominio (posible marca personal / fachada); 9 € / 17 € (tachado 147 €), `clinical-laboratory-library.online/fr/`. Misma página corre ofertas excluidas (religioso) y «150 fiches d'anatomie de la musculation» (0 por reloj de entrega, < 7 d). Re-conteo + gate en la PC.
@@ -954,6 +978,7 @@ EU 2026-11-21 (mañana, C operadores): nada que pase la vara como tarjeta nueva;
 - **Evidencia:** API; snapshot (id 1163714029640270) y landing verificados con Firecrawl; longevidad por API, snapshot no verificado desde la nube. ⚠️ **Tanda única**: los 12 ads se crearon el 2026-11-18 (misma fecha) y la página no tiene otra tanda viva; con `ALL` aparecen 16 ads más (tanda del 11-15 «6 DÁRKŮ…», tanda del 11-22 de dietas «Vystup z kolotoče diet…» y tanda del 11-26 «Jednoho rána jsem nevstala z postele…») que **no figuran en `ACTIVE`** → la página probó otros ángulos y los apagó; además la API puede mostrar como activos ads ya apagados (caso Paul Miller): confirmar en la web. Filtro A: la landing firma «Klára Vojtíšková» como autora, sin cara, redes ni About → **por verificar en la PC** (probable nombre inventado de la red Impultienda). Sin tope de 50 (12 activos).
 - Score 2/4 (③ copy ×12, ④ hueco en PL HU RO; ① < 45 d, ② < 50) · Decisión: —
 - **Re-conteo Opus 2026-11-30:** ✅ 🇨🇿 **12 / 12** (API; en la web son 2 tarjetas con 12 versiones, todas del 18-nov, 0 apagadas: no hay zombis). Gate A ⚠️ por verificar (Klára Vojtíšková: bio sin foto ni redes, probable nombre inventado). Tanda única: decide Carlos. Re-conteo 2026-12-03.
+- **Re-conteo Opus 2026-12-04 (API + web):** ✅ al borde 🇨🇿 **10 / 14** (API; la tanda del 18-11 conserva 10, entraron 4 del 02-12); web 2 tarjetas, 0 apagadas. Gate A sigue por verificar. Re-conteo 2026-12-07.
 
 ### 🎯 «33 Sekrety Szacunku w Małżeństwie» (eBook de matrimonio para maridos) — Dojrzała Miłość 🇵🇱 PL · `relaciones-pareja/ebook-matrimonio` (nuevo) · 2026-11-29 · sesión ESTE
 - **Qué es:** eBook de texto descargable (guía de «recuperar el respeto de tu esposa»: técnicas, plantillas de conversación, bonus de 7 días); 29,99 zł (tachado 149,99 zł), pago único, acceso de por vida e inmediato, garantía; sin WhatsApp ni mentoría.
@@ -964,6 +989,7 @@ EU 2026-11-21 (mañana, C operadores): nada que pase la vara como tarjeta nueva;
 - **Evidencia:** API; snapshot y landing verificados con Firecrawl (snapshot id 1489426215893603). Tope de 50 (56 activos): el número es **piso**; títulos «Chcesz Uratować Swoje Małżeństwo?» (≥ 25) y «Chcesz, żeby żona znowu się z tobą liczyła? Przeczytaj to.»; más viejos de la página, 4 ads «Jak Mieć Szczęśliwe Małżeństwo?» (08-2026). Autoría: «Autorka / psycholog rodzinny» **sin nombre ni cara**; el pie de página no cargó → Filtro A «por verificar en la PC» (probable persona inventada). `ALL` no corrido.
 - Score 3/4 (① > 45 d, ③ copy ×25+, ④ hueco en CZ HU RO; ② < 50 en el piso) · Decisión: —
 - **Re-conteo Opus 2026-11-29 (Library web):** 🇵🇱 **30 / 45 tarjetas** (con versiones 38 / 56; 0 apagadas; más vieja 06-mar) + `/ocalmalzenstwo` 1 / 1. ✅. Filtro A ✅ (sin autor ni redes, solo email de soporte). Re-conteo 2026-12-02.
+- **Re-conteo Opus 2026-12-04 (Library web):** ✅ 🇵🇱 **27 / 40** tarjetas (41 / 54 con versiones; 0 apagadas) + `/ocalmalzenstwo` 1 / 1. Re-conteo 2026-12-07.
 
 ### 🎯 «Sekret Szczęśliwych Żon» (eBook de matrimonio para esposas) — Emocjonalna Równowaga 🇵🇱 PL · `relaciones-pareja/ebook-matrimonio` (nuevo) · 2026-11-29 · sesión ESTE
 - **Qué es:** eBook de texto descargable, 5 capítulos + bonus «Protokół Feniksa»; para esposas con marido distante («Detoks z Wycieraczki», «Przełącznik Pożądania»); 29,99 zł (tachado 149,99), pago único (BLIK, Przelewy24, PayPo), acceso de por vida, garantía 90 días; sin WhatsApp.
@@ -974,6 +1000,7 @@ EU 2026-11-21 (mañana, C operadores): nada que pase la vara como tarjeta nueva;
 - **Evidencia:** API; snapshot (id 1960881684888397) y landing verificados con Firecrawl. Tope de 50 (71 activos): piso. Títulos más viejos «Odzyskaj Wsparcie i Miłość Męża» (09-2026, ≥ 11) y «Odzyskaj Czułość Męża» (5) pueden ser otro SKU: cuenta conservadora solo por el título principal. Autoría «Autorka», sin nombre ni cara; pie de página no cargó → Filtro A «por verificar en la PC». `ALL` no corrido.
 - Score 3/4 (① > 45 d, ③ copy ×12+, ④ hueco en CZ HU RO; ② < 50 en el piso) · Decisión: —
 - **Re-conteo Opus 2026-11-29 (Library web):** 🇵🇱 **45 / 60 tarjetas** (con versiones 63 / 82; 0 apagadas; 35 fechas, más vieja 28-feb): todos los títulos van a `magiaprzyciagania.pl/kup`, una sola oferta. ✅. Filtro A ✅. Re-conteo 2026-12-02.
+- **Re-conteo Opus 2026-12-04 (Library web):** ✅ 🇵🇱 **41 / 51** tarjetas (58 / 76 con versiones; 0 apagadas). Re-conteo 2026-12-07.
 
 **Señales del día ESTE (30-nov, lunes: B perforar educación especial + 20 keywords en 5 motores)**
 - **Self-Sufficient Handbook** (HU, `1379757341897606`, «A kézikönyv + 3 ajándék: ma −76 %», red Impultienda; molde de `supervivencia-autosuficiencia`, como Paul Miller): 27 activos en 🇭🇺, **2 sobrevivientes** (lote del 11-22) y 25 creados el 11-25/29 → señal < 4; re-conteo 2026-12-03 (`page_ids` + HU, `ACTIVE`).
@@ -1005,6 +1032,7 @@ EU 2026-11-21 (mañana, C operadores): nada que pase la vara como tarjeta nueva;
 - **Evidencia:** API; snapshot y landing verificados con Firecrawl. Los 10 anuncios no traen título (`ad_creative_link_title` vacío): se identificaron por el corte `lélegeztetés`. Cuenta exacta en el piso (10 / 10): la web puede mostrar alguno «Inactivo» → re-contar en la PC (`search_terms: lélegeztetés`, 🇭🇺).
 - Score 1/4 (④ hueco: nadie más con ventilación en húngaro visto; ① < 45 d, ② < 50, ③ sin creativo ×10) · Decisión: —
 - **Re-conteo Opus 2026-11-28 (API + web):** 🇭🇺 10 / 10 por API; la web los agrupa en 6 tarjetas (12 con versiones), 0 apagadas. ✅ al borde. Re-conteo 2026-12-01.
+- **Re-conteo Opus 2026-12-04 (Library web):** web parcial (42 de 51 tarjetas): «Lélegeztetés» 6 tarjetas / 12 versiones sobrevivientes (sin cerrar; el 01-12 la API dio 10 / 10) · Ultrahang 7 / 10 (11 / 17 con versiones) 🟡 piso · Hangtechnika 4 / 8. Re-conteo 2026-12-07 por API.
 
 ESTE 2026-11-28 (sáb, modo A huella + 20 semillas): 1 tarjeta (Fenix Library 🇭🇺, ventilación mecánica ilustrada, 10 / 35); se barrió RO, PL, CZ, HU con 40 keywords (carte digitală, primești pe email, ghid complet, ghid pas cu pas, fișiere printabile, doar 39 lei, format pdf, apicultură ghid, plan 12 săptămâni, șabloane facturi, natychmiastowe pobranie, dostęp dożywotni, produkt cyfrowy, otrzymasz mailem, do wydruku, tylko 49 zł, w formacie pdf, pszczelarstwo poradnik, plan 12 tygodni, szablony faktur, okamžité stažení, doživotní přístup, pošleme e-mailem, e-book ke stažení, jen 299 Kč, ve formátu pdf, kompletní průvodce, včelařství průvodce, plán 12 týdnů, šablony faktur, azonnali letöltés, örökös hozzáférés, e-mailben küldjük, e-könyv útmutató, csak 4990 Ft, pdf formátumban, digitális termék, méhészet útmutató, 12 hetes terv, számlasablon).
 
