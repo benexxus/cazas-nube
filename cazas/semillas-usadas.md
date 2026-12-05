@@ -1015,3 +1015,23 @@ nunca se reescribe.
 | 2026-12-05 | EU (sáb) | exploración-molde | codici errore auto | codici errore auto (IT CH) | Diagnóstico Certo 8 [vigilancia]; Tecnica Visiva 0 / 50 [<7 d] | — |
 | 2026-12-05 | EU (sáb) | exploración-momento | Scheidung Checkliste | Scheidung Checkliste (DE AT CH) | ninguna | — |
 | 2026-12-05 | EU (sáb) | exploración-momento | rupture conventionnelle | rupture conventionnelle (FR BE CH) | FemBooks 4 [<4] | — |
+| 2026-12-05 | ESTE (sáb) | espejo | anatomia jogi | anatomia jogi (PL) | Anatomia na Macie 0 / 10 [<7 d] | — |
+| 2026-12-05 | ESTE (sáb) | espejo | anatomie jógy | anatomie jógy (CZ) | ninguna (cursos de instructor) | — |
+| 2026-12-05 | ESTE (sáb) | espejo | jóga anatómia | jóga anatómia (HU) | ninguna (cursos de instructor) | — |
+| 2026-12-05 | ESTE (sáb) | vecino | přijímačky z matematiky | přijímačky z matematiky (CZ) | ninguna (tutoría y cursos) | — |
+| 2026-12-05 | ESTE (sáb) | vecino | egzamin ósmoklasisty | egzamin ósmoklasisty (PL) | ninguna (tutoría y cursos; infoproductos de 1-3 ads) | — |
+| 2026-12-05 | ESTE (sáb) | vocabulario | képekben | képekben (HU) | Plainsketch 0 / 15 [<7 d]; Drawnfield 0 / 15 [<7 d]; Rowan House Press [ya en bandeja] | — |
+| 2026-12-05 | ESTE (sáb) | operadores | impultienda poradnik | impultienda poradnik (PL) | Uzasadniony Operat 5 [<4 sobrev.]; otras páginas de manualidades/recetarios ignoradas | — |
+| 2026-12-05 | ESTE (sáb) | operadores | impultienda ghid | impultienda ghid (RO) | Daniela Mureșan 0 / 12 [<7 d]; Psihologie pe Hărți 5; Ebookky 5; Impulso Digital [ya en bandeja] | — |
+| 2026-12-05 | ESTE (sáb) | exploración-molde | creștere găini | creștere găini (RO) | ninguna (piensos y tiendas) | — |
+| 2026-12-05 | ESTE (sáb) | exploración-molde | creștere iepuri | creștere iepuri (RO) | ninguna | — |
+| 2026-12-05 | ESTE (sáb) | exploración-molde | respektující výchova | respektující výchova (CZ) | ninguna | — |
+| 2026-12-05 | ESTE (sáb) | exploración-molde | pozitív nevelés | pozitív nevelés (HU) | ninguna (3 páginas ≤ 6 ads) | — |
+| 2026-12-05 | ESTE (sáb) | exploración-molde | chybové kódy pračky | chybové kódy pračky (CZ) | ninguna (ProKit 2 ads) | — |
+| 2026-12-05 | ESTE (sáb) | exploración-molde | kody błędów pralki | kody błędów pralki (PL) | cero activo; Leonardo Visconti 240 kart usterek (ALL) | — |
+| 2026-12-05 | ESTE (sáb) | exploración-huella | printezi acasă | printezi acasă (RO) | Agenția Micilor Detectivi Kids 17 / 44 [cerca del gate: embudo no verificado]; Deco Magic România 11 (excluido); Borcanul Cuvântului 0 / 6 [<7 d] | — |
+| 2026-12-05 | ESTE (sáb) | exploración-huella | hotový plán | hotový plán (CZ) | ninguna (ProKit, Edulabs, Matika Připravená 1-3 ads) | — |
+| 2026-12-05 | ESTE (sáb) | exploración-molde | szerződésminta | szerződésminta (HU) | Aurelia Press 7 ads [<10] | — |
+| 2026-12-05 | ESTE (sáb) | exploración-molde | šablony smluv | šablony smluv (CZ) | ninguna (software) | — |
+| 2026-12-05 | ESTE (sáb) | exploración-momento | pierwsze mieszkanie | pierwsze mieszkanie (PL) | ninguna (inmobiliarias y apps) | — |
+| 2026-12-05 | ESTE (sáb) | exploración-momento | první byt | první byt (CZ) | ninguna (inmobiliarias y ruido) | — |

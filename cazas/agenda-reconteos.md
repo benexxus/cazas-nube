@@ -49,3 +49,10 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-08 | pendiente | ProfessionalHub | 1326720760533367 | IT | 7 volumi + 5 bonus (laboratori natura, circo, cerchi di donne) | 0 / 50 visibles (12-02 y 12-03) | | EU 2026-12-05 |
 | 2026-12-08 | pendiente | Tecnica Visiva | 1417504704779124 | IT | +150 mappe (meccanica auto, industriale, diesel) | 0 / 50 visibles (61 est., 12-01 a 12-03) | | EU 2026-12-05 |
 | 2026-12-08 | pendiente | Eureka.labs Italia | 1282215861643565 | IT | biblioteca professionale del Reiki | 0 / 7 (12-03 y 12-04) | | EU 2026-12-05 |
+| 2026-12-08 | pendiente | Agenția Micilor Detectivi Kids | 1470850682767832 | RO | «20 de cazuri de detectivi de printat» | 17 / 44 (12-05, tarjeta; relanzamiento 12-03) | | ESTE 2026-12-05 |
+| 2026-12-08 | pendiente | Fenix Library | 1455853117614278 | HU | PLC-programozás · Drónvizsga · Villanyszerelő vizsga (SKUs nuevos) | 5 / 4 / 3 activos (12-04 y 12-05) | | ESTE 2026-12-05 |
+| 2026-12-08 | pendiente | Atlas Terapeutic Vizual | 1408033785736088 | RO | FizioHarta · 54 de teme | 0 / 11 (tanda 11-30 y 12-02) | | ESTE 2026-12-05 |
+| 2026-12-10 | pendiente | Anatomia na Macie | 1479234871939520 | PL | 120 asan z pokolorowanymi mięśniami | 0 / 10 (12-03) | | ESTE 2026-12-05 |
+| 2026-12-10 | pendiente | Plainsketch | 1484400344757373 | HU | «<tema> képekben + 2 ajándékkönyv» | 0 / 15 (12-03) | | ESTE 2026-12-05 |
+| 2026-12-10 | pendiente | Drawnfield | 1638671179331929 | HU | «<tema> képekben + 2 ajándékkönyv» | 0 / 15 (12-03) | | ESTE 2026-12-05 |
+| 2026-12-08 | pendiente | Daniela Mureșan | 1453362654519122 | RO | fichas «îngrijire acasă» · porteros · 66 libros | 0 / 12 (12-01 a 12-04) | | ESTE 2026-12-05 |
