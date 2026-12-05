@@ -995,3 +995,23 @@ nunca se reescribe.
 | 2026-12-05 | BR (sáb) | exploración-molde | modelos de carta cobrança | modelos de carta cobrança (BR) | ninguna (1 ad de consórcio) | hueco |
 | 2026-12-05 | BR (sáb) | exploración-momento | checklist mudança | checklist mudança (BR) | Juliana Lopes 0 / 30 [<7 d]; Manual Profissional 10 [<7 d] | — |
 | 2026-12-05 | BR (sáb) | exploración-momento | voltar a estudar adulto | voltar a estudar adulto (BR) | ninguna (cursos supletivos) | — |
+| 2026-12-05 | EU (sáb) | espejo | Van Ausbau Bauplan | Van Ausbau Bauplan (DE AT CH) | Martín Gutiérrez 0 activos [ALL, <7 d]; Jonas Berger 0 activos [ALL] | hueco |
+| 2026-12-05 | EU (sáb) | espejo | aménagement van plans | aménagement van plans (FR BE CH) | Simple Vans (kits 1.049 €) [no verificada] | — |
+| 2026-12-05 | EU (sáb) | espejo | camper autocostruzione | camper autocostruzione (IT CH) | ninguna (0 con ALL) | hueco |
+| 2026-12-05 | EU (sáb) | vecino | concorso carabinieri | concorso carabinieri (IT CH) | Concorsi Militari Academy 20 [no verificada] | — |
+| 2026-12-05 | EU (sáb) | vecino | concours gendarmerie | concours gendarmerie (FR BE CH) | ninguna (ruido) | — |
+| 2026-12-05 | EU (sáb) | vocabulario | 6 volumi bonus | 6 volumi bonus (IT CH) | ProfessionalHub 27 [<7 d]; Master Your Music CH 9 [cerca]; Lumen Akasha CH [recontar PC]; Eureka.labs 7 [<7 d] | 🆕 molde nuevo posible |
+| 2026-12-05 | EU (sáb) | operadores | Maths Prêtes | Maths Prêtes (FR BE CH) | EDT Labs 23 FR · 40 BE · 17 CH [ronda] | — |
+| 2026-12-05 | EU (sáb) | operadores | visuelle Landkarten | visuelle Landkarten (DE AT CH) | PhysioAtlas Visuell 0 activos [ya tarjeta] | — |
+| 2026-12-05 | EU (sáb) | exploración-fábrica | modèle fiche de paie | modèle fiche de paie (FR BE CH) | ninguna (apps de dramas) | — |
+| 2026-12-05 | EU (sáb) | exploración-fábrica | Fehlercodes Wärmepumpe | Fehlercodes Wärmepumpe (DE AT CH) | ninguna (software) | hueco |
+| 2026-12-05 | EU (sáb) | exploración-fábrica | modello preventivo lavori | modello preventivo lavori (IT CH) | Shop Plans 6 [ya visto] | — |
+| 2026-12-05 | EU (sáb) | exploración-fábrica | gestion de la colère | gestion de la colère (FR BE CH) | Amayette 4 [<4] | — |
+| 2026-12-05 | EU (sáb) | exploración-fábrica | Hühnerhaltung Anfänger | Hühnerhaltung Anfänger (DE AT CH) | ninguna | — |
+| 2026-12-05 | EU (sáb) | exploración-fábrica | planilha orçamento obra | planilha orçamento obra (PT) | ninguna (apps) | — |
+| 2026-12-05 | EU (sáb) | exploración-huella | excel template | excel template (NL BE) | Dragon Fire Method 21 NL · 22 BE [ya visto] | — |
+| 2026-12-05 | EU (sáb) | exploración-huella | e-book handleiding | e-book handleiding (NL BE) | The Ebook Library 1 [<4] | — |
+| 2026-12-05 | EU (sáb) | exploración-molde | listino prezzi barbiere | listino prezzi barbiere (IT CH) | ninguna (B2B) | — |
+| 2026-12-05 | EU (sáb) | exploración-molde | codici errore auto | codici errore auto (IT CH) | Diagnóstico Certo 8 [vigilancia]; Tecnica Visiva 0 / 50 [<7 d] | — |
+| 2026-12-05 | EU (sáb) | exploración-momento | Scheidung Checkliste | Scheidung Checkliste (DE AT CH) | ninguna | — |
+| 2026-12-05 | EU (sáb) | exploración-momento | rupture conventionnelle | rupture conventionnelle (FR BE CH) | FemBooks 4 [<4] | — |

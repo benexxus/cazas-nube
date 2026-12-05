@@ -107,3 +107,5 @@
 ## [2026-12-05] caza-auto | EN C operadores/agenda + embudo 20 keywords → 2 candidatos a bandeja
 
 ## [2026-12-05] caza-auto | BR A huella + embudo 20 keywords → 0 candidatos a bandeja
+
+## [2026-12-05] caza-auto | EU C agenda/operadores + embudo 20 keywords → 1 candidatos a bandeja

@@ -44,3 +44,8 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-08 | pendiente | NeuroKit Clínico BR | 964287390098744 | BR | 78 fichas de luto (search_terms `fichas de luto`) | 8 / 19 cerca | | BR 2026-12-05 |
 | 2026-12-08 | pendiente | Manual Profissional | 1484270718105015 | BR | Manual Visual do <profissão> R$ 67 (6 SKUs) | 0 / 53 (tandas 12-01 y 12-04) | | BR 2026-12-05 |
 | 2026-12-08 | pendiente | Equoterapia Planejado | 1376951812179115 | BR | 40 sessões de equoterapia prontas | 0 / 39 (12-01 a 12-03) | | BR 2026-12-05 |
+| 2026-12-08 | pendiente | Master Your Music Italia | 1370123942860734 | CH | Sistema completo: 6 volumi + 5 bonus (armónica) | 9 / 9 cerca | | EU 2026-12-05 |
+| 2026-12-08 | pendiente | Diagnóstico Certo | 1298250496706583 | IT | 120 schede codici guasto OBD2 (search_terms `codici guasto OBD2`) | 8 / 27 creación, 6 / 27 entrega vigilancia | | EU 2026-12-05 |
+| 2026-12-08 | pendiente | ProfessionalHub | 1326720760533367 | IT | 7 volumi + 5 bonus (laboratori natura, circo, cerchi di donne) | 0 / 50 visibles (12-02 y 12-03) | | EU 2026-12-05 |
+| 2026-12-08 | pendiente | Tecnica Visiva | 1417504704779124 | IT | +150 mappe (meccanica auto, industriale, diesel) | 0 / 50 visibles (61 est., 12-01 a 12-03) | | EU 2026-12-05 |
+| 2026-12-08 | pendiente | Eureka.labs Italia | 1282215861643565 | IT | biblioteca professionale del Reiki | 0 / 7 (12-03 y 12-04) | | EU 2026-12-05 |
