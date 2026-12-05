@@ -955,3 +955,23 @@ nunca se reescribe.
 | 2026-12-04 | EN (vie) | exploración-fábrica | cleaning business templates | cleaning business templates (US GB CA AU) | Ultimate Life OS (cleaning kit, ≥ 18 US) [pasa] | plantillas-nicho-us9/ultimate-life-os (tarjeta) |
 | 2026-12-04 | EN (vie) | exploración-fábrica | car maintenance log | car maintenance log (US GB CA AU) | ninguna (salud y ficción) | — |
 | 2026-12-04 | EN (vie) | exploración-fábrica | rv maintenance checklist | rv maintenance checklist (US GB CA AU) | ninguna (≤ 1; Ebooks Planet solo con ALL) | — |
+| 2026-12-05 | EN (sáb) | espejo | swim drills | swim drills (US GB CA AU) | ninguna (Tri Swim Coach posible zombi; Swim360, Effortless Swimming ≤ 4) | — |
+| 2026-12-05 | EN (sáb) | espejo | pilates anatomy | pilates anatomy (US GB CA AU) | Northpage (portafolio conocido, 🇬🇧 ~22, 🇨🇦 ~20); cursos de certificación | — |
+| 2026-12-05 | EN (sáb) | espejo | esthetician study guide | esthetician study guide (US GB CA AU) | Visual Skin Library 0 / 29 US (todo 12-03) [<4] | hueco abierto: esteticistas Northpage JP en inglés |
+| 2026-12-05 | EN (sáb) | vecino | pharmacy technician exam | pharmacy technician exam (US GB CA AU) | ninguna (Etsy y cursos; ≤ 3) | — |
+| 2026-12-05 | EN (sáb) | vecino | emt exam | emt exam (US GB CA AU) | EMT Med Note CA 6 / 18 [vigilancia]; Fenix Library US 11 (12-03) [<4] | señal |
+| 2026-12-05 | EN (sáb) | vocabulario | visual atlas bonuses | visual atlas bonuses (US GB CA AU) | Zentra Digital 30 / 46 [pasa] (vía dgdownload); Alma Consciente AU 3 / 15 [<4]; Bienestar Consciente 8 / 14 [cerca]; learndigital.shop AU 19 (ya en bandeja) | psicopatologia-visual (tarjeta) |
+| 2026-12-05 | EN (sáb) | operadores | impultienda visual | impultienda visual (US GB CA AU) | Maestrías Digitales US ≈ 76 [recontar PC]; Academia Visual Fotografía 0 / 8 [<4]; Learn Sewing [ignorada] | señal |
+| 2026-12-05 | EN (sáb) | operadores | dgdownload | dgdownload (US GB CA AU) | Labdigital, Digital books (operadores conocidos, sin título nuevo); Zentra vía vocabulario | — |
+| 2026-12-05 | EN (sáb) | exploración-fábrica | lawn care business plan | lawn care business plan (US GB CA AU) | ninguna (ficción y apps) | hueco |
+| 2026-12-05 | EN (sáb) | exploración-fábrica | notary signing agent | notary signing agent (US GB CA AU) | ninguna (cursos en video; Charles Huggins Playbooks 2 ads) | hueco de formato PDF |
+| 2026-12-05 | EN (sáb) | exploración-fábrica | truck dispatcher course | truck dispatcher course (US GB CA AU) | ninguna (cursos; ≤ 4 por página) | — |
+| 2026-12-05 | EN (sáb) | exploración-fábrica | boat maintenance log | boat maintenance log (US GB CA AU) | ninguna (≤ 3, ficción) | hueco |
+| 2026-12-05 | EN (sáb) | exploración-fábrica | homeschool curriculum | homeschool curriculum (US GB CA AU) | ninguna (kits físicos Roboford / Techbotics; editoriales; ≤ 6) | — |
+| 2026-12-05 | EN (sáb) | exploración-fábrica | grant writing templates | grant writing templates (US GB CA AU) | ninguna (DramaBox) | hueco |
+| 2026-12-05 | EN (sáb) | exploración-huella | printable charts | printable charts (US GB CA AU) | Revelation Unsealed 3D 20 / 47 US · 18 / 33 GB [pasa]; Music Solved y Jennifer Mitchell (conocidas) | religioso/estudio-visual-biblia-pdf (tarjeta) |
+| 2026-12-05 | EN (sáb) | exploración-huella | revision pack | revision pack (US GB CA AU) | ninguna (Luma Edu GB 2, Lockwire ≤ 3) | — |
+| 2026-12-05 | EN (sáb) | exploración-molde | drone license practice questions | drone license practice questions (US GB CA AU) | ninguna (cursos Part 107 en video; 0 activos GB CA AU) | hueco |
+| 2026-12-05 | EN (sáb) | exploración-molde | barber exam study guide | barber exam study guide (US GB CA AU) | ninguna (0 activos en los 4 países) | hueco |
+| 2026-12-05 | EN (sáb) | exploración-momento | retirement planning checklist | retirement planning checklist (US GB CA AU) | ninguna (asesores; American Ready es kit físico [gate: D]) | — |
+| 2026-12-05 | EN (sáb) | exploración-momento | adoption checklist | adoption checklist (US GB CA AU) | ninguna (1 ad de viaje) | hueco |

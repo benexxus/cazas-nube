@@ -32,3 +32,8 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-07 | pendiente | Functional Medicine Fast Track | 170413810225595 | CA US GB AU | «The $791 Gift You Buy Yourself» $27 | CA 11 · US 9 · GB 7 · AU 7, todo del 12-04 (0 sobrev.) | | EN 2026-12-04 |
 | 2026-12-07 | pendiente | Clear Guides | 1311440805395222 | AU | Food Safety Binder A$ 45 | 9 (12-01/03, 0 sobrev.) | | EN 2026-12-04 |
 | 2026-12-07 | pendiente | Creativo Digital | 1291119130753272 | US | SKUs nuevos 12-01/04 (firewood trailer, fridge sin electricidad, 36 toys, plasma cutter cart) | 50 visibles, 0 sobrev. | | EN 2026-12-04 |
+| 2026-12-08 | pendiente | Zentra Digital | 1105623172639006 | US | 210 Visual Psychopathology Study Sheets | 30 / 46 (tarjeta) | | EN 2026-12-05 |
+| 2026-12-08 | pendiente | Bienestar Consciente | 453014791222606 | US | 210 Visual Psychopathology Study Sheets | 8 / 14 cerca | | EN 2026-12-05 |
+| 2026-12-08 | pendiente | Visual Skin Library | 1405096586011507 | US | esthetician guides 120+ / 200 visual guides | 0 / 29 (todo 12-03) | | EN 2026-12-05 |
+| 2026-12-08 | pendiente | EMT Med Note | 1420343801158647 | CA | Your NREMT Study Companion | 6 / 18 vigilancia | | EN 2026-12-05 |
+| 2026-12-08 | pendiente | Spanish Made Visual | 1456443927546734 | US | 520 Visual Maps | 0 / 15 (relanzamiento 12-03) | | EN 2026-12-05 |
