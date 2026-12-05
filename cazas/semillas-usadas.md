@@ -1035,3 +1035,23 @@ nunca se reescribe.
 | 2026-12-05 | ESTE (sáb) | exploración-molde | šablony smluv | šablony smluv (CZ) | ninguna (software) | — |
 | 2026-12-05 | ESTE (sáb) | exploración-momento | pierwsze mieszkanie | pierwsze mieszkanie (PL) | ninguna (inmobiliarias y apps) | — |
 | 2026-12-05 | ESTE (sáb) | exploración-momento | první byt | první byt (CZ) | ninguna (inmobiliarias y ruido) | — |
+| 2026-12-05 | ASIA (sáb) | espejo | スペイン語 図解 | スペイン語 図解 (JP) | ninguna (0 anuncios, ALL también) | — |
+| 2026-12-05 | ASIA (sáb) | espejo | 瑜伽 解剖 圖解 | 瑜伽 解剖 圖解 (TW) | ninguna (1 estudio con LINE) | — |
+| 2026-12-05 | ASIA (sáb) | espejo | 간호 마인드맵 | 간호 마인드맵 (KR) | ninguna (0 activos, ALL 0) | — |
+| 2026-12-05 | ASIA (sáb) | vecino | リハビリ 図解 | リハビリ 図解 (JP) | Crearis Digital [vigilancia 4/4] · 運動と医学の出版社 [gate: LINE] | — |
+| 2026-12-05 | ASIA (sáb) | vecino | 物理治療 圖解 | 物理治療 圖解 (TW) | Materiales En descarga [<4] · 啥c物理治療師/Hahow [gate: D curso] | — |
+| 2026-12-05 | ASIA (sáb) | vocabulario | 図解 大全 | 図解 大全 (JP) | Saber Simple [<4] · LumenAkasha [<4] | — |
+| 2026-12-05 | ASIA (sáb) | operadores | impultienda 大全 | impultienda 大全 (JP) | Northpage [SKUs nuevos, señal] · Casa Crea [<4] | — |
+| 2026-12-05 | ASIA (sáb) | operadores | impultienda 아틀라스 | impultienda 아틀라스 (KR) | 비주얼 심리치료 아틀라스 [pasa ≥18/49 · embudo no verificado] · Bookbay Digital [vigilancia 5/15] · Aurelia Press [<4] · Salud Didáctica [<4] | — |
+| 2026-12-05 | ASIA (sáb) | exploración-fábrica | 家庭菜園 栽培カレンダー | 家庭菜園 栽培カレンダー (JP) | ninguna (0 anuncios) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-fábrica | 営業 トーク スクリプト | 営業 トーク スクリプト (JP) | ninguna (servicios, SaaS, LINE) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-fábrica | 客訴 處理 SOP | 客訴 處理 SOP (TW) | ninguna (SaaS) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-fábrica | 고객 응대 매뉴얼 | 고객 응대 매뉴얼 (KR) | ninguna (academias, franquicias) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-huella | 早見表 | 早見表 (JP) | ソフトテニス [<4: 0/18] · Photo Cheat Cards [<4: 0/14] · Yoga Anatomy for Teachers KR [<4: 0/16] · Digital Home [<4] · CBT Session Worksheets [<4] | — |
+| 2026-12-05 | ASIA (sáb) | exploración-huella | 핵심정리 | 핵심정리 (KR) | ninguna (1 ad por página; enfermería 1) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-molde | 面接 例文集 | 面接 例文集 (JP) | ninguna (lead magnet gratis) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-molde | 履歷 範本 | 履歷 範本 (TW) | ninguna (ruido) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-momento | 引っ越し チェックリスト | 引っ越し チェックリスト (JP) | ninguna (SaaS y servicios) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-momento | 이사 체크리스트 | 이사 체크리스트 (KR) | ninguna (apps y comparadores) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-🟣 | 早療 教材 | 早療 教材 (TW) | ninguna (<4; páginas personales sin entregable) | — |
+| 2026-12-05 | ASIA (sáb) | exploración-🟣 | 특수교육 자료 | 특수교육 자료 (KR) | ninguna (1 ad) | — |

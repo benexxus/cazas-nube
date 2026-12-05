@@ -56,3 +56,11 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-10 | pendiente | Plainsketch | 1484400344757373 | HU | «<tema> képekben + 2 ajándékkönyv» | 0 / 15 (12-03) | | ESTE 2026-12-05 |
 | 2026-12-10 | pendiente | Drawnfield | 1638671179331929 | HU | «<tema> képekben + 2 ajándékkönyv» | 0 / 15 (12-03) | | ESTE 2026-12-05 |
 | 2026-12-08 | pendiente | Daniela Mureșan | 1453362654519122 | RO | fichas «îngrijire acasă» · porteros · 66 libros | 0 / 12 (12-01 a 12-04) | | ESTE 2026-12-05 |
+| 2026-12-08 | pendiente | Crearis Digital | 1111358908733137 | JP | «スマホ修理 図解» 4 / 4 · «第二種電気工事士 図解» 4 / 4 | 4 / 4 (12-05) | | ASIA 2026-12-05 |
+| 2026-12-08 | pendiente | Bookbay Digital | 1339613552570777 | KR | «스팀은 모공을 열지 않아요» (estética) | 5 / 15 (12-05) | | ASIA 2026-12-05 |
+| 2026-12-08 | pendiente | Northpage | 109412195383990 | JP | SKUs nuevos «服のリファレンス600点» · «研修では教わりません» · «63の活動» 🟣 | 3 / 7 / 15 ads (12-05) | | ASIA 2026-12-05 |
+| 2026-12-08 | pendiente | 비주얼 심리치료 아틀라스 | 721537661198166 | KR | «시각 은유 32장» · «12가지 치료 접근법» (pasa; recontar con landing) | ≥ 18 / 49 (12-05) | | ASIA 2026-12-05 |
+| 2026-12-08 | pendiente | ソフトテニス | 1485127541353645 | JP | «明日の練習メニューが5分で決まる図解300本» | 0 / 18 (12-05) | | ASIA 2026-12-05 |
+| 2026-12-08 | pendiente | Photo Cheat Cards | 1503854822806119 | JP | 全5巻＋5つの特典 (DIY van / electricidad) | 0 / 14 (12-05) | | ASIA 2026-12-05 |
+| 2026-12-08 | pendiente | Yoga Anatomy for Teachers KR | 1501238016395394 | JP | láminas médicas «1テーマ1枚» | 0 / 16 (12-05) | | ASIA 2026-12-05 |
+| 2026-12-08 | pendiente | Materiales En descarga | 1043983645456593 | TW | «下背痛評估，一頁整理好» / 國考 物理治療 圖解 | 0 / 6 (12-05) | | ASIA 2026-12-05 |

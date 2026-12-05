@@ -29,6 +29,7 @@ Lo que la API no puede cerrar: tope de 50 tras 3 cortes con piso < 10, alerta de
 Firecrawl no abrió. **El re-conteo de la PC hace solo esta lista y las tarjetas nuevas** (script
 `reconteo-auto.js` de la skill `cazar`), no el día entero.
 <!-- RECONTAR: cada sesión agrega acá una línea por página: fecha · sesión · página · page_id · países · motivo · search_terms usados · links por país -->
+- 2026-12-05 · ASIA · 비주얼 심리치료 아틀라스 · `721537661198166` · 🇰🇷 · gate sin cerrar: Firecrawl sin créditos (snapshot y landing sin abrir); ≥ 18 / 49 · sin `search_terms` (49 < 50) · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=KR&view_all_page_id=721537661198166
 - 2026-12-05 · ESTE · Agenția Micilor Detectivi Kids «20 de cazuri de detectivi de printat» · `1470850682767832` · 🇷🇴 · gate sin cerrar: Firecrawl sin créditos (landing y snapshot sin abrir); 17 / 44 · ⚠️ posible relanzamiento (15 ads nuevos 12-03) · `search_terms` no hizo falta (44 < 50) · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=1470850682767832&search_type=page&media_type=all
 - 2026-12-05 · EU · Lumen Akasha (`lumenakasha.com`, landings sin abrir) · `476060365588167` · 🇨🇭 · gate sin cerrar: Firecrawl sin créditos; ≥ 39 / 50 visibles (54 est.) en 3 ofertas · `search_terms` «Akasha» (sin corte útil), probar «Dynamiken» «dynamiques» «dinamiche» · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CH&view_all_page_id=476060365588167
 - 2026-12-05 · EU · Salud Didáctica «7 volumi + 5 bonus» (manuales clínicos IT) · `1060368773817749` · 🇮🇹 · 50 visibles de 201 est., todos creados 12-02 a 12-04 (< 7 d); los viejos quedan ocultos; landing sin abrir · `search_terms` «PDRN» (9 activos, todos 12-02) · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1060368773817749
@@ -1235,6 +1236,25 @@ ESTE 2026-11-21 (A huella): nada que pase la vara; se barrió `PDF do druku`/`ka
 ---
 
 <!-- TARJETAS-ASIA: la sesión ASIA inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 비주얼 심리치료 아틀라스 «Visual Psychotherapy Atlas» — 비주얼 심리치료 아틀라스 🇰🇷 KR · `profesiones/material-clinico-psicologos` (molde atlas visual para psicólogos) · 2026-12-05 · sesión ASIA
+- **Qué es:** PDF de material de trabajo para terapeutas y consejeros: «상담에 바로 쓰는 시각 은유 32장» y «12가지 치료 접근법을 한곳에», una idea por lámina («… 를 한 장으로»: 가면 증후군, 분노, 삶의 전환기, 반추, 경계와 의사소통). Precio: no verificado. El buscador `impultienda 아틀라스` lo trajo, así que el checkout sería de Impultienda (probable, sin confirmar).
+- **Por qué es ganador:** pasa · **≥ 18 sobrevivientes / 49 activos en 🇰🇷** (API, entre 7 y 16 días; ads creados del 19-nov al 03-dic; 78 estimados por la API, 49 devueltos, por debajo del tope de 50 → manda la API) · 3+ fechas de creación, último ad nuevo de hace 2 d (operador vivo) · duplicación: el mismo creativo ≈ 11 y ≈ 14 veces en los dos títulos principales · página sin cara de persona. Es el mismo molde que Northpage «심리상담 비주얼 아틀라스» (🇰🇷 20 / 22 el 12-01, hoy 2 activos) y que `Visueller Therapie-Atlas` 🇩🇪: ese hueco se está llenando por otro operador.
+- **Qué hacer:** modelar tal cual (atlas visual de psicoterapia en coreano) · destino 🇰🇷 (ya vende ahí) y llevarlo a 🇺🇸 🇬🇧 donde el molde psico-visual ya pasó (Zentra PsychAtlas) · ángulo: «una lámina por situación de consulta».
+- **Ads Library:** 🇰🇷 https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=KR&view_all_page_id=721537661198166
+- **Landing:** no abierta (Firecrawl sin créditos). Evidencia: API; snapshot y embudo no verificados desde la nube: verificar en la PC antes de decidir (marca personal, WhatsApp/KakaoTalk, checkout, precio). Sin corte por oferta (49 < 50): una sola oferta principal (+ cartas de metáforas).
+- Score 1/4 provisional (③ duplicación; ② volumen < 50; ① longevidad < 45 d; ④ sin medir) · Decisión: —
+
+**Señales del día ASIA (2026-12-05)**
+- 🟡 Crearis Digital 🇯🇵 (`1111358908733137`, «図解テキスト», portafolio de oficios, 44 activos): «図解でわかるスマホ修理» 4 / 4 (12 d) y «第二種電気工事士 図解テキスト» 4 / 4 (≈ 13 d) = **vigilancia**; el resto (家電修理, 水回り, 太陽光, 宅建, マンション管理, 医療事務, 建築大工) tiene menos de 7 d. Re-conteo 2026-12-08. Embudo no verificado.
+- 🟡 Bookbay Digital 🇰🇷 (`1339613552570777`): libro de estética/piel «스팀은 모공을 열지 않아요» 5 / 15 (13 d) = **vigilancia**; el resto (clipper, barbería) < 7 d. Re-conteo 2026-12-08.
+- 🔵 Northpage 🇯🇵 (ronda de operadores, 245 activos, 50 visibles todos < 7 d): **SKUs nuevos** «服のリファレンス600点以上を、ひとつに» (3 ads, 12-03), «これは、研修では教わりません» (≈ 7 ads, 12-02/03) y «療育・特別支援の現場ですぐ使える63の活動» 🟣 (≈ 15 ads desde 11-29, 6 d). Las ofertas conocidas quedan fuera de la ventana de 50: no se re-cuentan acá. 🇰🇷 atlas psicología bajó a 2 activos. Re-conteo de los tres nuevos 2026-12-08.
+- Red nueva de plantillas de lámina en 🇯🇵 (todas creadas 12-01 a 12-04, 0 sobrevivientes, re-conteo 12-08): ソフトテニス «図解300本» 0 / 18 (el más viejo 5,4 d; 9 ads cumplen 7 d el 12-07), Photo Cheat Cards (electricista/DIY van) 0 / 14, Yoga Anatomy for Teachers KR (láminas médicas, nombre en inglés, copy en japonés) 0 / 16, Digital Home (肌図解ガイド150 estética 1 / 5, 12 d), CBT Session Worksheets 0 / 6, Saber Simple (coaching) 0 / 2. Mismo molde «1 tema, 1 lámina» de los ganadores de otros mercados, ya llegando a 🇯🇵.
+- 🇹🇼 Materiales En descarga (`1043983645456593`): «下背痛評估，一頁整理好» / 國考 物理治療 圖解 0 / 6 (4-5 d), primer SKU de molde visual fisioterapia en 🇹🇼; re-conteo 2026-12-08. 啥c物理治療師 / Hahow (25 ads, «12/8 正式啟售») es curso grabado → Filtro D.
+- Aurelia Press 🇰🇷 (láminas de taller mecánico «가공 그림 자료 320장») 0 / 5 (2 d); Salud Didáctica 🇰🇷 (manual de medicina tradicional, 7 + 5 tomos) 3 ads de 1 d.
+- hueco: `スペイン語 図解` 0 anuncios en 🇯🇵 (con ALL también) · `家庭菜園 栽培カレンダー` 0 en 🇯🇵 · `간호 마인드맵` 0 en 🇰🇷 (cero activo y ALL) · `履歷 範本` solo ruido en 🇹🇼 · `特別支援 / 特수교육 자료` 🇰🇷 1 ad: 🟣 sin oferta todavía.
+- `[gate: LINE]` sin tarjeta ni señal: 運動と医学の出版社 (LINE友だち追加), セールスライン.
+
 
 ## Revisiones
 
