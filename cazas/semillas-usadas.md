@@ -1055,3 +1055,23 @@ nunca se reescribe.
 | 2026-12-05 | ASIA (sáb) | exploración-momento | 이사 체크리스트 | 이사 체크리스트 (KR) | ninguna (apps y comparadores) | — |
 | 2026-12-05 | ASIA (sáb) | exploración-🟣 | 早療 教材 | 早療 教材 (TW) | ninguna (<4; páginas personales sin entregable) | — |
 | 2026-12-05 | ASIA (sáb) | exploración-🟣 | 특수교육 자료 | 특수교육 자료 (KR) | ninguna (1 ad) | — |
+| 2026-12-05 | ES (sáb) | espejo | mapas mentales francés | mapas mentales francés (CO MX ES CL PE) | Mapas de Fluidez 20 [pasa] · Mapas Mentales `1495398486984277` 14 [<7 d] · Elaris [portafolio] · BoxDigitalok 3 [<4] | tarjeta |
+| 2026-12-05 | ES (sáb) | espejo | mapas mentales alemán | mapas mentales alemán (CO MX ES CL PE) | OctoMaps 9 / 11 [cerca] · Mapas de Fluidez [pasa] · Elaris [portafolio] | señal |
+| 2026-12-05 | ES (sáb) | espejo | mapas mentales italiano | mapas mentales italiano (CO MX ES CL PE) | Italiano de un Vistazo 25 / 28 ES [pasa] · Alice Gomez ≥ 18 PE [pasa] · Italiano Claro [<7 d] · To Be Simple [<7 d] | 2 tarjetas |
+| 2026-12-05 | ES (sáb) | vecino | cuaderno contable | cuaderno contable (CO MX ES CL PE) | Contabilidad Fácil Colombia [gate: WhatsApp] · Academia Contable [vista] · Vip Resources 0 / 7 [<4] | — |
+| 2026-12-05 | ES (sáb) | vecino | kit contable | kit contable (CO MX ES CL PE) | Recursos Digitales ≈ 38 / 48 CO [pasa; Filtro A por verificar] · Ebookify [ya tarjeta] · Dragon Fire Method [<4] | señal |
+| 2026-12-05 | ES (sáb) | vocabulario | mapas visuales | mapas visuales (CO MX ES CL PE) | 40+ páginas, casi todas < 7 d (12-04) · Forensemente, Mapas de Sesión, Psicología en Mapas [no verificadas] | — |
+| 2026-12-05 | ES (sáb) | operadores | impultienda mapas | impultienda mapas (CO MX ES CL PE) | To Be Simple [<7 d] · Sienna Morel 15 / 27 [pasa, ya tarjeta] · NR Digital Lab [no verificada] | señal |
+| 2026-12-05 | ES (sáb) | operadores | quicklyguide fichas | quicklyguide fichas (CO MX ES CL PE) | ninguna (cero con ALL) | hueco |
+| 2026-12-05 | ES (sáb) | exploración-fábrica | bitácora de mantenimiento | bitácora de mantenimiento (CO MX ES CL PE) | Aprende con Guias Profesionales [gate: WhatsApp, AprendIA] | — |
+| 2026-12-05 | ES (sáb) | exploración-fábrica | cría de conejos | cría de conejos (CO MX ES CL PE) | ninguna (pelis gratis y tiendas) | hueco |
+| 2026-12-05 | ES (sáb) | exploración-fábrica | disciplina positiva | disciplina positiva (CO MX ES CL PE) | Yo se cuidarme 30 [<7 d] · Hábitos sociales 18 [<7 d] | — |
+| 2026-12-05 | ES (sáb) | exploración-fábrica | negocio de limpieza | negocio de limpieza (CO MX ES CL PE) | Mis Finanzas Pro 1 [<4] · Aprende con Guias Profesionales [gate: WhatsApp] | — |
+| 2026-12-05 | ES (sáb) | exploración-fábrica | abrir cafetería | abrir cafetería (CO MX ES CL PE) | ninguna con infoproducto | hueco |
+| 2026-12-05 | ES (sáb) | exploración-fábrica | llamadas en frío | llamadas en frío (CO MX ES CL PE) | Instituto Growth 2 [<4] | hueco |
+| 2026-12-05 | ES (sáb) | exploración-huella | $199 MXN | $199 MXN (CO MX ES CL PE) | EduMática 0 / 15 [<4; posible local] · Vida Práctica 1 / 3 [<4] | señal |
+| 2026-12-05 | ES (sáb) | exploración-huella | S/ 29.90 | S/ 29.90 (CO MX ES CL PE) | ninguna (apps de novelas) | hueco |
+| 2026-12-05 | ES (sáb) | exploración-molde | microblading | microblading (CO MX ES CL PE) | Mrs.Brows 1 [<4] | — |
+| 2026-12-05 | ES (sáb) | exploración-molde | extensiones de pestañas | extensiones de pestañas (CO MX ES CL PE) | Universo Digital CL 4 [<7 d] | — |
+| 2026-12-05 | ES (sáb) | exploración-momento | primer departamento | primer departamento (CO MX ES CL PE) | ninguna (inmobiliarias) | hueco |
+| 2026-12-05 | ES (sáb) | exploración-momento | cambio de carrera | cambio de carrera (CO MX ES CL PE) | Prepa Docente México 1 [<4] | hueco |

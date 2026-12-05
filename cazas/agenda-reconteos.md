@@ -64,3 +64,9 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-08 | pendiente | Photo Cheat Cards | 1503854822806119 | JP | 全5巻＋5つの特典 (DIY van / electricidad) | 0 / 14 (12-05) | | ASIA 2026-12-05 |
 | 2026-12-08 | pendiente | Yoga Anatomy for Teachers KR | 1501238016395394 | JP | láminas médicas «1テーマ1枚» | 0 / 16 (12-05) | | ASIA 2026-12-05 |
 | 2026-12-08 | pendiente | Materiales En descarga | 1043983645456593 | TW | «下背痛評估，一頁整理好» / 國考 物理治療 圖解 | 0 / 6 (12-05) | | ASIA 2026-12-05 |
+| 2026-12-08 | pendiente | OctoMaps | 1156329057570447 | CO | Aprende alemán con 300 mapas mentales | 9 / 11 | — | ES 2026-12-05 |
+| 2026-12-08 | pendiente | Recursos Digitales | 1233128043210260 | CO | Propuesta lista para Contadoras (bloomdigital.shop) | ≈ 38 / 48 (Filtro A por verificar) | — | ES 2026-12-05 |
+| 2026-12-08 | pendiente | EduMática | 1241197575751571 | MX | Contabilidad 1° (search_terms «Contabilidad») | 0 / 15 | — | ES 2026-12-05 |
+| 2026-12-08 | pendiente | Bienestar Emocional | 1068310459696756 | CO | Kit Terapéutico para Adolescentes | 0 / 48 (relanzamiento 12-01 a 12-04) | — | ES 2026-12-05 |
+| 2026-12-08 | pendiente | Italiano Claro | 1397676840105366 | CO | 597 mapas mentales con audio | 0 / 7 (todos 12-03) | — | ES 2026-12-05 |
+| 2026-12-08 | pendiente | To Be Simple | 1430852573443272 | CO | 600 mapas A1–C2 | 0 / 10 (todos 12-03) | — | ES 2026-12-05 |

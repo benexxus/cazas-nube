@@ -113,3 +113,4 @@
 ## [2026-12-05] caza-auto | ESTE A huella + embudo 20 keywords → 1 candidatos a bandeja
 
 ## [2026-12-05] caza-auto | ASIA A huella + embudo 20 keywords → 1 candidatos a bandeja
+## [2026-12-05] caza-auto | ES B contabilidad-cuadernos + embudo 20 keywords → 3 candidatos a bandeja
