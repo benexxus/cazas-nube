@@ -37,3 +37,10 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-08 | pendiente | Visual Skin Library | 1405096586011507 | US | esthetician guides 120+ / 200 visual guides | 0 / 29 (todo 12-03) | | EN 2026-12-05 |
 | 2026-12-08 | pendiente | EMT Med Note | 1420343801158647 | CA | Your NREMT Study Companion | 6 / 18 vigilancia | | EN 2026-12-05 |
 | 2026-12-08 | pendiente | Spanish Made Visual | 1456443927546734 | US | 520 Visual Maps | 0 / 15 (relanzamiento 12-03) | | EN 2026-12-05 |
+| 2026-12-08 | pendiente | DeAma Café | 1053049167901893 | BR | E-book Nutrição do Cafeeiro (Kiwify R$ 39,90) | 10 / 10 (una tanda del 11-25) | | BR 2026-12-05 |
+| 2026-12-08 | pendiente | Carlos Santos | 268341876371967 | BR | Fisioterapia Mais Fácil de Estudar / +400 Cards | 7 / 8 cerca | | BR 2026-12-05 |
+| 2026-12-08 | pendiente | Dominando Cinesiologia | 1380526055135719 | BR | Domine a Anatomia | 6 / 6 vigilancia | | BR 2026-12-05 |
+| 2026-12-08 | pendiente | Notion Estudos | 128822573650748 | BR | Caderno Estética e Cosmetologia (search_terms `Estética Cosmetologia`) | 10 / 10 | | BR 2026-12-05 |
+| 2026-12-08 | pendiente | NeuroKit Clínico BR | 964287390098744 | BR | 78 fichas de luto (search_terms `fichas de luto`) | 8 / 19 cerca | | BR 2026-12-05 |
+| 2026-12-08 | pendiente | Manual Profissional | 1484270718105015 | BR | Manual Visual do <profissão> R$ 67 (6 SKUs) | 0 / 53 (tandas 12-01 y 12-04) | | BR 2026-12-05 |
+| 2026-12-08 | pendiente | Equoterapia Planejado | 1376951812179115 | BR | 40 sessões de equoterapia prontas | 0 / 39 (12-01 a 12-03) | | BR 2026-12-05 |

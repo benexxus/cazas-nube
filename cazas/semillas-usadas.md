@@ -975,3 +975,23 @@ nunca se reescribe.
 | 2026-12-05 | EN (sáb) | exploración-molde | barber exam study guide | barber exam study guide (US GB CA AU) | ninguna (0 activos en los 4 países) | hueco |
 | 2026-12-05 | EN (sáb) | exploración-momento | retirement planning checklist | retirement planning checklist (US GB CA AU) | ninguna (asesores; American Ready es kit físico [gate: D]) | — |
 | 2026-12-05 | EN (sáb) | exploración-momento | adoption checklist | adoption checklist (US GB CA AU) | ninguna (1 ad de viaje) | hueco |
+| 2026-12-05 | BR (sáb) | espejo | espanhol ilustrado | espanhol ilustrado (BR) | ninguna (Mapas de Espanhol 3 [<4]) | hueco |
+| 2026-12-05 | BR (sáb) | espejo | projetos de fazenda | projetos de fazenda (BR) | ninguna (Agrodigital Cerrado 12 [pre-proyectos gratis, servicio]) | — |
+| 2026-12-05 | BR (sáb) | espejo | braço do violão | braço do violão (BR) | ninguna (Violão à Vista 6 [<4 sobrev.]) | — |
+| 2026-12-05 | BR (sáb) | vecino | mapas mentais fisioterapia | mapas mentais fisioterapia (BR) | Carlos Santos 7 / 8 [cerca]; Dominando Cinesiologia 6 / 6 [vigilancia]; Fisio Ativa 5 / 5 [zombi]; Personal lu 6 / 6 [zombi] | saude/fisioterapia-mapas-estudo |
+| 2026-12-05 | BR (sáb) | vecino | atlas odontologia | atlas odontologia (BR) | Camila Ferreira 13 / 13 [zombi]; Reh juninho 2.0 3 [<4] | — |
+| 2026-12-05 | BR (sáb) | vocabulario | 6 volumes bônus | 6 volumes bônus (BR) | Equoterapia Planejado 0 / 39 [<7 d]; Clube Xadrez Pronto 9 [<7 d]; Daniel Brooks 10 [<7 d] | — |
+| 2026-12-05 | BR (sáb) | operadores | caderno de nutrição | caderno de nutrição (BR) | Notion Estudos [Estética 10 / 10, SKU nuevo]; DeAma Café 10 / 10 [zombi: 1 tanda] | — |
+| 2026-12-05 | BR (sáb) | operadores | kit tcc | kit tcc (BR) | NeuroKit Clínico [luto 8 / 19 cerca]; Isabella Rocha 8 [<7 d]; Consultorio Pro App 7 [<7 d] | — |
+| 2026-12-05 | BR (sáb) | exploración-fábrica | apostila de refrigeração | apostila de refrigeração (BR) | ninguna (escuelas; Guedes Serviços 8 [gate: WhatsApp, ya visto]) | — |
+| 2026-12-05 | BR (sáb) | exploración-fábrica | planilha controle financeiro | planilha controle financeiro (BR) | ninguna (software; dramas) | — |
+| 2026-12-05 | BR (sáb) | exploración-fábrica | modelos de procuração | modelos de procuração (BR) | ninguna (abogados; Kit Passageiro Aéreo 2 [<4]) | — |
+| 2026-12-05 | BR (sáb) | exploración-fábrica | adestramento de cães | adestramento de cães (BR) | ninguna (adestradores locales, WhatsApp) | — |
+| 2026-12-05 | BR (sáb) | exploración-fábrica | instalador solar | instalador solar (BR) | ninguna (Fernanda Melo Barbosa 0 / 5 [<4]) | — |
+| 2026-12-05 | BR (sáb) | exploración-fábrica | manual do síndico | manual do síndico (BR) | Manual Profissional 0 / 53 [<7 d]; RPM Síndico 3 [<4] | oficios/manual-visual-profesion |
+| 2026-12-05 | BR (sáb) | exploración-huella | guia prático | guia prático (BR) | ninguna (Udemia.IA 8 [curso IA]; Guia Digital Prático 5 [<7 d]) | — |
+| 2026-12-05 | BR (sáb) | exploración-huella | planilha pronta | planilha pronta (BR) | ninguna (Ano Organizado 1, Finanças do dia a dia 1) | — |
+| 2026-12-05 | BR (sáb) | exploración-molde | códigos de erro lavadora | códigos de erro lavadora (BR) | ninguna (1 ad por página) | — |
+| 2026-12-05 | BR (sáb) | exploración-molde | modelos de carta cobrança | modelos de carta cobrança (BR) | ninguna (1 ad de consórcio) | hueco |
+| 2026-12-05 | BR (sáb) | exploración-momento | checklist mudança | checklist mudança (BR) | Juliana Lopes 0 / 30 [<7 d]; Manual Profissional 10 [<7 d] | — |
+| 2026-12-05 | BR (sáb) | exploración-momento | voltar a estudar adulto | voltar a estudar adulto (BR) | ninguna (cursos supletivos) | — |
