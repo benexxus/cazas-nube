@@ -119,3 +119,4 @@
 ## [2026-12-06] caza-auto | ES lint + embudo 20 keywords → 0 candidatos a bandeja
 ## [2026-12-06] caza-auto | EU lint + embudo 20 keywords → 1 candidato a bandeja
 ## [2026-12-06] caza-auto | ESTE lint + embudo 20 keywords → 1 candidato a bandeja
+## [2026-12-06] caza-auto | ASIA lint parcial → 0 candidatos a bandeja (subagentes de barrido sin respuesta; solo ronda de operadores)
