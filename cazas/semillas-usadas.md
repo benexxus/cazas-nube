@@ -1115,3 +1115,23 @@ nunca se reescribe.
 | 2026-12-06 | BR (dom) | exploración-molde | modelos de carta cobrança | modelos de carta cobrança (BR) | ninguna (consórcios) | — |
 | 2026-12-06 | BR (dom) | exploración-momento | kit primeiro bebê | kit primeiro bebê (BR) | Antes do Bebê 0 / 10 [<4]; Preparar Pai e Mãe 4 | — |
 | 2026-12-06 | BR (dom) | exploración-momento | kit aposentadoria | kit aposentadoria (BR) | ninguna (manualidades y derecho previsional, 1 ad) | — |
+| 2026-12-06 | ES (dom) | espejo | planos camper | planos camper (CO MX ES CL PE) | Meu MotorHome 3 / 3 [<4] | — |
+| 2026-12-06 | ES (dom) | espejo | planos ahumador | planos ahumador (CO MX ES CL PE) | ninguna (Hornos y Cocinas de Leña 3 / 3 [<4]) | — |
+| 2026-12-06 | ES (dom) | espejo | planos gallinero | planos gallinero (CO MX ES CL PE) | Uwe 0 / 29 [<4] | — |
+| 2026-12-06 | ES (dom) | vecino | examen UNAM | examen UNAM (CO MX ES CL PE) | El profe Damián 0 / 41 [gate: curso] | — |
+| 2026-12-06 | ES (dom) | vecino | oposiciones auxiliar administrativo | oposiciones auxiliar administrativo (CO MX ES CL PE) | ninguna (academias; cero activo CO MX CL PE) | — |
+| 2026-12-06 | ES (dom) | vocabulario | 6 bonos incluidos | 6 bonos incluidos (CO MX ES CL PE) | To Be Simple 0 / 36 [<4]; Sofía Ramírez 0 / 67 [<4] | — |
+| 2026-12-06 | ES (dom) | operadores | modernkits | modernkits (CO MX ES CL PE) | Seerah World 3D 0 / 8 [<4]; Revelation Unsealed 3D (ronda EN) | — |
+| 2026-12-06 | ES (dom) | operadores | fluentmaps | fluentmaps (CO MX ES CL PE) | ninguna (0 activos fuera de US) | — |
+| 2026-12-06 | ES (dom) | exploración-huella | garantía de 7 días | garantía de 7 días (CO MX ES CL PE) | ninguna con 4+ de 7 d [<4] | — |
+| 2026-12-06 | ES (dom) | exploración-huella | llega a tu email | llega a tu email (CO MX ES CL PE) | ninguna | — |
+| 2026-12-06 | ES (dom) | exploración-molde | códigos error refrigerador | códigos error refrigerador (CO MX ES CL PE) | Tereza Paixão 0 / 5 [<4] | — |
+| 2026-12-06 | ES (dom) | exploración-molde | plan 12 semanas | plan 12 semanas (CO MX ES CL PE) | ninguna con 4+ de 7 d | — |
+| 2026-12-06 | ES (dom) | exploración-momento | kit divorcio | kit divorcio (CO MX ES CL PE) | ninguna (Libros sin límites 2 ads) | — |
+| 2026-12-06 | ES (dom) | exploración-momento | kit mudanza | kit mudanza (CO MX ES CL PE) | ninguna (físico; PE cero activo) | — |
+| 2026-12-06 | ES (dom) | exploración-huella | vender en Mercado Libre | vender en Mercado Libre (CO MX ES CL PE) | ninguna (cursos con cara) | — |
+| 2026-12-06 | ES (dom) | exploración-huella | abrir escuela infantil | abrir escuela infantil (CO MX ES CL PE) | ninguna (ficción y apps) | — |
+| 2026-12-06 | ES (dom) | exploración-huella | montar cafetería | montar cafetería (CO MX ES CL PE) | ninguna (ficción) | — |
+| 2026-12-06 | ES (dom) | exploración-huella | negocio food truck | negocio food truck (CO MX ES CL PE) | ninguna (fabricantes) | — |
+| 2026-12-06 | ES (dom) | exploración-huella | crianza de codornices | crianza de codornices (CO MX ES CL PE) | ninguna (venta de aves) | — |
+| 2026-12-06 | ES (dom) | exploración-huella | curso uñas acrílicas | curso uñas acrílicas (CO MX ES CL PE) | ninguna (academias; Yuslaidy de Ruano curso online 7-8 ads 12-01) | — |

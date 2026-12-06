@@ -80,3 +80,7 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-09 | pendiente | Online Packages | 1555088221011077 | US | CDL / EMT / EPA 608 Visual Guide y ≈ 9 SKUs más | 0 / 36 (12-02 a 12-05) | — | EN 2026-12-06 |
 | 2026-12-09 | pendiente | ProfessionalHub | 1326720760533367 | GB CA AU | 84 circles · one page each | GB 0 / 9 · CA 0 / 8 (12-05) | — | EN 2026-12-06 |
 | 2026-12-09 | pendiente | Mundo das Lembrancinhas Criativas | 1046060531921779 | BR | 100 Mapas Mentais de Odontologia por R$ 10 (`search_terms` «Mapas Mentais de Odontologia») | 7 / 7 (una sola fecha, 11-22) | — | BR 2026-12-06 |
+| 2026-12-09 | pendiente | To Be Simple | 1430852573443272 | MX | 600 mapas A1–C2 (`search_terms` «600 mapas») | 0 / 36 (12-01 a 12-05) | — | ES 2026-12-06 |
+| 2026-12-09 | pendiente | Bienestar Emocional | 1068310459696756 | CO | Kit para Adolescentes / Kit +200 recursos | 0 / 47 (12-01 a 12-04) | — | ES 2026-12-06 |
+| 2026-12-09 | pendiente | Seerah World 3D | 1404046462790422 | CO | Walk Through the Seerah in 3D | 0 / 8 (11-29) | — | ES 2026-12-06 |
+| 2026-12-10 | pendiente | Fichas Foto Pro | 1393955837139841 | CO | astrofotografía (Vía Láctea / Luna) | 0 / 11 (12-03) | — | ES 2026-12-06 |

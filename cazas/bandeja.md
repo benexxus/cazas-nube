@@ -672,6 +672,19 @@ BR 2026-11-20 (C operadores): nada que pase la vara; se barrió Packs & Moldes P
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-06: nada que pase la vara; se barrió planos camper / ahumador / gallinero, examen UNAM, oposiciones auxiliar administrativo, 6 bonos incluidos, modernkits, fluentmaps, vender en Mercado Libre, abrir escuela infantil, montar cafetería, negocio food truck, crianza de codornices, curso uñas acrílicas, garantía de 7 días, llega a tu email, códigos error refrigerador, plan 12 semanas, kit divorcio, kit mudanza (ninguna página con 4+ sobrevivientes en una oferta).
+
+**Señales del día ES (6-dic, dom — lint + embudo 20)**
+- Pautas Listas para Urgencias 🇪🇸 bajó a 0 activos (antes 50 visibles / 103 est.; `ALL` 880, último creado 12-03): apagada.
+- Magnus (Kit Contabilidad) 🇵🇪 bajó a 3 activos (antes 9 / 13; WhatsApp).
+- Bienestar Emocional 🇨🇴 0 / 47: la tanda del 12-01 al 12-04 sigue sin cumplir 7 d; re-conteo 12-09.
+- Fichas Foto Pro 🇨🇴 0 / 11 (todo 12-03); SKU nuevo de astrofotografía («La Vía Láctea a la primera»), re-conteo 12-10.
+- To Be Simple «600 mapas · A1–C2» (inglés para hispanohablantes, `1430852573443272`) 🇲🇽 0 / 36, todo de 12-01 a 12-05, 4,8 ⭐ con 11.456 opiniones: molde idiomas en mapas, re-conteo 12-09.
+- Seerah World 3D (`1404046462790422`, inglés, religioso) 🇨🇴 0 / 8, creados el 11-29 a mediodía UTC; re-conteo 12-09.
+- Meu MotorHome «50 Planos de Camper» (`1482928631560017`, BRL) 🇨🇴🇲🇽🇪🇸🇨🇱🇵🇪 3 / 3 por país, de 11-11/14: molde planos para construir en español, vigilancia baja (< 4).
+- Hornos y Cocinas de Leña (`102980435698754`) 🇲🇽 3 / 3 «Manual de 15 Hornos y Parrillas de Leña» (11-20 y 11-24).
+- hueco: `planos ahumador` 1 ad por página en CO MX ES CL PE · `oposiciones auxiliar administrativo` 0 activos en CO MX CL PE · `fluentmaps` 0 activos en los 5 países · «vender en Mercado Libre» solo cursos con cara (el PDF de listados está libre).
+
 ### 🎯 Italiano de un Vistazo (+500 mapas de italiano + 6 bonos, US$ 17,90) — Italiano de un Vistazo 🇪🇸 · `idiomas/mapas-visuales` · 2026-12-05 · sesión ES
 - **Qué es:** PDF de +500 mapas mentales ilustrados para que un hispanohablante aprenda italiano (vocabulario, verbos, gramática, pronunciación, italiano para viajar; A1→B2) + 6 bonos (italiano para viajar, 50 diálogos, 150 expresiones, 300 frases, 100 ejercicios, plan de 30 días). US$ 17,90 pago único («valor US$ 95,30»), acceso por mail, garantía de 15 días, tienda Impultienda.
 - **Por qué es ganador:** pasa · **25 sobrevivientes / 28 activos** en 🇪🇸 (oferta «+500 mapas», corte por `search_terms`; la página tiene 54 en total) por creación; los ads más viejos son del 11-06 (29 d) y hay 5 tandas de creación distintas (11-06, 11-11, 11-20, 11-24, 11-28) más 3 ads del 12-03 (operador vivo) · `ACTIVE`, `ALL` no mirado · otros países sin contar (CL 11, CO 7, MX 2 ads visibles en la tabla del barrido) · embudo verificado con Firecrawl: landing propia en Impultienda con checkout `/checkout`, sin WhatsApp, sin persona (pie: «Italiano de un Vistazo © 2026», soporte por mail genérico).
