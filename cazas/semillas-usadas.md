@@ -1095,3 +1095,23 @@ nunca se reescribe.
 | 2026-12-06 | EN (dom) | exploración-momento | fertility planner | fertility planner (US GB CA AU) | ninguna | — |
 | 2026-12-06 | EN (dom) | exploración-momento | veteran benefits checklist | veteran benefits checklist (US GB CA AU) | ninguna (GB CA AU cero activo) | hueco |
 | 2026-12-06 | EN (dom) | exploración-momento | first car checklist | first car checklist (US GB CA AU) | ninguna | — |
+| 2026-12-06 | BR (dom) | espejo | psicologia em mapas | psicologia em mapas (BR) | Psicologia 0 / 20 [<4]; Psicologia Constante, Atlas da Psicanálise (1-2 ads) | — |
+| 2026-12-06 | BR (dom) | espejo | inglês ilustrado | inglês ilustrado (BR) | Obrino 22 / 24 [pasa]; Grammar Crew 2 [<4] | profesiones/manuales-de-oficio/hvac-vrf |
+| 2026-12-06 | BR (dom) | espejo | projeto van camper | projeto van camper (BR) | ninguna (1 resultado, vehículo) | — |
+| 2026-12-06 | BR (dom) | vecino | atlas de fisioterapia | atlas de fisioterapia (BR) | Atlas da Radiografia 0 / 15 [<4]; Lumix Prime, Mapasdofisio (1 ad) | — |
+| 2026-12-06 | BR (dom) | vecino | mapas mentais odontologia | mapas mentais odontologia (BR) | Mundo das Lembrancinhas 7 / 7 [cerca]; Clube da CYBER 0 / 11 [<4] | — |
+| 2026-12-06 | BR (dom) | vocabulario | combo visual | combo visual (BR) | ninguna (Marcelomapas 2) | — |
+| 2026-12-06 | BR (dom) | operadores | notionstudies | notionstudies (BR) | Notion Estudos 147 [conocida, sin título nuevo] | — |
+| 2026-12-06 | BR (dom) | operadores | didactalab | didactalab (BR) | KINEA Yoga Anatomie 19 / 32 [conocida] | — |
+| 2026-12-06 | BR (dom) | exploración-fábrica | materiais para psicólogos | materiais para psicólogos (BR) | ninguna ≥ 10 (Consultório em dia 1, Alcance Total 2) | — |
+| 2026-12-06 | BR (dom) | exploración-fábrica | devocional digital | devocional digital (BR) | ninguna ≥ 10 (≈ 20 páginas de 1-4 ads; Helena Prado 8) | — |
+| 2026-12-06 | BR (dom) | exploración-fábrica | modelos de procuração | modelos de procuração (BR) | Amplicode 12 / 12 [gate: local + A] | — |
+| 2026-12-06 | BR (dom) | exploración-fábrica | abrir delivery | abrir delivery (BR) | ninguna (servicios, restaurantes) | — |
+| 2026-12-06 | BR (dom) | exploración-fábrica | planilha controle de estoque | planilha controle de estoque (BR) | ninguna (1 ad por página) | — |
+| 2026-12-06 | BR (dom) | exploración-fábrica | nota fiscal MEI | nota fiscal MEI (BR) | Camila Barbosa 9 [gate: local, no verificada] | — |
+| 2026-12-06 | BR (dom) | exploración-huella | guia ilustrado | guia ilustrado (BR) | ninguna ≥ 10 (páginas de 1-9 ads, tandas del 12-05) | — |
+| 2026-12-06 | BR (dom) | exploración-huella | resumo visual | resumo visual (BR) | Felipe Pereira 0 / 15 [<4]; mapas de concurso (local) | — |
+| 2026-12-06 | BR (dom) | exploración-molde | guia de identificação plantas | guia de identificação plantas (BR) | Id_species 16 / 16 [gate: A + C] | — |
+| 2026-12-06 | BR (dom) | exploración-molde | modelos de carta cobrança | modelos de carta cobrança (BR) | ninguna (consórcios) | — |
+| 2026-12-06 | BR (dom) | exploración-momento | kit primeiro bebê | kit primeiro bebê (BR) | Antes do Bebê 0 / 10 [<4]; Preparar Pai e Mãe 4 | — |
+| 2026-12-06 | BR (dom) | exploración-momento | kit aposentadoria | kit aposentadoria (BR) | ninguna (manualidades y derecho previsional, 1 ad) | — |

@@ -79,3 +79,4 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-09 | pendiente | FemBooks | 1428908536975654 | US | BACB RBT exam · 58 pages (`search_terms` «RBT exam») | 5 / 9 (vigilancia; ≈ 300 activos, 50 visibles de 12-04/05) | — | EN 2026-12-06 |
 | 2026-12-09 | pendiente | Online Packages | 1555088221011077 | US | CDL / EMT / EPA 608 Visual Guide y ≈ 9 SKUs más | 0 / 36 (12-02 a 12-05) | — | EN 2026-12-06 |
 | 2026-12-09 | pendiente | ProfessionalHub | 1326720760533367 | GB CA AU | 84 circles · one page each | GB 0 / 9 · CA 0 / 8 (12-05) | — | EN 2026-12-06 |
+| 2026-12-09 | pendiente | Mundo das Lembrancinhas Criativas | 1046060531921779 | BR | 100 Mapas Mentais de Odontologia por R$ 10 (`search_terms` «Mapas Mentais de Odontologia») | 7 / 7 (una sola fecha, 11-22) | — | BR 2026-12-06 |

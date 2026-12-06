@@ -467,6 +467,23 @@ EN 2026-11-20 (2ª corrida, B perforar `idiomas`): nada que pase la vara; se bar
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Manual Visual de Sistemas VRF e VRV (PDF 60 páginas, R$ 19,90 / R$ 37) — Obrino (página «HVAC Academy») 🇧🇷 BR · `profesiones/manuales-de-oficio/hvac-vrf` · 2026-12-06 · sesión BR
+- **Qué es:** manual ilustrado de 60 páginas, 8 módulos y 3 casos prácticos para técnicos de aire acondicionado que quieren pasar del split residencial a la climatización comercial (VRF/VRV: proyecto, tubería, instalación, start-up, códigos de error, PMOC); **R$ 19,90** solo el manual o **R$ 37** con 3 bonos (checklist de instalación y partida, tabla de defectos, glosario PT/EN); pago único Pix / tarjeta / boleto, entrega por e-mail, garantía 7 d.
+- **Por qué es ganador:** pasa · **22 / 24** sobrevivientes en 🇧🇷 de «Manual Visual VRF/VRV a partir de R$ 19,90» (19 ads creados el 10-27 y 3 el 11-14; la tanda más vieja con ~40 d; `ALL` da 23, sin tests apagados) · 2 ads nuevos de hoy bajo el nombre «HVAC Academy» (9 %, sin alerta de relanzamiento). Reseñas hablan de «os três manuais da loja» y de un upsell de Câmaras: el operador vende un portafolio de manuales visuales de refrigeración. Mismo molde que el Manual Prático do Eletricista Residencial (Packs & Moldes Pro) pero en climatización comercial.
+- **Qué hacer:** modelar «manual visual de sistema comercial» para un oficio (VRF/VRV, chillers y torres, cámaras frías) · destino 🇺🇸 🇬🇧 (ticket mayor; en 🇺🇸 «VRF training manual» da 0 anuncios = hueco), 🇪🇸 🇲🇽 🇨🇴 (🇲🇽 ya tiene a Carlos Medina con «Manual Visual de Sistemas VRF», ~111 activos desde el 11-28) e 🇮🇹 🇩🇪.
+- **Ads Library por país:** 🇧🇷 https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1395183823674041
+- **Landing:** https://obrino.com.br/sistema-vrf (checkout propio embebido, Pix / tarjeta / boleto; sin WhatsApp de venta, el pie lista un WhatsApp de atención; operado por Fullpixel LTDA, São Paulo; precio en BRL).
+- **Score:** 2/4 · ① 22 sobrev. a ~40 d (no llega a 45) · ② volumen < 50 · ③ mismo título en 22 de 24 ads (creativos no abiertos) · ④ hueco 🇺🇸 «VRF training manual» 0.
+- **Decisión:** —
+- Evidencia: API (conteo por `page_ids` + BR, 24 < 50, sin cortes; `ALL` 23); longevidad por API, snapshot no verificado desde la nube como imagen; snapshot (anuncio 1869895214163465) y landing completa con pie verificados con Firecrawl. Filtro A: marca de tienda sin persona (pie con razón social y reseñas genéricas; por confirmar en la PC); B ✅ checkout propio, pago único; C ✅ sin back-end visible; D ✅ PDF. Motor que lo trajo: espejo (`inglês ilustrado`).
+
+**Señales del día BR (06-dic, domingo: lint + embudo 20 keywords)**
+- **Cerca · Mundo das Lembrancinhas Criativas** (`1046060531921779`) 🇧🇷: «100 Mapas Mentais de Odontologia por R$ 10!» **7 / 7** (todos creados el 11-22: una sola fecha); tienda de recuerdos que cambió de rubro; landing sin abrir. **Re-conteo 2026-12-09.**
+- **Molde en 🇲🇽:** Carlos Medina (`570406022821396`) «Manual Visual de Sistemas VRF» ~111 activos, ads del 11-28 (≈ 8 d); persona real (nombre en la página), sin verificar. **Hueco 🇺🇸:** «VRF training manual» 0 anuncios.
+- **Testers < 7 d (0 sobrevivientes):** Psicologia (`973348565862825`) «100 mapas de Psicopatologia R$ 9,90» 0 / 20 (tandas 12-01, 12-03, 12-05) · Antes do Bebê (`1508718855653554`) «Kit 97 mapas + 8 bônus R$ 19,90» 0 / 10 (12-05) · Atlas da Radiografia (`1533337169854239`) 0 / 15 (12-04) · Felipe Pereira (`160554947143013`) portafolio «+150 Mapas Visuais» 0 / 15 (12-03 a 12-05) · Clube da CYBER Segurança (`1317932848069176`) 0 / 11 (11-29 a 12-05).
+- **Hueco:** «projeto van camper» 0 infoproductos en 🇧🇷 (Van Build Blueprint 🇺🇸 117 / 125 no tiene espejo).
+- **Operadores:** 52 Estudos Bíblicos 21 / 37 (baja de 25 / 46) · Guedes 17 activos (WhatsApp) · Mapas da Guarda reencendida 6 ads de 12-05 · NeuroKit y Notion Estudos sin título nuevo (visibles todos < 7 d o conocidos).
+
 BR 2026-12-05: nada que pase la vara; se barrió espanhol ilustrado, projetos de fazenda, braço do violão, mapas mentais fisioterapia, atlas odontologia, 6 volumes bônus, caderno de nutrição, kit tcc, apostila de refrigeração, planilha controle financeiro, modelos de procuração, adestramento de cães, instalador solar, manual do síndico, guia prático, planilha pronta, códigos de erro lavadora, modelos de carta cobrança, checklist mudança, voltar a estudar adulto.
 
 **Señales del día BR (05-dic, A huella + embudo 20 keywords)**
