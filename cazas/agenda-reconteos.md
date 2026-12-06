@@ -49,7 +49,7 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-08 | pendiente | ProfessionalHub | 1326720760533367 | IT | 7 volumi + 5 bonus (laboratori natura, circo, cerchi di donne) | 0 / 50 visibles (12-02 y 12-03) | | EU 2026-12-05 |
 | 2026-12-08 | pendiente | Tecnica Visiva | 1417504704779124 | IT | +150 mappe (meccanica auto, industriale, diesel) | 0 / 50 visibles (61 est., 12-01 a 12-03) | | EU 2026-12-05 |
 | 2026-12-08 | pendiente | Eureka.labs Italia | 1282215861643565 | IT | biblioteca professionale del Reiki | 0 / 7 (12-03 y 12-04) | | EU 2026-12-05 |
-| 2026-12-08 | pendiente | Agenția Micilor Detectivi Kids | 1470850682767832 | RO | «20 de cazuri de detectivi de printat» | 17 / 44 (12-05, tarjeta; relanzamiento 12-03) | | ESTE 2026-12-05 |
+| 2026-12-08 | hecho | Agenția Micilor Detectivi Kids | 1470850682767832 | RO | «20 de cazuri de detectivi de printat» | 17 / 44 (12-05, tarjeta; relanzamiento 12-03) | **0 activos** (API + web, Barrido Opus 06-12): apagada | ESTE 2026-12-05 |
 | 2026-12-08 | pendiente | Fenix Library | 1455853117614278 | HU | PLC-programozás · Drónvizsga · Villanyszerelő vizsga (SKUs nuevos) | 5 / 4 / 3 activos (12-04 y 12-05) | | ESTE 2026-12-05 |
 | 2026-12-08 | pendiente | Atlas Terapeutic Vizual | 1408033785736088 | RO | FizioHarta · 54 de teme | 0 / 11 (tanda 11-30 y 12-02) | | ESTE 2026-12-05 |
 | 2026-12-10 | pendiente | Anatomia na Macie | 1479234871939520 | PL | 120 asan z pokolorowanymi mięśniami | 0 / 10 (12-03) | | ESTE 2026-12-05 |
@@ -89,3 +89,7 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-09 | pendiente | Rodiče s jistotou | 722674117600514 | CZ | SVĚT HNĚVU / 55 karet pro rozhovory o vzteku | 0 / 10 (11-30) | — | ESTE 2026-12-06 |
 | 2026-12-12 | pendiente | Lélektérkép Atlasz | 1396115816921983 | HU | Lélektérkép Atlasz – 160 terápiás térkép | 0 / 2 (12-05) | — | ESTE 2026-12-06 |
 | 2026-12-12 | pendiente | Scheme Electrice în Desene | 1329225816948627 | RO | Scheme Electrice în Desene | 0 / 2 (12-05) | — | ESTE 2026-12-06 |
+| 2026-12-09 | pendiente | Terápiás Vizuális Atlasz | 1311458505394563 | HU | Terápiás Vizuális Atlasz (tarjeta) | 154 / 173 (web, Barrido Opus 06-12) | | PC · Barrido Opus 06-12 |
+| 2026-12-09 | pendiente | Obrino / HVAC Academy | 1395183823674041 | BR | Manual Visual VRF/VRV (tarjeta) | 22 / 23 de la oferta (API, Barrido Opus 06-12) | | PC · Barrido Opus 06-12 |
+| 2026-12-09 | pendiente | Maestrías Digitales | 1242730725591726 | US | math · science · grammar · finance · history maps (por landing) | 42/51 · 26/36 · 25/32 · 17/20 · 16/30 (web, Barrido Opus 06-12) | | PC · Barrido Opus 06-12 |
+| 2026-12-09 | pendiente | Healing with Carol | 853890677801541 | CA | 200+ Therapy Bundle (gratis; 🚫 gate C) | 32 / 43 (web, Barrido Opus 06-12) | | PC · Barrido Opus 06-12 |
