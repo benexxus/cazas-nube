@@ -84,3 +84,5 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-09 | pendiente | Bienestar Emocional | 1068310459696756 | CO | Kit para Adolescentes / Kit +200 recursos | 0 / 47 (12-01 a 12-04) | — | ES 2026-12-06 |
 | 2026-12-09 | pendiente | Seerah World 3D | 1404046462790422 | CO | Walk Through the Seerah in 3D | 0 / 8 (11-29) | — | ES 2026-12-06 |
 | 2026-12-10 | pendiente | Fichas Foto Pro | 1393955837139841 | CO | astrofotografía (Vía Láctea / Luna) | 0 / 11 (12-03) | — | ES 2026-12-06 |
+| 2026-12-09 | pendiente | Download Studio | 1344017652136102 | CH | packs de clases (yoga / pilates / research methods) por título | 14 / 19 repartidos en 5+ ofertas | — | EU 2026-12-06 |
+| 2026-12-09 | pendiente | L'Année d'Éveil Prête | 1436576162862622 | FR | L'Année d'Éveil Prête (tarjeta) | 11 / 21 | — | EU 2026-12-06 |

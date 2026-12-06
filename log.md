@@ -117,3 +117,4 @@
 ## [2026-12-06] caza-auto | EN lint + embudo 20 keywords → 2 candidatos a bandeja
 ## [2026-12-06] caza-auto | BR lint + embudo 20 keywords → 1 candidato a bandeja
 ## [2026-12-06] caza-auto | ES lint + embudo 20 keywords → 0 candidatos a bandeja
+## [2026-12-06] caza-auto | EU lint + embudo 20 keywords → 1 candidato a bandeja

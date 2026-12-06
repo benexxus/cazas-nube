@@ -1135,3 +1135,23 @@ nunca se reescribe.
 | 2026-12-06 | ES (dom) | exploración-huella | negocio food truck | negocio food truck (CO MX ES CL PE) | ninguna (fabricantes) | — |
 | 2026-12-06 | ES (dom) | exploración-huella | crianza de codornices | crianza de codornices (CO MX ES CL PE) | ninguna (venta de aves) | — |
 | 2026-12-06 | ES (dom) | exploración-huella | curso uñas acrílicas | curso uñas acrílicas (CO MX ES CL PE) | ninguna (academias; Yuslaidy de Ruano curso online 7-8 ads 12-01) | — |
+| 2026-12-06 | EU (dom) | exploración-huella | yoga anatomie atlas | yoga anatomie atlas (NL BE) | ninguna activa (con ALL: KINEA, Didactalab, Digital Premium apagados) | — |
+| 2026-12-06 | EU (dom) | espejo | cartes mentales portugais | cartes mentales portugais (FR BE CH) | ninguna activa (ALL: Cartes de Fluidité 5 ads de ago.) | — |
+| 2026-12-06 | EU (dom) | espejo | schede terapia psicologi | schede terapia psicologi (IT CH) | IT 1 ad; CH solo ALL (Luna Noire 29 [<4], Kit Digital, Carlotta Amato) | — |
+| 2026-12-06 | EU (dom) | vecino | concorso OSS | concorso OSS (IT CH) | Futuri OSS 6 [<4]; Martina Rossi 2 | — |
+| 2026-12-06 | EU (dom) | vecino | concours aide-soignant | concours aide-soignant (FR BE CH) | ninguna (ruido de novelas) | — |
+| 2026-12-06 | EU (dom) | vocabulario | 6 Boni inklusive | 6 Boni inklusive (DE AT CH) | Katrin Wagner 15 [<4: todo 12-03/04; manualidades, se ignora]; Taschenkiste; LumenAkasha 3 | — |
+| 2026-12-06 | EU (dom) | operadores | Mathe fertig | Mathe fertig (DE AT CH) | Emito AT 7 [<4: 12-05]; DE solo app de series | — |
+| 2026-12-06 | EU (dom) | operadores | schede illustrate riparazione | schede illustrate riparazione (IT CH) | Centro Chiavi Auto Italia 0 / 49 [<4] | — |
+| 2026-12-06 | EU (dom) | exploración-fábrica | lettres types | lettres types (FR BE CH) | ninguna (ficción y apps) | — |
+| 2026-12-06 | EU (dom) | exploración-fábrica | agrément assistante maternelle | agrément assistante maternelle (FR) | L'Année d'Éveil Prête FR 11 / 21 [pasa]; Libro Digital AG 1; Cheznounoujulie 1 | — |
+| 2026-12-06 | EU (dom) | exploración-fábrica | fac simile lettere | fac simile lettere (IT CH) | ninguna (It Formazione, certificación) | — |
+| 2026-12-06 | EU (dom) | exploración-fábrica | Tagesmutter werden | Tagesmutter werden (DE AT CH) | ninguna (primeros auxilios físico, asociaciones) | — |
+| 2026-12-06 | EU (dom) | exploración-fábrica | positief opvoeden | positief opvoeden (NL BE) | Anouk Visser ≥ 16 / 50 [gate: físico]; Hoogsensitief opvoeden BE 12 / 13 [gate: físico + A] | — |
+| 2026-12-06 | EU (dom) | exploración-fábrica | HACCP Konzept | HACCP Konzept (DE AT CH) | Studio Facile 1 (conocido); CH solo ALL | — |
+| 2026-12-06 | EU (dom) | exploración-huella | quiz commentati | quiz commentati (IT CH) | Smarter Guides HQ 10 [<4: 12-03]; FemBooks 2; Pencraft Manuals 5 [<4: 12-02]; Plainsketch 5 (conocido) | — |
+| 2026-12-06 | EU (dom) | exploración-huella | arbeitsbuch pdf | arbeitsbuch pdf (DE AT CH) | Meine Elemente TCM (curso) 4; Rowan Sterling 3 [<4] | — |
+| 2026-12-06 | EU (dom) | exploración-molde | Mitarbeitergespräch Vorlagen | Mitarbeitergespräch Vorlagen (DE AT CH) | ninguna activa (ALL: praxissysteme_mp 2) | — |
+| 2026-12-06 | EU (dom) | exploración-molde | modèles lettres bail | modèles lettres bail (FR BE CH) | ninguna activa (ALL: Arch4me 1) | — |
+| 2026-12-06 | EU (dom) | exploración-momento | scheiding checklist | scheiding checklist (NL BE) | MDC De Uitweg BE 3 (checklist gratis, servicio) | — |
+| 2026-12-06 | EU (dom) | exploración-momento | kit divorzio | kit divorzio (IT CH) | ninguna (tiendas) | — |
