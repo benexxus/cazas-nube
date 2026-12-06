@@ -70,3 +70,12 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-08 | pendiente | Bienestar Emocional | 1068310459696756 | CO | Kit Terapéutico para Adolescentes | 0 / 48 (relanzamiento 12-01 a 12-04) | — | ES 2026-12-05 |
 | 2026-12-08 | pendiente | Italiano Claro | 1397676840105366 | CO | 597 mapas mentales con audio | 0 / 7 (todos 12-03) | — | ES 2026-12-05 |
 | 2026-12-08 | pendiente | To Be Simple | 1430852573443272 | CO | 600 mapas A1–C2 | 0 / 10 (todos 12-03) | — | ES 2026-12-05 |
+| 2026-12-09 | pendiente | Lamp and Leaf | 1473888165801237 | US GB CA AU | Italian in Mind Maps (`easydigitalguides.com/italian-in-mind-maps`) | US 11 / 11 · GB 11 / 11 · CA 11 / 11 · AU 6 / 6 | — | EN 2026-12-06 |
+| 2026-12-09 | pendiente | Your Therapy Ally | 1452415887936471 | CA GB AU US | The EMDR Protocol Toolkit / EMDR Therapy Made Easy | CA ≥ 50 / 79 (tope) · GB, AU, US sin contar | — | EN 2026-12-06 |
+| 2026-12-09 | pendiente | Daniel Carter | 1446209568566799 | US | The Visual Instrumentation Library | 7 / 13 (cerca) | — | EN 2026-12-06 |
+| 2026-12-09 | pendiente | Sarah Couples Therapist | 991798834020896 | CA | «Normally $99 — $9.97 today» | 9 / 9 (cerca, tanda única 11-19) | — | EN 2026-12-06 |
+| 2026-12-09 | pendiente | Italian Made Visual | 1345879781951055 | US | Italian kit A1 to C2 / 102 Italian maps | 6 / 9 por entrega (vigilancia) | — | EN 2026-12-06 |
+| 2026-12-09 | pendiente | Packs pro | 832557806611141 | CA US GB AU | <industria> Manufacturing Ready (food, chemical...) | CA 12 / 38 en 8 ofertas (food 4, chemical 4) | — | EN 2026-12-06 |
+| 2026-12-09 | pendiente | FemBooks | 1428908536975654 | US | BACB RBT exam · 58 pages (`search_terms` «RBT exam») | 5 / 9 (vigilancia; ≈ 300 activos, 50 visibles de 12-04/05) | — | EN 2026-12-06 |
+| 2026-12-09 | pendiente | Online Packages | 1555088221011077 | US | CDL / EMT / EPA 608 Visual Guide y ≈ 9 SKUs más | 0 / 36 (12-02 a 12-05) | — | EN 2026-12-06 |
+| 2026-12-09 | pendiente | ProfessionalHub | 1326720760533367 | GB CA AU | 84 circles · one page each | GB 0 / 9 · CA 0 / 8 (12-05) | — | EN 2026-12-06 |

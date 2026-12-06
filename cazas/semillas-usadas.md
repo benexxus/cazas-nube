@@ -1075,3 +1075,23 @@ nunca se reescribe.
 | 2026-12-05 | ES (sáb) | exploración-molde | extensiones de pestañas | extensiones de pestañas (CO MX ES CL PE) | Universo Digital CL 4 [<7 d] | — |
 | 2026-12-05 | ES (sáb) | exploración-momento | primer departamento | primer departamento (CO MX ES CL PE) | ninguna (inmobiliarias) | hueco |
 | 2026-12-05 | ES (sáb) | exploración-momento | cambio de carrera | cambio de carrera (CO MX ES CL PE) | Prepa Docente México 1 [<4] | hueco |
+| 2026-12-06 | EN (dom) | espejo | italian mind maps | italian mind maps (US GB CA AU) | Lamp and Leaf [pasa] · Italian Made Visual [vigilancia] · Atril Estudio (ya cazado) | tarjeta |
+| 2026-12-06 | EN (dom) | espejo | therapist worksheets | therapist worksheets (US GB CA AU) | Your Therapy Ally [pasa, A por verificar] · Healing with Carol [gate: C] · Sarah Couples Therapist [cerca] · Printable WITH Lisa [<7 d] | tarjeta |
+| 2026-12-06 | EN (dom) | espejo | grief kit | grief kit (US GB CA AU) | ninguna (dramas) | hueco |
+| 2026-12-06 | EN (dom) | vecino | rbt exam | rbt exam (US GB CA AU) | FemBooks [vigilancia] | — |
+| 2026-12-06 | EN (dom) | vecino | pmp exam | pmp exam (US GB CA AU) | ninguna (cursos) | hueco de formato |
+| 2026-12-06 | EN (dom) | vocabulario | volumes bonuses | volumes bonuses (US GB CA AU) | ProfessionalHub [<7 d] · Salud Didáctica [<7 d] · The Ascent Club (🔴) | — |
+| 2026-12-06 | EN (dom) | operadores | home care atlas | home care atlas (US GB CA AU) | ninguna (dramas) | hueco |
+| 2026-12-06 | EN (dom) | operadores | hangar atlas | hangar atlas (US GB CA AU) | Labdigital CA [apagada] | — |
+| 2026-12-06 | EN (dom) | exploración-fábrica | visa interview questions | visa interview questions (US GB CA AU) | ninguna | hueco |
+| 2026-12-06 | EN (dom) | exploración-fábrica | food truck business plan | food truck business plan (US GB CA AU) | ninguna (ficción) | hueco |
+| 2026-12-06 | EN (dom) | exploración-huella | explained visually | explained visually (US GB CA AU) | Packs pro [vigilancia] · Daniel Carter [cerca] · Online Packages [<7 d] · Pool Leak Playbook [<4] · Rafael Montenegro [<4] | — |
+| 2026-12-06 | EN (dom) | exploración-huella | on one page | on one page (US GB CA AU) | ninguna (ficción) | — |
+| 2026-12-06 | EN (dom) | exploración-molde | window cleaning pricing | window cleaning pricing (US GB CA AU) | ninguna | — |
+| 2026-12-06 | EN (dom) | exploración-molde | tenant screening templates | tenant screening templates (US GB CA AU) | ninguna (GB CA AU cero) | hueco |
+| 2026-12-06 | EN (dom) | exploración-molde | bird identification guide | bird identification guide (US GB CA AU) | ninguna | hueco |
+| 2026-12-06 | EN (dom) | exploración-molde | salon SOP templates | salon SOP templates (US GB CA AU) | ninguna (GB cero activo) | hueco |
+| 2026-12-06 | EN (dom) | exploración-momento | pet loss journal | pet loss journal (US GB CA AU) | ninguna | — |
+| 2026-12-06 | EN (dom) | exploración-momento | fertility planner | fertility planner (US GB CA AU) | ninguna | — |
+| 2026-12-06 | EN (dom) | exploración-momento | veteran benefits checklist | veteran benefits checklist (US GB CA AU) | ninguna (GB CA AU cero activo) | hueco |
+| 2026-12-06 | EN (dom) | exploración-momento | first car checklist | first car checklist (US GB CA AU) | ninguna | — |
