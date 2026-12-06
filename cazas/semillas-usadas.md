@@ -1155,3 +1155,23 @@ nunca se reescribe.
 | 2026-12-06 | EU (dom) | exploración-molde | modèles lettres bail | modèles lettres bail (FR BE CH) | ninguna activa (ALL: Arch4me 1) | — |
 | 2026-12-06 | EU (dom) | exploración-momento | scheiding checklist | scheiding checklist (NL BE) | MDC De Uitweg BE 3 (checklist gratis, servicio) | — |
 | 2026-12-06 | EU (dom) | exploración-momento | kit divorzio | kit divorzio (IT CH) | ninguna (tiendas) | — |
+| 2026-12-06 | ESTE (dom) | espejo | atlas anatomii jogi | atlas anatomii jogi (PL) | Anatomia na Macie 4 [<4, 12-03] | — |
+| 2026-12-06 | ESTE (dom) | espejo | mentální mapy španělština | mentální mapy španělština (CZ) | ninguna (cero activo y ALL) | — |
+| 2026-12-06 | ESTE (dom) | espejo | terápiás atlasz | terápiás atlasz (HU) | Terápiás Vizuális Atlasz ≥ 26 [pasa] · Lélektérkép Atlasz 2 [<4] | salud-mental-visual |
+| 2026-12-06 | ESTE (dom) | vecino | egzamin ósmoklasisty | egzamin ósmoklasisty (PL) | E8 bez stresu.pl 13 [<4] · academias y clases | — |
+| 2026-12-06 | ESTE (dom) | vecino | grile ANRE | grile ANRE (RO) | Scheme Electrice în Desene 2 [<4] | — |
+| 2026-12-06 | ESTE (dom) | vocabulario | vizuální kartičky | vizuální kartičky (CZ) | ninguna (cero activo) | — |
+| 2026-12-06 | ESTE (dom) | operadores | FizioHarta | FizioHarta (RO) | Atlas Terapeutic Vizual 6 [conocida] | — |
+| 2026-12-06 | ESTE (dom) | operadores | Drawnfield | Drawnfield (HU) | Drawnfield 10 [<4, 12-03] | — |
+| 2026-12-06 | ESTE (dom) | exploración-huella | mini-curs | mini-curs (RO) | ninguna con producto (mini-cursos gratis de marca personal) | — |
+| 2026-12-06 | ESTE (dom) | exploración-huella | šablony canva | šablony canva (CZ) | ninguna activa (CashLift, Nova Skills inactivas) | — |
+| 2026-12-06 | ESTE (dom) | exploración-molde | kosztorys remontowy | kosztorys remontowy (PL) | ninguna activa (ALL 9 inactivos) | — |
+| 2026-12-06 | ESTE (dom) | exploración-molde | költségvetés felújítás | költségvetés felújítás (HU) | ninguna (constructoras) | — |
+| 2026-12-06 | ESTE (dom) | exploración-momento | rozwód checklist | rozwód checklist (PL) | ninguna activa | — |
+| 2026-12-06 | ESTE (dom) | exploración-momento | válás checklist | válás checklist (HU) | ninguna activa | — |
+| 2026-12-06 | ESTE (dom) | exploración-fábrica | plan de afaceri | plan de afaceri (RO) | ninguna (consultoría B2B) | — |
+| 2026-12-06 | ESTE (dom) | exploración-fábrica | script vânzări | script vânzări (RO) | ninguna (empleo, cursos presenciales) | — |
+| 2026-12-06 | ESTE (dom) | exploración-fábrica | hodowla kur | hodowla kur (PL) | ninguna (venta de gallinas) | — |
+| 2026-12-06 | ESTE (dom) | exploración-fábrica | zvládání vzteku | zvládání vzteku (CZ) | Rodiče s jistotou 10 [<4, 11-30] | — |
+| 2026-12-06 | ESTE (dom) | exploración-fábrica | prodejní skripty | prodejní skripty (CZ) | ninguna (ruido) | — |
+| 2026-12-06 | ESTE (dom) | exploración-fábrica | értékesítési szkript | értékesítési szkript (HU) | ninguna activa | — |
