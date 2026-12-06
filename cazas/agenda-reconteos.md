@@ -86,3 +86,6 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-10 | pendiente | Fichas Foto Pro | 1393955837139841 | CO | astrofotografía (Vía Láctea / Luna) | 0 / 11 (12-03) | — | ES 2026-12-06 |
 | 2026-12-09 | pendiente | Download Studio | 1344017652136102 | CH | packs de clases (yoga / pilates / research methods) por título | 14 / 19 repartidos en 5+ ofertas | — | EU 2026-12-06 |
 | 2026-12-09 | pendiente | L'Année d'Éveil Prête | 1436576162862622 | FR | L'Année d'Éveil Prête (tarjeta) | 11 / 21 | — | EU 2026-12-06 |
+| 2026-12-09 | pendiente | Rodiče s jistotou | 722674117600514 | CZ | SVĚT HNĚVU / 55 karet pro rozhovory o vzteku | 0 / 10 (11-30) | — | ESTE 2026-12-06 |
+| 2026-12-12 | pendiente | Lélektérkép Atlasz | 1396115816921983 | HU | Lélektérkép Atlasz – 160 terápiás térkép | 0 / 2 (12-05) | — | ESTE 2026-12-06 |
+| 2026-12-12 | pendiente | Scheme Electrice în Desene | 1329225816948627 | RO | Scheme Electrice în Desene | 0 / 2 (12-05) | — | ESTE 2026-12-06 |
