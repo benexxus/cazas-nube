@@ -124,3 +124,4 @@
 ## [2026-12-07] caza-auto | BR B educacion-fisica-mapas embudo20 → 0 candidatos a bandeja (señal: Jardim do Mel vigilancia 6 / 6 ×2, re-conteo 12-10)
 ## [2026-12-07] caza-auto | ES C operadores embudo20 → 0 candidatos a bandeja (señales: Escuela de Mecánicos 42 / 42 y La Biblia de los Oficios [gate: D video]; Maestro del Temario [gate: local]; molde 210 fichas psicopatología, re-conteo 12-10)
 ## [2026-12-07] caza-auto | ASIA A huella embudo20 → 0 candidatos a bandeja (señales: 공여사들 Notion KR cerca por título; 青春期會談素材包 TW 0 / 43 re-conteo 12-10; red No Detours TW; Furgo Libre llegó a JP)
+## [2026-12-07] caza-auto | ESTE B perforar fotografia-celular embudo20 → 0 candidatos a bandeja (señales: Fotografie cu Samsung RO 20 / 20 [gate: D suscripción]; espejo yoga 0 activo en RO PL CZ; Mapa hmatníku CZ 3 / 35)

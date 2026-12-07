@@ -1255,3 +1255,23 @@ nunca se reescribe.
 | 2026-12-07 | ASIA (lun) | exploración-momento | 출산 체크리스트 | 출산 체크리스트 (KR) | ninguna (1 ad 예비엄빠) [<4] | — |
 | 2026-12-07 | ASIA (lun) | exploración-🟣 | かぎ針編み 編み図 | かぎ針編み 編み図 (JP) | ninguna (app YarnPal) [<4] | — |
 | 2026-12-07 | ASIA (lun) | exploración-🟣 | 코바늘 도안 | 코바늘 도안 (KR) | ninguna (kits físicos) [<4] | — |
+| 2026-12-07 | ESTE (lun) | espejo | atlas anatomie yoga | atlas anatomie yoga (RO) | ninguna activa (ALL: KINEA 7, Digital Premium 22) | — |
+| 2026-12-07 | ESTE (lun) | espejo | anatomia jogi atlas | anatomia jogi atlas (PL) | ninguna activa (ALL: KINEA 32, Atlas Asana 10) | — |
+| 2026-12-07 | ESTE (lun) | espejo | jóga anatomie atlas | jóga anatomie atlas (CZ) | ninguna activa (ALL: KINEA 15) | — |
+| 2026-12-07 | ESTE (lun) | vecino | fotografie cu telefonul | fotografie cu telefonul (RO) | Fotografie cu Samsung 20 / 20 [gate: D suscripción] | — |
+| 2026-12-07 | ESTE (lun) | vecino | fotózás telefonnal | fotózás telefonnal (HU) | ninguna (software) | — |
+| 2026-12-07 | ESTE (lun) | vocabulario | v obrazech | v obrazech (CZ) | Mapa hmatníku 3 / 35 [<4]; Recursos Online 0 / 7 [<4]; Clear Path Guides 0 / 9 [<4]; Rowan House Press, Fernanda Oller (ya vistas) | — |
+| 2026-12-07 | ESTE (lun) | operadores | impultienda poradnik | impultienda poradnik (PL) | ninguna con 7+ d (recetarios / manualidades excluidos) | — |
+| 2026-12-07 | ESTE (lun) | operadores | impultienda útmutató | impultienda útmutató (HU) | Bence - Jobb Élet 0 / 26 [<4]; The Ebook Library 0 HU [<4] | — |
+| 2026-12-07 | ESTE (lun) | exploración-fábrica | diversificare bebeluș | diversificare bebeluș (RO) | ninguna (1 ad por página) | — |
+| 2026-12-07 | ESTE (lun) | exploración-fábrica | plan kalisteniki | plan kalisteniki (PL) | Asian Calisthenics for Women 0 / 24 [<4] | — |
+| 2026-12-07 | ESTE (lun) | exploración-fábrica | spánek miminka | spánek miminka (CZ) | ninguna (físicos y apps) | — |
+| 2026-12-07 | ESTE (lun) | exploración-fábrica | baba alvás | baba alvás (HU) | ninguna (físicos; consultorías) | — |
+| 2026-12-07 | ESTE (lun) | exploración-fábrica | biznesplan wzór | biznesplan wzór (PL) | ninguna activa (ALL: Fachowa Porada 1) | — |
+| 2026-12-07 | ESTE (lun) | exploración-fábrica | planner nuntă printabil | planner nuntă printabil (RO) | cero (ACTIVE y ALL) | — |
+| 2026-12-07 | ESTE (lun) | exploración-huella | descarcă ghidul | descarcă ghidul (RO) | GoPublish 12+ [gate: curso/comunidad KDP]; Educația financiară 0 activo | — |
+| 2026-12-07 | ESTE (lun) | exploración-huella | lépésről lépésre útmutató | lépésről lépésre útmutató (HU) | ninguna con 7+ d (ads del 12-06/07) | — |
+| 2026-12-07 | ESTE (lun) | exploración-molde | svatební checklist | svatební checklist (CZ) | ninguna (2 ads, carpas) | — |
+| 2026-12-07 | ESTE (lun) | exploración-molde | költözés checklist | költözés checklist (HU) | cero activo | — |
+| 2026-12-07 | ESTE (lun) | exploración-momento | przeprowadzka checklista | przeprowadzka checklista (PL) | cero activo | — |
+| 2026-12-07 | ESTE (lun) | exploración-momento | pensionare ghid | pensionare ghid (RO) | ninguna activa (ALL: Educația financiară 15) | — |
