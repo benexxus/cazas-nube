@@ -116,3 +116,7 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-10 | pendiente | Jardim do Mel | 1429553386898962 | BR | 20 Projetos de Meliponários para Quintais Pequenos | 6 / 6 (07-12) | | BR B 2026-12-07 |
 | 2026-12-10 | pendiente | PsychAtlas | 1528155877040015 | CO | 210 fichas visuales de psicopatología (`atlas trastornos`) | 3 ads (12-07) | | ES C 2026-12-07 |
 | 2026-12-10 | pendiente | Clara Moreira | 1431014996766160 | ES | «Todas las pruebas, en una hoja» (`6 volúmenes`) | 8 ads ES · 6 MX (12-06) | | ES C 2026-12-07 |
+| 2026-12-10 | pendiente | 공여사들 | 111990203769296 | KR | «노션 템플릿 30종 모음 (2027)» (`가계부 템플릿`) | ≈ 8 / 21 por título (07-12) | | ASIA A 2026-12-07 |
+| 2026-12-10 | pendiente | 青春期會談素材包 | 1462276500299377 | TW | «88 份會談素材» PDF (`諮商心理師 考試`) | 0 / 43 (07-12, tanda 12-02) | | ASIA A 2026-12-07 |
+| 2026-12-10 | pendiente | Spanish No Detours / French No Detours / 英文不繞路 | 1454813957713695 · 1375467575661217 · 1438957352643753 | TW | «300 張義大利文心智圖» (`impultienda 心智圖`) | 0 / 29 · 0 / 15 · 0 / 10 (07-12) | | ASIA A 2026-12-07 |
+| 2026-12-10 | pendiente | Furgo Libre | 1405313469331346 | JP | «○○のノート» (`impultienda 図解`) | 0 / 50 visibles (07-12) | | ASIA A 2026-12-07 |

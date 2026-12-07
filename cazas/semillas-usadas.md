@@ -1235,3 +1235,23 @@ nunca se reescribe.
 | 2026-12-07 | ES (lun) | exploración-molde | electricidad automotriz | electricidad automotriz (CO MX ES CL PE) | Escuela de Mecánicos ES 42 / 42 [gate: D video] · La Biblia de los Oficios ES 7 / 16 [gate: D video] | — |
 | 2026-12-07 | ES (lun) | exploración-momento | pérdida de una mascota | pérdida de una mascota (CO MX ES CL PE) | ninguna (servicios y diplomados) [<4] | — |
 | 2026-12-07 | ES (lun) | exploración-momento | volver a estudiar de adulto | volver a estudiar de adulto (CO MX ES CL PE) | ninguna (ruido de microdramas) [<4] | — |
+| 2026-12-07 | ASIA (lun) | espejo | イタリア語 図解 | イタリア語 図解 (JP) | ninguna (NewsPicks app) [<4] | — |
+| 2026-12-07 | ASIA (lun) | espejo | 義大利文 心智圖 | 義大利文 心智圖 (TW) | Spanish No Detours TW 0 / 29 [<4] (12-05/06, re-conteo 12-10) | — |
+| 2026-12-07 | ASIA (lun) | espejo | 이탈리아어 마인드맵 | 이탈리아어 마인드맵 (KR) | ninguna (cero activo y ALL) [<4] | — |
+| 2026-12-07 | ASIA (lun) | vecino | 公認心理師 試験 | 公認心理師 試験 (JP) | ninguna (universidades) [<4] | — |
+| 2026-12-07 | ASIA (lun) | vecino | 諮商心理師 考試 | 諮商心理師 考試 (TW) | 青春期會談素材包 TW 0 / 43 [<4] (12-02, re-conteo 12-10) | — |
+| 2026-12-07 | ASIA (lun) | vocabulario | 마인드맵 정리 | 마인드맵 정리 (KR) | 이서현 KR 4 / 32 [<4] · Spanish No Detours KR 2 ads [<4] | — |
+| 2026-12-07 | ASIA (lun) | operadores | impultienda 図解 | impultienda 図解 (JP) | Furgo Libre JP 0 / 50 [<4] · 図解の本棚 JP 8 ads 12-07 [<4] | — |
+| 2026-12-07 | ASIA (lun) | operadores | impultienda 心智圖 | impultienda 心智圖 (TW) | Spanish No Detours TW 0 / 29 · French No Detours TW 0 / 15 · 英文不繞路 TW 0 / 10 [<4] | — |
+| 2026-12-07 | ASIA (lun) | exploración-huella | 一覧表 PDF | 一覧表 PDF (JP) | Tuformulaexactashop JP 3 / 8 [gate: local] | — |
+| 2026-12-07 | ASIA (lun) | exploración-huella | 講義 PDF | 講義 PDF (TW) | Pastor's Sermon Library TW 0 / 15 [gate: B/D curso] · The Monday Folder TW 0 / 11 [<4] · 青春期會談素材包 TW 0 / 12 [<4] | — |
+| 2026-12-07 | ASIA (lun) | exploración-fábrica | 手話 独学 | 手話 独学 (JP) | ninguna (cero activo y ALL) [<4] | — |
+| 2026-12-07 | ASIA (lun) | exploración-fábrica | 筋トレ メニュー表 | 筋トレ メニュー表 (JP) | ninguna (1 ad Gymwork) [<4] | — |
+| 2026-12-07 | ASIA (lun) | exploración-fábrica | 重訓 菜單 | 重訓 菜單 (TW) | ninguna (gimnasios; 啾c物理治療師 curso) [gate: A/B] | — |
+| 2026-12-07 | ASIA (lun) | exploración-fábrica | 스트레칭 루틴 | 스트레칭 루틴 (KR) | ninguna (gimnasios y estudios) [<4] | — |
+| 2026-12-07 | ASIA (lun) | exploración-molde | 家計簿 テンプレート | 家計簿 テンプレート (JP) | ninguna (cero activo y ALL) [<4] | — |
+| 2026-12-07 | ASIA (lun) | exploración-molde | 가계부 템플릿 | 가계부 템플릿 (KR) | 공여사들 KR ≈ 8 / 21 por título [cerca] (Filtro C en duda, re-conteo 12-10) | — |
+| 2026-12-07 | ASIA (lun) | exploración-momento | 結婚 準備 清單 | 結婚 準備 清單 (TW) | ninguna (ferias y apps) [<4] | — |
+| 2026-12-07 | ASIA (lun) | exploración-momento | 출산 체크리스트 | 출산 체크리스트 (KR) | ninguna (1 ad 예비엄빠) [<4] | — |
+| 2026-12-07 | ASIA (lun) | exploración-🟣 | かぎ針編み 編み図 | かぎ針編み 編み図 (JP) | ninguna (app YarnPal) [<4] | — |
+| 2026-12-07 | ASIA (lun) | exploración-🟣 | 코바늘 도안 | 코바늘 도안 (KR) | ninguna (kits físicos) [<4] | — |
