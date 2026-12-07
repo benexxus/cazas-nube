@@ -27,12 +27,12 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-06 | hecho | Northpage | 109412195383990 | JP | エステ · landing facial-esthe-jp | 20 / 30 · 2 tandas (03-12) | **25 / 30** · 4 fechas · más vieja 22-11 📈 ✅ | PC · auditoría 03-12 |
 | 2026-12-06 | hecho | Northpage | 109412195383990 | JP | 実行機能 · landing ef-shien-jp 🟣 | 20 / 33 · 2 tandas (03-12) | **24 / 33** · 6 fechas · más vieja 22-11 📈 ✅ | PC · auditoría 03-12 |
 | 2026-12-06 | hecho | Northpage | 109412195383990 | JP | 解剖学 · landing legestejuste-jp (👀 observación: valida con 2.ª tanda viva o 14+ d con 10+) | 20 / 24 · 1 tanda (03-12) | **22 / 32** · **4 fechas** · más vieja 21-11 📈 ✅ **valida** (la observación queda resuelta) | PC · auditoría 03-12 |
-| 2026-12-07 | pendiente | Church Sound EQ | 1452709891250933 | US GB CA AU | Stop EQing Blind (church-sound-eq.impultienda.ar) | US ≥ 40 · GB ≥ 41 (piso) · CA AU sin contar | | EN 2026-12-04 |
-| 2026-12-07 | pendiente | Ultimate Life OS | 258977330641466 | US | Cleaning Business Kit ≥ 18 · Book Tracker ≥ 18 · Travel Planner ≥ 14 | piso, 50 visibles | | EN 2026-12-04 |
+| 2026-12-07 | hecho | Church Sound EQ | 1452709891250933 | US GB CA AU | Stop EQing Blind (church-sound-eq.impultienda.ar) | US ≥ 40 · GB ≥ 41 (piso) · CA AU sin contar | **US 71 / 81 · GB 71 / 81 · CA 70 / 80 · AU 70 / 80** (web, Barrido Opus 07-12) sin cambio ✅ | EN 2026-12-04 |
+| 2026-12-07 | hecho | Ultimate Life OS | 258977330641466 | US | Cleaning Business Kit ≥ 18 · Book Tracker ≥ 18 · Travel Planner ≥ 14 | piso, 50 visibles | **Book 24 / 24 · Cleaning 16 / 16 · Travel 14 / 14 · Airbnb 12 / 12 · Notion Life OS 12 / 12** en US, y pasan en GB CA AU (web, Barrido Opus 07-12) ✅ | EN 2026-12-04 |
 | 2026-12-07 | pendiente | Functional Medicine Fast Track | 170413810225595 | CA US GB AU | «The $791 Gift You Buy Yourself» $27 | CA 11 · US 9 · GB 7 · AU 7, todo del 12-04 (0 sobrev.) | | EN 2026-12-04 |
 | 2026-12-07 | pendiente | Clear Guides | 1311440805395222 | AU | Food Safety Binder A$ 45 | 9 (12-01/03, 0 sobrev.) | | EN 2026-12-04 |
 | 2026-12-07 | pendiente | Creativo Digital | 1291119130753272 | US | SKUs nuevos 12-01/04 (firewood trailer, fridge sin electricidad, 36 toys, plasma cutter cart) | 50 visibles, 0 sobrev. | | EN 2026-12-04 |
-| 2026-12-08 | pendiente | Zentra Digital | 1105623172639006 | US | 210 Visual Psychopathology Study Sheets | 30 / 46 (tarjeta) | | EN 2026-12-05 |
+| 2026-12-08 | hecho | Zentra Digital | 1105623172639006 | US | 210 Visual Psychopathology Study Sheets | 30 / 46 (tarjeta) | **20 / 29** tarjetas (38 / 57 con versiones) + `psychatlas-400` 0 / 13 (web, Barrido Opus 07-12) ✅ | EN 2026-12-05 |
 | 2026-12-08 | pendiente | Bienestar Consciente | 453014791222606 | US | 210 Visual Psychopathology Study Sheets | 8 / 14 cerca | | EN 2026-12-05 |
 | 2026-12-08 | pendiente | Visual Skin Library | 1405096586011507 | US | esthetician guides 120+ / 200 visual guides | 0 / 29 (todo 12-03) | | EN 2026-12-05 |
 | 2026-12-08 | pendiente | EMT Med Note | 1420343801158647 | CA | Your NREMT Study Companion | 6 / 18 vigilancia | | EN 2026-12-05 |
@@ -120,3 +120,16 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-10 | pendiente | 青春期會談素材包 | 1462276500299377 | TW | «88 份會談素材» PDF (`諮商心理師 考試`) | 0 / 43 (07-12, tanda 12-02) | | ASIA A 2026-12-07 |
 | 2026-12-10 | pendiente | Spanish No Detours / French No Detours / 英文不繞路 | 1454813957713695 · 1375467575661217 · 1438957352643753 | TW | «300 張義大利文心智圖» (`impultienda 心智圖`) | 0 / 29 · 0 / 15 · 0 / 10 (07-12) | | ASIA A 2026-12-07 |
 | 2026-12-10 | pendiente | Furgo Libre | 1405313469331346 | JP | «○○のノート» (`impultienda 図解`) | 0 / 50 visibles (07-12) | | ASIA A 2026-12-07 |
+| 2026-12-10 | pendiente | KINEA Yoga Anatomy | 1310441172163496 | US GB | Yoga anatomy for teachers (tarjeta) | US 21 / 30 · GB 38 / 47 (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | Church Sound EQ | 1452709891250933 | US GB CA AU | Visual EQ Guide (las dos landings) | 71 / 81 · 71 / 81 · 70 / 80 · 70 / 80 (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | Ultimate Life OS | 258977330641466 | US GB CA AU | 5 ofertas por landing (Cosmo Suite) | US: book 24 · cleaning 16 · travel 14 · airbnb 12 · notion 12 (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | My Executor Kit | 1326483037224023 | AU | My Executor Kit | 14 / 15 (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | NeuroKit Clínico | 964287390098744 | BR | Kit TCC + TCC infantil por landing | TCC 21 / 31 · infantil 9 / 9 (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | 52 Estudos Bíblicos para Homens | 1365624093309422 | BR | 52 Estudos Bíblicos Prontos | 20 / 26 tarjetas (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | Planner Lovers | 128972030308501 | CO BR | Planner Digital 2027 | CO 17 / 29 tarjetas · BR sin re-contar (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | Estudia Sencillo | 113453315134646 | MX CO | 4 ofertas por landing | farmaco 59 · 57 · GLP-1 68 · 65 · urgencias 47 · 38 · bioquímica 11 · 9 (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | Italiano de un Vistazo | 1193896877134389 | ES CL CO MX PE | +500 mapas de italiano | ES 46 / 57 tarjetas; resto del 05-12 (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | Alice Gomez | 105794985306240 | PE CO ES MX CL | Italiano en Mapas (landing + vsl) | PE 29 / 65 tarjetas; resto del 05-12 (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | Mapas de Fluidez | 1245700741952766 | CO | 5 idiomas por landing | francés 5 / 12 · alemán 5 / 10 · italiano 4 / 15 (07-12) 🔵 | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | Zentra Digital | 1105623172639006 | US GB CA AU | PsychAtlas 210 + psychatlas-400 | US 20 / 29 tarjetas · 400: 0 / 13 (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-10 | pendiente | Sienna Morel | 1365159920010578 | CO MX | Mapas Mentales de Portugués | CO 0 activos ⏹️ · MX sin confirmar (07-12) | | PC · Barrido Opus 07-12 |
