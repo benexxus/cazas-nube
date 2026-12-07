@@ -26,6 +26,19 @@ Correr desde la raíz del clon. Solo librería estándar (Python 3.8+). No escri
       Lo que vence en cazas/agenda-reconteos.md: filas «pendiente» con fecha <= ese día (por defecto hoy),
       la más vieja primero, hasta «máximo» (por defecto 40), cada una con su número de línea para editarla
       sin leer la agenda entera. Al final, cuántas quedan para después y cuántas pendientes futuras hay.
+
+  python3 cazas/nube/indice-cazas.py cola <SESIÓN> [AAAA-MM-DD]
+      cola.md para la corrida de esa sesión (EN, BR, ES, EU, ESTE, ASIA), en vez de leerla entera: todo igual
+      salvo dos tablas. «Ronda diaria de operadores» trae solo las filas de la sesión y «Bitácora de la cola»
+      solo las filas de los últimos 7 días, con fecha, sesión, modo y nodo (lo que hace falta para no repetir
+      un nodo tocado hace < 7 días).
+      El árbol, las trampas, los operadores a seguir y la rotación salen enteros. Cada línea lleva su número
+      en el archivo real, para editarla sin releerla entera. El lint del domingo lee cola.md entera.
+
+  python3 cazas/nube/indice-cazas.py skill
+      skills/cazar/SKILL.md sin las secciones que en la nube no se usan (las de la PC: fábrica de keywords,
+      arbitraje, re-conteo en la PC y scripts de tablero). El resto sale tal cual. El archivo no se toca:
+      sigue siendo el mismo que la skill de la PC.
 """
 import re, sys, datetime, pathlib, collections
 
@@ -177,6 +190,56 @@ def agenda(fecha, maximo):
           f" · {futuras} pendientes futuras")
 
 
+SESIONES = {"EN", "BR", "ES", "EU", "ESTE", "ASIA"}
+
+
+def cola(sesion, fecha):
+    """cola.md con la ronda filtrada por sesión y la bitácora de los últimos 7 días, con números de línea."""
+    sesion = sesion.upper()
+    if sesion not in SESIONES:
+        sys.exit(f"sesión desconocida: {sesion} (usar {', '.join(sorted(SESIONES))})")
+    desde = (datetime.date.fromisoformat(fecha) - datetime.timedelta(days=7)).isoformat()
+    seccion, fuera, total = "", 0, 0
+    for i, l in enumerate(leer("cazas/cola.md").splitlines(), 1):
+        total += 1
+        if l.startswith("## "):
+            seccion = l
+        fila = l.startswith("| ") and not l.startswith("|---")
+        celdas = [c.strip() for c in l.strip().strip("|").split("|")] if fila else []
+        if fila and seccion.startswith("## Ronda") and celdas[0] in SESIONES and celdas[0] != sesion:
+            fuera += 1
+            continue
+        if fila and seccion.startswith("## Bitácora") and RX_FECHA.fullmatch(celdas[0]) and celdas[0] < desde:
+            fuera += 1
+            continue
+        if fila and seccion.startswith("## Bitácora"):
+            l = "| " + " | ".join(celdas[:4]) + " | …"  # fecha · sesión · modo · nodo: lo que pide la regla de 7 días
+        print(f"{i}: {l}")
+    print(f"--- extracto de cazas/cola.md para {sesion}: {total - fuera} de {total} líneas "
+          f"(ronda de otras sesiones y bitácora anterior a {desde} afuera; para buscar algo viejo, grep)")
+
+
+SKILL_FUERA = ("### 🏭 Fábrica de keywords", "## (Opcional) Arbitraje", "## Re-conteo en la PC",
+               "## Scripts de tablero")
+
+
+def skill():
+    """SKILL.md de cazar sin las secciones de la PC."""
+    saltar, nivel, fuera = False, 0, []
+    for l in leer("skills/cazar/SKILL.md").splitlines():
+        m = re.match(r"(#{2,3}) ", l)
+        if m:
+            n = len(m.group(1))
+            if saltar and n <= nivel:
+                saltar = False
+            if not saltar and l.startswith(SKILL_FUERA):
+                saltar, nivel = True, n
+                fuera.append(l)
+        if not saltar:
+            print(l)
+    print("--- extracto para la nube; secciones de la PC afuera: " + " · ".join(fuera))
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
     a = sys.argv[1:]
@@ -195,5 +258,9 @@ if __name__ == "__main__":
         ids()
     elif a[0] == "agenda":
         agenda(a[1] if len(a) > 1 else hoy_iso, int(a[2]) if len(a) > 2 else 40)
+    elif a[0] == "cola" and len(a) >= 2:
+        cola(a[1], a[2] if len(a) > 2 else hoy_iso)
+    elif a[0] == "skill":
+        skill()
     else:
         sys.exit(__doc__)
