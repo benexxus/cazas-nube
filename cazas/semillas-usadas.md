@@ -1175,3 +1175,23 @@ nunca se reescribe.
 | 2026-12-06 | ESTE (dom) | exploración-fábrica | zvládání vzteku | zvládání vzteku (CZ) | Rodiče s jistotou 10 [<4, 11-30] | — |
 | 2026-12-06 | ESTE (dom) | exploración-fábrica | prodejní skripty | prodejní skripty (CZ) | ninguna (ruido) | — |
 | 2026-12-06 | ESTE (dom) | exploración-fábrica | értékesítési szkript | értékesítési szkript (HU) | ninguna activa | — |
+| 2026-12-07 | EN (lun) | espejo | yoga anatomy atlas | yoga anatomy atlas (US GB CA AU) | KINEA Yoga Anatomy 20 / 30 US, ≥ 39 / 54 GB [pasa] | — |
+| 2026-12-07 | EN (lun) | espejo | bass fretboard visual | bass fretboard visual (US GB CA AU) | Acordes en Claro [ya cazado] | — |
+| 2026-12-07 | EN (lun) | espejo | pilates anatomy atlas | pilates anatomy atlas (US GB CA AU) | learndigital.shop [<4] · Corpus Atlas (libro) · Aula Prima (app) | — |
+| 2026-12-07 | EN (lun) | vecino | vet tech exam | vet tech exam (US GB CA AU) | ninguna (advertorials) | — |
+| 2026-12-07 | EN (lun) | vecino | dental assistant exam | dental assistant exam (US GB CA AU) | ninguna (escuelas) | — |
+| 2026-12-07 | EN (lun) | vocabulario | illustrated workbook bundle | illustrated workbook bundle (US GB CA AU) | ninguna activa con 10+ | — |
+| 2026-12-07 | EN (lun) | operadores | campersystem | campersystem (US GB CA AU) | Labdigital [ya cazado] | — |
+| 2026-12-07 | EN (lun) | operadores | heavyequipment | heavyequipment (US GB CA AU) | ninguna (maquinaria) | — |
+| 2026-12-07 | EN (lun) | exploración-fábrica | airbnb host guidebook | airbnb host guidebook (US GB CA AU) | Superhostmint [0 activos, ALL 11] | — |
+| 2026-12-07 | EN (lun) | exploración-fábrica | furnace error codes | furnace error codes (US GB CA AU) | ninguna activa | — |
+| 2026-12-07 | EN (lun) | exploración-fábrica | risk assessment templates | risk assessment templates (US GB CA AU) | Business Explained [ya cazado] | — |
+| 2026-12-07 | EN (lun) | exploración-fábrica | haccp templates | haccp templates (US GB CA AU) | Clear Guides AU 20 [<7 d, vigilancia] | — |
+| 2026-12-07 | EN (lun) | exploración-fábrica | landlord inspection checklist | landlord inspection checklist (US GB CA AU) | ninguna | — |
+| 2026-12-07 | EN (lun) | exploración-fábrica | adhd planner | adhd planner (US GB CA AU) | Untangled Planner US 11 · Althea Academy GB 10 [<7 d] | — |
+| 2026-12-07 | EN (lun) | exploración-huella | exam cram | exam cram (US GB CA AU) | Stelloway CA 10 · AU 11 [<7 d] | — |
+| 2026-12-07 | EN (lun) | exploración-huella | word-for-word scripts | word-for-word scripts (US GB CA AU) | ninguna | — |
+| 2026-12-07 | EN (lun) | exploración-molde | mushroom foraging | mushroom foraging (US GB CA AU) | ninguna | — |
+| 2026-12-07 | EN (lun) | exploración-molde | wild edible plants | wild edible plants (US GB CA AU) | Moreshort 12-25 [no verificada, advertorial] | — |
+| 2026-12-07 | EN (lun) | exploración-momento | first apartment checklist | first apartment checklist (US GB CA AU) | American Ready GB 16 [lead-gen probable] | — |
+| 2026-12-07 | EN (lun) | exploración-momento | eviction response template | eviction response template (US GB CA AU) | ninguna | — |

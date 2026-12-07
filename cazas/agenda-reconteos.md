@@ -93,3 +93,10 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-09 | pendiente | Obrino / HVAC Academy | 1395183823674041 | BR | Manual Visual VRF/VRV (tarjeta) | 22 / 23 de la oferta (API, Barrido Opus 06-12) | | PC · Barrido Opus 06-12 |
 | 2026-12-09 | pendiente | Maestrías Digitales | 1242730725591726 | US | math · science · grammar · finance · history maps (por landing) | 42/51 · 26/36 · 25/32 · 17/20 · 16/30 (web, Barrido Opus 06-12) | | PC · Barrido Opus 06-12 |
 | 2026-12-09 | pendiente | Healing with Carol | 853890677801541 | CA | 200+ Therapy Bundle (gratis; 🚫 gate C) | 32 / 43 (web, Barrido Opus 06-12) | | PC · Barrido Opus 06-12 |
+| 2026-12-10 | pendiente | Fluent Maps | 1291488517375234 | US | Speak It — Don't Just Study It (idiomas) | 9 / 33 | | EN 2026-12-07 |
+| 2026-12-10 | pendiente | Labdigital | 1332998043219880 | US | Tarot Map · Glamping Site Blueprint · Psychology Mastery Atlas | 5 · 12 · 8 activos (< 7 d) | | EN 2026-12-07 |
+| 2026-12-10 | pendiente | Creativo Digital | 1291119130753272 | US | planos de juguetes de madera | ≈ 8 activos (< 7 d) | | EN 2026-12-07 |
+| 2026-12-10 | pendiente | Clear Guides | 1311440805395222 | AU | HACCP / registro de enfriamiento | AU 20 · US 7 (< 7 d) | | EN 2026-12-07 |
+| 2026-12-10 | pendiente | Stelloway | 1303487969495929 | CA AU | Stop Making Your Own Patho Notes | CA 10 · AU 11 (< 7 d) | | EN 2026-12-07 |
+| 2026-12-10 | pendiente | Recurso Pack – Global | 1195784700274594 | US GB CA AU | Yoga anatomy for teachers | 13-16 activos (12-01) | | EN 2026-12-07 |
+| 2026-12-10 | pendiente | KINEA Yoga Anatomy | 1310441172163496 | CA AU | Yoga anatomy for teachers (tarjeta) | CA 28 · AU 27 activos sin contar | | EN 2026-12-07 |
