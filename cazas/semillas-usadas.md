@@ -1195,3 +1195,23 @@ nunca se reescribe.
 | 2026-12-07 | EN (lun) | exploración-molde | wild edible plants | wild edible plants (US GB CA AU) | Moreshort 12-25 [no verificada, advertorial] | — |
 | 2026-12-07 | EN (lun) | exploración-momento | first apartment checklist | first apartment checklist (US GB CA AU) | American Ready GB 16 [lead-gen probable] | — |
 | 2026-12-07 | EN (lun) | exploración-momento | eviction response template | eviction response template (US GB CA AU) | ninguna | — |
+| 2026-12-07 | BR (lun) | espejo | atlas psicoterapia | atlas psicoterapia (BR) | ninguna (1 ad) [hueco] | — |
+| 2026-12-07 | BR (lun) | espejo | projeto van camper | projeto van camper (BR) | ninguna (ads sueltos) [hueco] | — |
+| 2026-12-07 | BR (lun) | espejo | baixo escala visual | baixo escala visual (BR) | Bruno Vilela · THAIS Nogueira · Lab. Visual de Eletrônica [<4] | — |
+| 2026-12-07 | BR (lun) | vecino | mapas mentais fisioterapia | mapas mentais fisioterapia (BR) | Carlos Santos [ya cazado] · Fisioterapia pronta 2027 [<4] | — |
+| 2026-12-07 | BR (lun) | vecino | mapas mentais odontologia | mapas mentais odontologia (BR) | Mundo das Lembrancinhas [señal ya registrada] · Portal Odonto Cursos [gate: D] | — |
+| 2026-12-07 | BR (lun) | vocabulario | combo visual | combo visual (BR) | Mapas da Jeh · Sr. SMS [<4] | — |
+| 2026-12-07 | BR (lun) | operadores | caderno do acadêmico | caderno do acadêmico (BR) | Notion Estudos [ya cazado] · Biblioteca dos Professores 0 / 23 [<4] | — |
+| 2026-12-07 | BR (lun) | operadores | manual visual | manual visual (BR) | ~20 páginas de 1-3 ads de hoy [<4] | — |
+| 2026-12-07 | BR (lun) | exploración-fábrica | modelos de laudo | modelos de laudo (BR) | Katiane Castro 0 / 6 · PTAM · psicólogas [<4] | — |
+| 2026-12-07 | BR (lun) | exploración-fábrica | concurso Correios | concurso Correios (BR) | Biblioteca do Concurseiro (apostilas de concurso, local) [gate: local] | — |
+| 2026-12-07 | BR (lun) | exploración-fábrica | procedimento operacional padrão | procedimento operacional padrão (BR) | Leandro Bueno Contador · Odonto+ · Docedentista [WhatsApp] [<4] | — |
+| 2026-12-07 | BR (lun) | exploración-fábrica | checklist de obra | checklist de obra (BR) | Manual do Campo · Manual Profissional [ya cazados] | — |
+| 2026-12-07 | BR (lun) | exploración-fábrica | diagnóstico automotivo | diagnóstico automotivo (BR) | Bancada Técnica 0 / 33 [<4] | — |
+| 2026-12-07 | BR (lun) | exploración-fábrica | modelos segurança do trabalho | modelos segurança do trabalho (BR) | Sr. SMS 1 [<4] | — |
+| 2026-12-07 | BR (lun) | exploración-huella | numa página | numa página (BR) | Seu Material 0 / 13 · Editora Amaral [<4] (5.901 resultados, ruido de ficción) | — |
+| 2026-12-07 | BR (lun) | exploración-huella | fichas para imprimir | fichas para imprimir (BR) | Jardim do Mel 6 / 6 + 6 / 6 [vigilancia] · Estudos em Mapa [gate: local] · Pet Fichas 0 / 6 | — |
+| 2026-12-07 | BR (lun) | exploración-molde | dicionário visual enfermagem | dicionário visual enfermagem (BR) | ninguna activa (ALL: 1 ad de 2021) | — |
+| 2026-12-07 | BR (lun) | exploración-molde | scripts prontos vendas | scripts prontos vendas (BR) | Ivo D Coelho (WhatsApp) · Guia do Brás [<4] | — |
+| 2026-12-07 | BR (lun) | exploración-momento | modelos de currículo | modelos de currículo (BR) | Carreira Sob Medida · Jessica Fornecedores [<4] | — |
+| 2026-12-07 | BR (lun) | exploración-momento | kit bebê recém-nascido | kit bebê recém-nascido (BR) | Preparar Pai e Mãe 0 / 8 [<4] | — |

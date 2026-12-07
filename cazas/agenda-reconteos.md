@@ -112,3 +112,5 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-10 | pendiente | Camille Laurent | 1407481519105013 | BE | 3 ofertas por landing | 24/24 · 16/16 · 11/11 (07-12) | | PC · re-conteos vencidos 07-12 |
 | 2026-12-10 | pendiente | Business Explained | 105964635528739 | US | ebook de consulting (el quiz no suma) | 31 / 31 (07-12) | | PC · re-conteos vencidos 07-12 |
 | 2026-12-10 | pendiente | Northpage | 109412195383990 | JP | 9 ofertas por landing | therapy 40/47 · esthe 25/30 · ef 24/33 · 解剖 22/32 · swim 20/20 · 7step 20/20 · pilates 6/6 · rec 2/2 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Jardim do Mel | 1429553386898962 | BR | Guia Completo de Multiplicação de Colônias (`fichas para imprimir`) | 6 / 6 (07-12) | | BR B 2026-12-07 |
+| 2026-12-10 | pendiente | Jardim do Mel | 1429553386898962 | BR | 20 Projetos de Meliponários para Quintais Pequenos | 6 / 6 (07-12) | | BR B 2026-12-07 |
