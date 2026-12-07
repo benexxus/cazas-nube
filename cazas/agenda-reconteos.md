@@ -6,27 +6,27 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 
 | Fecha | Estado | Anunciante | page_id | País | Oferta (search_terms) | Antes | Ahora | Origen |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-06 | pendiente | Equilia | 1372790255922822 | CH | — (una sola oferta) | 183 / 224 · 29 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Acordes en Claro | 1205940002609789 | ES | bajo (landing elbajorevelado; la de guitarra no suma) | 154 / 166 · 25 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Labdigital | 1332998043219880 | US | van build | 117 / 125 · 19 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | KINEA / Didactalab | 1304154212788791 | IT | — (una sola oferta) | 79 / 79 · 17 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Labdigital | 1332998043219880 | US | anesthesia | 57 / 64 · 12 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Digital books | 1324311660754895 | US | farmstead | 48 / 55 · 9 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Sprachfluss-Karten | 1173721545831519 | DE | spanisch | 30 / 30 · 7 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Atril Estudio | 1282575998279080 | CO | psicología (la versión en inglés no suma) | 111 / 116 · 18 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Digital books | 1324311660754895 | US | neuromap | 50 / 55 · 10 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Sprachfluss-Karten | 1173721545831519 | DE | italienisch | 29 / 29 · 8 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Wren & Folio | 1512183731970548 | US | — (una sola oferta) | 32 / 36 · 7 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Visueller Therapie-Atlas | 1489239604267149 | DE | — (una sola oferta) | 48 / 75 · 22 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Camille Laurent | 1407481519105013 | BE | anatomie musculation (los packs bíblicos no suman) | 24 / 24 · 2 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Business Explained | 105964635528739 | US | consulting (solo la página del ebook; el quiz no suma) | 28 / 34 (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | セラピー · landing therapy-atlas-jp | 36 / 66 · 4 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | レク · landing ikiiki-rec-jp 🟣 | 30 / 32 · 2 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | ピラティス · landing lgjpilates-jp | 16 / 16 · 8 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | スイム · landing swimcoach-jp | 20 / 30 · 2 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | エステ · landing facial-esthe-jp | 20 / 30 · 2 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | 実行機能 · landing ef-shien-jp 🟣 | 20 / 33 · 2 tandas (03-12) | | PC · auditoría 03-12 |
-| 2026-12-06 | pendiente | Northpage | 109412195383990 | JP | 解剖学 · landing legestejuste-jp (👀 observación: valida con 2.ª tanda viva o 14+ d con 10+) | 20 / 24 · 1 tanda (03-12) | | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Equilia | 1372790255922822 | CH | — (una sola oferta) | 183 / 224 · 29 tandas (03-12) | **198 / 240** · 32 fechas · más vieja 23-10 (45 d) 📈 ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Acordes en Claro | 1205940002609789 | ES | bajo (landing elbajorevelado; la de guitarra no suma) | 154 / 166 · 25 tandas (03-12) | **164 / 173** · 27 fechas · más vieja 28-10 📈 ✅ (+ guitarra `mastilrevelado.shop` 11 / 24 ✅ nueva) | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Labdigital | 1332998043219880 | US | van build | 117 / 125 · 19 tandas (03-12) | **107 / 115** piso (117 / 125 con versiones) · 19 fechas · más vieja 07-10 · sin cambio ✅ (+ fisio 32 / 40, psicología `cli` 21 / 37, glamping 10 / 19, container 10 / 10, tarot 10 / 15 ✅ nuevas) | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | KINEA / Didactalab | 1304154212788791 | IT | — (una sola oferta) | 79 / 79 · 17 tandas (03-12) | **76 / 76** (79 / 79 con versiones) · 17 fechas · más vieja 18-10 · sin cambio ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Labdigital | 1332998043219880 | US | anesthesia | 57 / 64 · 12 tandas (03-12) | **55 / 67** · 13 fechas · más vieja 07-10 · sin cambio ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Digital books | 1324311660754895 | US | farmstead | 48 / 55 · 9 tandas (03-12) | **48 / 64** · 11 fechas · más vieja 15-10 · sin cambio ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Sprachfluss-Karten | 1173721545831519 | DE | spanisch | 30 / 30 · 7 tandas (03-12) | **21 / 25** (26 / 30 con versiones) · 8 fechas · más vieja 03-10 📉 ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Atril Estudio | 1282575998279080 | CO | psicología (la versión en inglés no suma) | 111 / 116 · 18 tandas (03-12) | **106 / 111** (111 / 116 con versiones) · 18 fechas · sin cambio ✅ (+ inglés 69 / 75, jornada 25 / 28, bordado 12 / 18 nuevas ✅) | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Digital books | 1324311660754895 | US | neuromap | 50 / 55 · 10 tandas (03-12) | **51 / 62** · 12 fechas · más vieja 29-10 · sin cambio ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Sprachfluss-Karten | 1173721545831519 | DE | italienisch | 29 / 29 · 8 tandas (03-12) | **19 / 31** (24 / 36 con versiones) · 9 fechas · más vieja 20-10 📉 ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Wren & Folio | 1512183731970548 | US | — (una sola oferta) | 32 / 36 · 7 tandas (03-12) | **32 / 32** · 7 fechas · más vieja 16-11 · sin cambio ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Visueller Therapie-Atlas | 1489239604267149 | DE | — (una sola oferta) | 48 / 75 · 22 tandas (03-12) | **62 / 79** · 25 fechas · más vieja 11-11 📈 ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Camille Laurent | 1407481519105013 | BE | anatomie musculation (los packs bíblicos no suman) | 24 / 24 · 2 tandas (03-12) | **24 / 24** · 2 fechas · más vieja 15-11 · sin cambio ✅ (+ packs bíblicos 16 / 16 y 11 / 11 ✅: sí suman) | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Business Explained | 105964635528739 | US | consulting (solo la página del ebook; el quiz no suma) | 28 / 34 (03-12) | **31 / 31** (34 con versiones) 📈 ✅ · el quiz, que no suma, 66 / 97 | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Northpage | 109412195383990 | JP | セラピー · landing therapy-atlas-jp | 36 / 66 · 4 tandas (03-12) | **40 / 47** (46 / 68 con versiones) · 9 fechas · más vieja 17-11 📈 ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Northpage | 109412195383990 | JP | レク · landing ikiiki-rec-jp 🟣 | 30 / 32 · 2 tandas (03-12) | **2 / 2** · 1 fecha · más vieja 30-11 📉 ⚪ (apagó la oferta) | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Northpage | 109412195383990 | JP | ピラティス · landing lgjpilates-jp | 16 / 16 · 8 tandas (03-12) | **6 / 6** · 4 fechas · más vieja 04-11 📉 🔵 | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Northpage | 109412195383990 | JP | スイム · landing swimcoach-jp | 20 / 30 · 2 tandas (03-12) | **20 / 20** · 2 fechas · más vieja 18-11 · sin cambio ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Northpage | 109412195383990 | JP | エステ · landing facial-esthe-jp | 20 / 30 · 2 tandas (03-12) | **25 / 30** · 4 fechas · más vieja 22-11 📈 ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Northpage | 109412195383990 | JP | 実行機能 · landing ef-shien-jp 🟣 | 20 / 33 · 2 tandas (03-12) | **24 / 33** · 6 fechas · más vieja 22-11 📈 ✅ | PC · auditoría 03-12 |
+| 2026-12-06 | hecho | Northpage | 109412195383990 | JP | 解剖学 · landing legestejuste-jp (👀 observación: valida con 2.ª tanda viva o 14+ d con 10+) | 20 / 24 · 1 tanda (03-12) | **22 / 32** · **4 fechas** · más vieja 21-11 📈 ✅ **valida** (la observación queda resuelta) | PC · auditoría 03-12 |
 | 2026-12-07 | pendiente | Church Sound EQ | 1452709891250933 | US GB CA AU | Stop EQing Blind (church-sound-eq.impultienda.ar) | US ≥ 40 · GB ≥ 41 (piso) · CA AU sin contar | | EN 2026-12-04 |
 | 2026-12-07 | pendiente | Ultimate Life OS | 258977330641466 | US | Cleaning Business Kit ≥ 18 · Book Tracker ≥ 18 · Travel Planner ≥ 14 | piso, 50 visibles | | EN 2026-12-04 |
 | 2026-12-07 | pendiente | Functional Medicine Fast Track | 170413810225595 | CA US GB AU | «The $791 Gift You Buy Yourself» $27 | CA 11 · US 9 · GB 7 · AU 7, todo del 12-04 (0 sobrev.) | | EN 2026-12-04 |
@@ -100,3 +100,15 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-10 | pendiente | Stelloway | 1303487969495929 | CA AU | Stop Making Your Own Patho Notes | CA 10 · AU 11 (< 7 d) | | EN 2026-12-07 |
 | 2026-12-10 | pendiente | Recurso Pack – Global | 1195784700274594 | US GB CA AU | Yoga anatomy for teachers | 13-16 activos (12-01) | | EN 2026-12-07 |
 | 2026-12-10 | pendiente | KINEA Yoga Anatomy | 1310441172163496 | CA AU | Yoga anatomy for teachers (tarjeta) | CA 28 · AU 27 activos sin contar | | EN 2026-12-07 |
+| 2026-12-10 | pendiente | Equilia | 1372790255922822 | CH | todas sus ofertas por landing | 198 / 240 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Acordes en Claro | 1205940002609789 | ES | bajo + guitarra por landing | 164 / 173 · 11 / 24 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Labdigital | 1332998043219880 | US | 7 ofertas por landing (`dgdownload.com`) | 107/115 · 55/67 · 32/40 · 21/37 · 10/19 · 10/10 · 10/15 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Digital books | 1324311660754895 | US | neuromap + farmstead por landing | 51 / 62 · 48 / 64 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | KINEA / Didactalab | 1304154212788791 | IT | Anatomia dello Yoga | 76 / 76 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Sprachfluss-Karten | 1173721545831519 | DE | 8 idiomas por landing | spanisch 21/25 · italienisch 19/31 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Atril Estudio | 1282575998279080 | CO | 15 landings (3 dominios) | psicología 106/111 · inglés 69/75 · jornada 25/28 · bordado 12/18 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Wren & Folio | 1512183731970548 | US | Circuit Bench | 32 / 32 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Visueller Therapie-Atlas | 1489239604267149 | DE | atlas terapéutico | 62 / 79 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Camille Laurent | 1407481519105013 | BE | 3 ofertas por landing | 24/24 · 16/16 · 11/11 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Business Explained | 105964635528739 | US | ebook de consulting (el quiz no suma) | 31 / 31 (07-12) | | PC · re-conteos vencidos 07-12 |
+| 2026-12-10 | pendiente | Northpage | 109412195383990 | JP | 9 ofertas por landing | therapy 40/47 · esthe 25/30 · ef 24/33 · 解剖 22/32 · swim 20/20 · 7step 20/20 · pilates 6/6 · rec 2/2 (07-12) | | PC · re-conteos vencidos 07-12 |
