@@ -719,6 +719,19 @@ BR 2026-11-20 (C operadores): nada que pase la vara; se barrió Packs & Moldes P
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-07: nada que pase la vara; se barrió atlas trastornos, planos granja, kit albacea, examen ENARM, apuntes odontología, 6 volúmenes, ebookky, farmaciamapeada, coctelería profesional, admisión UDG, preicfes, examen San Marcos, auxilio judicial, plan de negocio, pack de ebooks, apuntes pdf, mecánica de motos, electricidad automotriz, pérdida de una mascota, volver a estudiar de adulto (ninguna página nueva con 10+ sobrevivientes y gate limpio; las que tenían volumen caen por video o local).
+
+**Señales del día ES (7-dic, lun — C operadores + embudo 20)**
+- Italiano de un Vistazo 🇪🇸 35 / 59 (antes 25 / 28 el 12-05): sube; ya tiene tarjeta pendiente.
+- Alice Gomez 🇵🇪 ≥ 8 visibles con 7+ d en 50 / 73 est. (los 23 ocultos son más viejos); ya tiene tarjeta pendiente; títulos nuevos de ángulo (ciudadanía italiana B1), misma oferta.
+- Mapas de Fluidez 🇨🇴 ≥ 14 / 55 (antes 20 / 20): tanda nueva de 36 ads del 12-06, mismo título; ya tiene tarjeta pendiente.
+- Sienna Morel 🇨🇴 bajó a 0 activos (antes 15 / 27): apagada. Mente Académica 🇨🇴 ≥ 50 / 323, sin título nuevo.
+- Escuela de Mecánicos 🇪🇸 42 / 42 (66 d, electricidad automotriz, 28 cursos en video, US$ 15 Hotmart) y La Biblia de los Oficios 🇪🇸 7 / 16 (cerrajería automotriz): [gate: D video]. **Hueco de formato:** la demanda de electricidad y cerrajería automotriz está probada solo en video; el PDF de fichas está libre.
+- Molde «210 fichas de psicopatología» 🇨🇴🇲🇽🇪🇸🇨🇱🇵🇪: 6+ páginas nuevas en 5 días (PsychAtlas `1528155877040015`, Dra. Camila Torres, Atlas Visual, Psicopatología Sin Confusiones, Mesa Ligera 🇲🇽, Estudo Visual TTM), todas < 7 d: copia masiva del molde de Mente Académica; re-conteo 12-10.
+- Clara Moreira `1431014996766160` «Todas las pruebas, en una hoja» 🇪🇸 8 · 🇲🇽 6 ads de 12-06 (< 7 d); re-conteo 12-10.
+- Hueco: kit albacea (executor kit) 0 anuncios en CO MX ES CL PE (keyword `kit albacea`); planos granja 0.
+- Operador nuevo: Aprende con Guias Profesionales `1380966491766673` 🇨🇴 629 / 🇵🇪 306 activos, ~60 SKUs «54 fichas…» de ~2 ads cada uno, desde ~11-28: ninguna oferta con 4+.
+
 ES 2026-12-06: nada que pase la vara; se barrió planos camper / ahumador / gallinero, examen UNAM, oposiciones auxiliar administrativo, 6 bonos incluidos, modernkits, fluentmaps, vender en Mercado Libre, abrir escuela infantil, montar cafetería, negocio food truck, crianza de codornices, curso uñas acrílicas, garantía de 7 días, llega a tu email, códigos error refrigerador, plan 12 semanas, kit divorcio, kit mudanza (ninguna página con 4+ sobrevivientes en una oferta).
 
 **Señales del día ES (6-dic, dom — lint + embudo 20)**

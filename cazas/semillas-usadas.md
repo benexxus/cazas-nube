@@ -1215,3 +1215,23 @@ nunca se reescribe.
 | 2026-12-07 | BR (lun) | exploración-molde | scripts prontos vendas | scripts prontos vendas (BR) | Ivo D Coelho (WhatsApp) · Guia do Brás [<4] | — |
 | 2026-12-07 | BR (lun) | exploración-momento | modelos de currículo | modelos de currículo (BR) | Carreira Sob Medida · Jessica Fornecedores [<4] | — |
 | 2026-12-07 | BR (lun) | exploración-momento | kit bebê recém-nascido | kit bebê recém-nascido (BR) | Preparar Pai e Mãe 0 / 8 [<4] | — |
+| 2026-12-07 | ES (lun) | espejo | atlas trastornos | atlas trastornos (CO MX ES CL PE) | PsychAtlas · Dra. Camila Torres · Atlas Visual · Psicopatología Sin Confusiones · Mesa Ligera [<4, molde 210 fichas, re-conteo 12-10] · Felipe Santos [gate: A] | — |
+| 2026-12-07 | ES (lun) | espejo | planos granja | planos granja (CO MX ES CL PE) | ninguna [hueco] | — |
+| 2026-12-07 | ES (lun) | espejo | kit albacea | kit albacea (CO MX ES CL PE) | ninguna (ACTIVE 0 en los 5 países) [hueco] | — |
+| 2026-12-07 | ES (lun) | vecino | examen ENARM | examen ENARM (CO MX ES CL PE) | Mesa Ligera · Tu Examen · academias [<4] | — |
+| 2026-12-07 | ES (lun) | vecino | apuntes odontología | apuntes odontología (CO MX ES CL PE) | Paula Navarro 5 · Odonto com Will 1 [<4] | — |
+| 2026-12-07 | ES (lun) | vocabulario | 6 volúmenes | 6 volúmenes (CO MX ES CL PE) | Clara Moreira · Dr. Santiago Ferrer · Academia Visual Médica · Central de recursos [<4, todas < 7 d] · Atril Estudio [ya cazado] | — |
+| 2026-12-07 | ES (lun) | operadores | ebookky | ebookky (CO MX ES CL PE) | Ebookky «Atlas de Mapas de Sesión» 4-5 ads de 12-06 [<4] | — |
+| 2026-12-07 | ES (lun) | operadores | farmaciamapeada | farmaciamapeada (CO MX ES CL PE) | Estudia Sencillo [ya cazado] | — |
+| 2026-12-07 | ES (lun) | exploración-fábrica | coctelería profesional | coctelería profesional (CO MX ES CL PE) | Aprende con Guias Profesionales 2 · escuelas y bares [<4] | — |
+| 2026-12-07 | ES (lun) | exploración-fábrica | admisión UDG | admisión UDG (CO MX ES CL PE) | Edukopolis (curso) · Online Hub 0 activos [<4] | — |
+| 2026-12-07 | ES (lun) | exploración-fábrica | preicfes | preicfes (CO MX ES CL PE) | Grupo 500 (academia) [<4] | — |
+| 2026-12-07 | ES (lun) | exploración-fábrica | examen San Marcos | examen San Marcos (CO MX ES CL PE) | academias PE · Recurso Digital 360 · Tu Ingreso Resumido [WhatsApp] [<4] | — |
+| 2026-12-07 | ES (lun) | exploración-fábrica | auxilio judicial | auxilio judicial (CO MX ES CL PE) | Maestro del Temario ES 22 / 42 [gate: local] · Carolina RD 1 [<4] | — |
+| 2026-12-07 | ES (lun) | exploración-fábrica | plan de negocio | plan de negocio (CO MX ES CL PE) | Lanzamientos Digitales Pro PE 2 · Lucía Herrera 1 [<4] (ruido de microdramas) | — |
+| 2026-12-07 | ES (lun) | exploración-huella | pack de ebooks | pack de ebooks (CO MX ES CL PE) | Emprende Digital con Vir 14 [<4, PLR, < 7 d] · Master Pack Digital · Mundo Nova · Punto Educa [<4] | — |
+| 2026-12-07 | ES (lun) | exploración-huella | apuntes pdf | apuntes pdf (CO MX ES CL PE) | Valentina Ríos 11 · Paula Navarro 5 · PharmaSystem [<4, < 7 d] · Atril Estudio [ya cazado] | — |
+| 2026-12-07 | ES (lun) | exploración-molde | mecánica de motos | mecánica de motos (CO MX ES CL PE) | Fenix Library ES 13 (12-05) · Mecánica sin Secretos [<4, < 7 d] · Instituto LATAM CL 11 [gate: D curso] | — |
+| 2026-12-07 | ES (lun) | exploración-molde | electricidad automotriz | electricidad automotriz (CO MX ES CL PE) | Escuela de Mecánicos ES 42 / 42 [gate: D video] · La Biblia de los Oficios ES 7 / 16 [gate: D video] | — |
+| 2026-12-07 | ES (lun) | exploración-momento | pérdida de una mascota | pérdida de una mascota (CO MX ES CL PE) | ninguna (servicios y diplomados) [<4] | — |
+| 2026-12-07 | ES (lun) | exploración-momento | volver a estudiar de adulto | volver a estudiar de adulto (CO MX ES CL PE) | ninguna (ruido de microdramas) [<4] | — |

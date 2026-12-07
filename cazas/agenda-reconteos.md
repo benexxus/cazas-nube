@@ -114,3 +114,5 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-10 | pendiente | Northpage | 109412195383990 | JP | 9 ofertas por landing | therapy 40/47 · esthe 25/30 · ef 24/33 · 解剖 22/32 · swim 20/20 · 7step 20/20 · pilates 6/6 · rec 2/2 (07-12) | | PC · re-conteos vencidos 07-12 |
 | 2026-12-10 | pendiente | Jardim do Mel | 1429553386898962 | BR | Guia Completo de Multiplicação de Colônias (`fichas para imprimir`) | 6 / 6 (07-12) | | BR B 2026-12-07 |
 | 2026-12-10 | pendiente | Jardim do Mel | 1429553386898962 | BR | 20 Projetos de Meliponários para Quintais Pequenos | 6 / 6 (07-12) | | BR B 2026-12-07 |
+| 2026-12-10 | pendiente | PsychAtlas | 1528155877040015 | CO | 210 fichas visuales de psicopatología (`atlas trastornos`) | 3 ads (12-07) | | ES C 2026-12-07 |
+| 2026-12-10 | pendiente | Clara Moreira | 1431014996766160 | ES | «Todas las pruebas, en una hoja» (`6 volúmenes`) | 8 ads ES · 6 MX (12-06) | | ES C 2026-12-07 |
