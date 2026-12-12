@@ -122,6 +122,18 @@ producimos · lead-gen a llamada · catálogo de terceros · producto físico ·
 **Modelamos productos, no marcas.** Desde la nube, lo que no se pudo verificar se dice
 («embudo no verificado desde la nube»), nunca se inventa.
 
+- **Original o clon (Carlos, 2026-12-12; PC y nube). No elimina: decide a quién se modela.** Sobre cada
+  candidato que pasó la vara y el gate: `ads_library_search` con `search_terms: "<nombre del producto,
+  2-3 palabras que se repiten>"`, `ad_active_status: ALL`, sin `page_ids`, en los países de su idioma.
+  Mismo operador = comparte pie de página, email, dominio o checkout (sus fanpages suman). Clon = **el
+  mismo producto** en otro operador, no un producto parecido del nicho. **Original = el que arrancó
+  primero** (fecha del anuncio más viejo, reloj de entrega); con menos de 14 días de diferencia, el que
+  tiene más sobrevivientes 7+ días. En la tarjeta va una línea: «Original» · «Clon de <página> (original
+  desde <fecha>)» con su link de la Library · «Clon: por verificar». Si es clon: en la PC se modela el
+  original, salvo que el original falle el gate (entonces sigue el clon, si pasa la vara solo). **La
+  rutina no cambia de candidato**: lo anota y Carlos decide en «procesá la bandeja». Lo que no se
+  resuelve con la API va a «Para re-contar en la PC» con el motivo «original vs. clon».
+
 ## 4. Score de 4 señales (solo si pasa el gate)
 
 ① longevidad: sobrevivientes a **45+ días** · ② volumen: **50+** sobrevivientes, un

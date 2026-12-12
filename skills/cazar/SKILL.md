@@ -306,6 +306,8 @@ Para cada candidato, partir sus ads activos en dos grupos usando `ad_creation_ti
 >
 > **Cómo se detecta:** varios dominios o subdominios de destino, varios productos, varios avatares que no se solapan. Agrupar por `ad_creative_link_title` y por dominio de destino antes de contar.
 >
+> **Y se confirma con la landing abierta (Carlos, 2026-12-05):** *«Es importante revisar las landings para asegurarnos que los operadores no tengan varias ofertas o productos diferentes.»* Un mismo dominio puede vender varios productos. Se hace en la PC (la nube no abre landings) y solo para páginas con **10+ anuncios en total** en el país: si la página entera no llega a 10, ninguna oferta suya pasa. **Una visita por landing**, que sirve también para el gate y para el link del informe — ver «Re-conteo en la PC».
+>
 > **Caso real (caza profesiones, 5-nov-2026):** *The Ascent Club* 🇺🇸 se entregó como **candidata A con ~160 anuncios activos y 38 días de longevidad**. Pero esos 160 estaban repartidos entre **~20 verticales** (ajedrez, atletismo, patinaje, lucha, vela, remo, STEM, ESL, terapia ocupacional, breathwork, estudio bíblico…), cada una con su subdominio, su producto y su avatar: **~5-8 anuncios por oferta**, o sea Nivel 1, no whale. **Lo detectó el usuario, no la caza.**
 >
 > Un anunciante así valida **un modelo de negocio de portafolio** (producción en serie del mismo esqueleto sobre muchos avatares chicos), que es lo contrario de lo que buscamos: **una sola oferta con demanda probada para escalar**. Se archiva por sus ángulos, no se modela.
@@ -469,6 +471,43 @@ traduce a otro mercado sin reescribir el contenido?*
 - Lo que no escala es **el contenido, no el país**: ver [[ningun-pais-se-descarta]].
 - Va a la cosecha (Paso 4) como cualquier descarte. El ángulo y el formato se rescatan aunque la oferta no
   sirva. Ejemplo: *«Cientos de páginas… o un mapa»*, rescatado de Mapa Fiscal.
+
+### Chequeo fijo — ¿Es el original o un clon? (Carlos, 2026-12-12; PC y nube)
+
+Sale del Manual de caza de Sin Filtros (parámetro 3, «siempre modelás el original, nunca el clon»).
+**No es eliminatorio y no toca la vara:** decide **a quién se modela**. Corre sobre cada candidato que ya
+pasó la vara y el gate.
+
+1. **Huella del producto:** el nombre que se repite en todos sus anuncios (2-3 palabras, no el gancho),
+   el dominio de la landing y el título del entregable.
+2. **Buscar a los otros:** `ads_library_search` con `search_terms: "<nombre>"`, `ad_active_status: ALL`,
+   sin `page_ids`, en los países del idioma del producto, `limit: 50`. En la PC, además, el dominio en la
+   Library web (país «Todos», «Todos los anuncios»). Si la oferta está traducida, también el nombre en
+   esos idiomas.
+3. **Separar operadores:** es el mismo operador si comparte pie de página, email, dominio o checkout
+   ([[oferta-traducida-cuenta-una]]); sus fanpages suman. Todo lo demás es otro operador. **Clon es el
+   mismo producto** (mismo entregable y promesa, mismo nombre o landing calcada), no un producto parecido
+   del mismo nicho: eso va al veredicto de competencia.
+4. **Medir a cada operador distinto:** fecha del anuncio más viejo de esa oferta (con `ALL`, reloj de
+   entrega), sobrevivientes 7+ días en el país y el creativo más repetido.
+5. **Veredicto:** el **original** es el que arrancó primero. Si las señales no coinciden (uno más viejo,
+   otro con más anuncios), **manda la fecha del anuncio más viejo**. Si entre las dos fechas hay **menos
+   de 14 días**, decide quién tiene **más sobrevivientes 7+ días**. Sin otros operadores = «original, sin
+   clones».
+
+| Resultado | Qué se hace |
+|---|---|
+| El candidato es el original | Sigue igual. Se anotan los clones: cuántos y qué páginas |
+| El candidato es un clon y el original pasa el gate | **Se modela el original**: pasa a ser la fila del candidato, con sus números. El clon queda anotado como señal de demanda |
+| El candidato es un clon y el original **falla el gate** (marca personal real, WhatsApp, local…) | **El clon sigue**, si pasa la vara solo. Se anota «original: <página>, falla <filtro>»: prueba que el producto se vende sin esa marca |
+| No se pudo resolver (el nombre no trae nada, tope de 50, fechas dudosas) | «Clon: por verificar». No frena al candidato |
+
+En la tarjeta, ficha o informe va una línea: **«Original»** · **«Clon de <página> (original desde
+<fecha>)»** · **«Clon: por verificar»**, con el link de la Library de cada operador.
+
+**En la nube:** se hace solo con la API (paso 2 sin la Library web). Lo que no se resuelve va a
+«🔎 Para re-contar en la PC» con el motivo «original vs. clon». La rutina **no cambia de candidato**:
+si encuentra que es un clon, lo anota en la tarjeta y Carlos decide en «procesá la bandeja».
 
 ## Señales de winner — escalera de certeza
 
@@ -679,7 +718,11 @@ scroll y la extracción corren solos dentro de la página, así que el modelo no
    script viejo; lee la interfaz en español o en inglés). El corte de 7 días lo calcula con la fecha del día.
    Leer los scripts del disco con Read **una vez por sesión**, no reescribirlos.
 
-**Después del conteo:** la landing de cada oferta que pasa se abre con Firecrawl **en dos partes**
+**Antes de cerrar el conteo (2026-12-05):** agrupar por dominio y título; en las páginas con **10+
+anuncios en total** en el país, abrir la landing de cada grupo para confirmar que es un solo producto, y
+recién ahí contar. Esa visita es la misma del paso siguiente: **una sola por landing**.
+
+**La lectura de la landing:** la de cada oferta que pasa se abre con Firecrawl **en dos partes**
 (probado el 2026-11-29: la lectura `query` sola no trae el pie de página, que es donde aparece la
 marca personal):
 1. `formats: ["query"]`, `mode: "directQuote"` → qué recibe el comprador, precios, checkout,
@@ -703,6 +746,8 @@ que da siempre el mismo resultado. Python real: `C:\Users\Carlos\AppData\Local\P
 | [scripts/simbolos.py](scripts/simbolos.py) | cambiar un símbolo de la [[leyenda]] en todo lo vivo (nunca RAW/ ni log.md), pares a la vez para intercambios, con contexto y texto protegido | sin `--aplicar` simula; ver la ayuda del archivo |
 | [scripts/nube-sync.sh](scripts/nube-sync.sh) | clon/pull de `benexxus/cazas-nube` → comando → skill PC → repo → commit → push → verifica `origin/main` | `SCRATCH=<scratchpad> bash nube-sync.sh "<mensaje>" <comando>` |
 | [scripts/extraer-landing.js](scripts/extraer-landing.js) | precios, páginas, bumps, marca, testimonios en chat y salida a WhatsApp / LINE / Kakao de una landing en ~400 tokens | si `precios` sale vacío, recién ahí leer la página entera |
+| [scripts/lint_vocabulario.py](scripts/lint_vocabulario.py) | términos retirados de la sección Vocabulario de la [[leyenda]] en todo lo vivo (nunca RAW/ ni log.md) + índice de memoria ↔ archivos; no cambia nada | `lint_vocabulario.py <memoria> Cerebro/wiki .claude/skills` después de cada cambio de vocabulario (2026-12-05) |
+| [scripts/historial_termino.py](scripts/historial_termino.py) | cuándo y por qué apareció o cambió un término: una línea por entrada del log que lo menciona | `historial_termino.py Cerebro/log.md "oferta × país" tandas` (2026-12-05) |
 
 - **La leyenda única** de símbolos vive en `Cerebro/wiki/estrategias/leyenda.md`; un cambio de símbolo
   empieza ahí.
@@ -757,7 +802,8 @@ Cerrar con el veredicto (ENTRAR / SUBNICHO / DESCARTAR / WHALE) y, si aplica, el
 
 Además van los dos chequeos fijos, también eliminatorios: **WhatsApp afuera** (venta por WhatsApp, LINE,
 KakaoTalk o mensaje directo) y **local, no escala** (ley, impuestos, trámites o examen de un solo país,
-Carlos 2026-12-02).
+Carlos 2026-12-02). Y uno que no elimina, solo decide a quién se modela: **original o clon** (Carlos,
+2026-12-12; ver «Chequeo fijo — ¿Es el original o un clon?»).
 
 Si falla uno, queda afuera **por más score que sacaría**. Un whale de 1.000 ads con marca personal, un advertorial que no vende nada, o una oferta de 41/41 sobrevivientes y 77 días que entrega **video**, NO son candidatos.
 
