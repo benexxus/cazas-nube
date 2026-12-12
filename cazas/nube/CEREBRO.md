@@ -122,17 +122,53 @@ producimos · lead-gen a llamada · catálogo de terceros · producto físico ·
 **Modelamos productos, no marcas.** Desde la nube, lo que no se pudo verificar se dice
 («embudo no verificado desde la nube»), nunca se inventa.
 
-- **Original o clon (Carlos, 2026-12-12; PC y nube). No elimina: decide a quién se modela.** Sobre cada
-  candidato que pasó la vara y el gate: `ads_library_search` con `search_terms: "<nombre del producto,
-  2-3 palabras que se repiten>"`, `ad_active_status: ALL`, sin `page_ids`, en los países de su idioma.
-  Mismo operador = comparte pie de página, email, dominio o checkout (sus fanpages suman). Clon = **el
-  mismo producto** en otro operador, no un producto parecido del nicho. **Original = el que arrancó
-  primero** (fecha del anuncio más viejo, reloj de entrega); con menos de 14 días de diferencia, el que
-  tiene más sobrevivientes 7+ días. En la tarjeta va una línea: «Original» · «Clon de <página> (original
-  desde <fecha>)» con su link de la Library · «Clon: por verificar». Si es clon: en la PC se modela el
-  original, salvo que el original falle el gate (entonces sigue el clon, si pasa la vara solo). **La
-  rutina no cambia de candidato**: lo anota y Carlos decide en «procesá la bandeja». Lo que no se
-  resuelve con la API va a «Para re-contar en la PC» con el motivo «original vs. clon».
+- **Original o clon (Carlos, 2026-12-12; PC y nube). No elimina: decide a quién se modela.** Copia exacta de la skill `cazar` (no se edita acá: lo escribe `bloques.py`):
+
+<!-- regla:original-vs-clon -->
+Sale del Manual de caza de Sin Filtros (parámetro 3: siempre se modela el original, nunca el clon).
+**No es eliminatorio y no toca la vara:** decide **a quién se modela**. Corre sobre cada candidato que ya
+pasó la vara y el gate. *Fuente única: la skill `cazar`; la wiki y `CEREBRO.md` son copias que escribe
+`scripts/bloques.py`. Se cambia acá y se corre el script, nunca a mano en las copias.*
+
+1. **Huella:** nombre del producto (2-3 palabras que se repiten en todos sus anuncios, no el gancho),
+   dominio de la landing y título del entregable.
+2. **Buscar a los otros:** `ads_library_search` por el nombre, `ad_active_status: ALL`, sin `page_ids`,
+   en los países del idioma del producto, `limit: 50`; **guardar cada respuesta en un JSON**. En la PC,
+   además, el dominio en la Library web.
+3. **¿Es el mismo producto?** Clon solo si cumple **2 de estas 4**: ① mismo nombre de producto
+   (2+ palabras) · ② mismo titular o promesa en la landing · ③ mismo entregable (título o portada) ·
+   ④ precio dentro de ±20 %. Si no llega a 2, es un producto parecido del nicho: va al veredicto de
+   competencia, no acá.
+4. **¿Mismo operador?** Comparte pie de página, email, dominio o checkout
+   ([[oferta-traducida-cuenta-una]]): sus fanpages suman.
+5. **Veredicto, siempre con el script** (nunca a mano):
+   `python -I scripts/original_vs_clon.py <json...> --candidato <page_id> --pais <XX> --hoy <AAAA-MM-DD> --mismo <id,id>`
+   Devuelve la tabla por operador y la línea para la tarjeta.
+
+| Parámetro | Valor | Origen |
+|---|---|---|
+| Quién es el original | El que arrancó primero, con más anuncios, días y gasto | Mentor |
+| Si las señales no coinciden | Manda la fecha del anuncio más viejo (reloj de entrega) | Propuesto, aceptado el 12-12 |
+| Fechas a menos de 14 días | Decide quién tiene más sobrevivientes 7+ días | Propuesto, aceptado el 12-12 · **a revisar con los primeros 10 casos** |
+| Mismo producto | 2 de 4 señales (paso 3) | Propuesto en la auditoría del 12-12 |
+| Si el candidato es un clon | **«Modelar el original»** | Carlos, 12-12 |
+| Si el original falla el gate | **«El clon sigue»**, si pasa la vara solo | Carlos, 12-12 |
+| Dónde corre | **«PC y nube»** | Carlos, 12-12 |
+
+| Resultado | Qué se hace |
+|---|---|
+| Original | Sigue igual. Se anotan los clones: cuántos y qué páginas |
+| Clon y el original pasa el gate | **Se modela el original**: pasa a ser la fila del candidato, con sus números. El clon queda como señal de demanda |
+| Clon y el original **falla el gate** (marca personal real, WhatsApp, local…) | **El clon sigue**, si pasa la vara solo. Se anota «original: <página>, falla <filtro>» |
+| No se pudo resolver (sin resultados, tope de 50, fechas dudosas) | «Clon: por verificar». No frena al candidato |
+
+En la tarjeta, ficha o informe va la línea del script: **«Original»** · **«Clon de <página> (original
+desde <fecha>)»** · **«Clon: por verificar»**, con el link de la Library de cada operador.
+
+**En la nube:** solo con la API (sin la Library web). La rutina **no cambia de candidato**: anota la línea
+y Carlos decide en «procesá la bandeja». Lo que no resuelve va a «Para re-contar en la PC» con el motivo
+«original vs. clon».
+<!-- /regla:original-vs-clon -->
 
 ## 4. Score de 4 señales (solo si pasa el gate)
 
