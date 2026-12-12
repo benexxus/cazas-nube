@@ -62,6 +62,16 @@ También se usa el **navegador (Browser MCP o Chrome MCP)** para el Paso 3 · Fi
 
 ## Paso 1 — Barrido en los 25 mercados
 
+<!-- regla:brasil-solo-fuente -->
+**🇧🇷 Brasil es solo FUENTE, no mercado de venta** (Carlos, 2026-12-12: *«Brasil por ahora no va como
+mercado de venta para nosotros tampoco»*). Se sigue barriendo y cazando ahí —es la cuna de las olas
+low-ticket y muestra lo que después llega a los demás—, pero **no se lanza ningún producto en 🇧🇷**:
+`pais-supremo` no lo propone, el hueco de arbitraje ④ no lo cuenta como destino y no entra en la
+prioridad de destino. No es un descarte del país ([[ningun-pais-se-descarta]]): se sigue midiendo, y
+es «por ahora»: solo Carlos lo cambia. *Fuente única: la skill `cazar`; las copias las escribe
+`scripts/bloques.py`.*
+<!-- /regla:brasil-solo-fuente -->
+
 ⚠️ La tool **solo permite INCLUIR países, no excluirlos**. El mercado se elige con dos palancas: (a) keywords en el idioma de cada mercado y (b) la lista de países del bloque.
 
 Llamar a `ads_library_search` con:
@@ -676,7 +686,7 @@ con ese hueco como diferencial, y así se entrega.
 ## (Opcional) Arbitraje multi-mercado
 
 Si encontrás un winner fuerte, chequeá si el mismo ángulo está libre en otro mercado. Repetir la búsqueda con `countries: ["<ISO-2>"]` traduciendo el término:
-- 🇧🇷 Brasil (`["BR"]`) — **la cuna de las olas low-ticket → mercado FUENTE.** Lo que se ve
+- 🇧🇷 Brasil (`["BR"]`) — **la cuna de las olas low-ticket → solo FUENTE, no destino (Paso 1).** Lo que se ve
   acá llega a los demás después
 - 🇨🇴 🇲🇽 🇪🇸 🇨🇱 🇵🇪 — el bloque hispano
 - 🇺🇸 🇬🇧 🇨🇦 🇦🇺 — el bloque inglés

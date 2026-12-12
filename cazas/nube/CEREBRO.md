@@ -54,6 +54,18 @@ evidencia.
 - **Se cuenta por OFERTA, no por anunciante.** Un anunciante con 20 verticales de 5-8
   anuncios no es un winner: es un portafolio (caso *The Ascent Club*).
 
+## 1-bis. 🇧🇷 Brasil solo fuente (Carlos, 2026-12-12; copia exacta de la skill `cazar`, no se edita acá)
+
+<!-- regla:brasil-solo-fuente -->
+**🇧🇷 Brasil es solo FUENTE, no mercado de venta** (Carlos, 2026-12-12: *«Brasil por ahora no va como
+mercado de venta para nosotros tampoco»*). Se sigue barriendo y cazando ahí —es la cuna de las olas
+low-ticket y muestra lo que después llega a los demás—, pero **no se lanza ningún producto en 🇧🇷**:
+`pais-supremo` no lo propone, el hueco de arbitraje ④ no lo cuenta como destino y no entra en la
+prioridad de destino. No es un descarte del país ([[ningun-pais-se-descarta]]): se sigue midiendo, y
+es «por ahora»: solo Carlos lo cambia. *Fuente única: la skill `cazar`; las copias las escribe
+`scripts/bloques.py`.*
+<!-- /regla:brasil-solo-fuente -->
+
 ## 2. Cómo se cuenta sin engañarse (correcciones de método ya pagadas)
 
 1. **El barrido tiene dos pasos.** Paso 1: `search_terms` → solo sacás `page_id` y nombres
