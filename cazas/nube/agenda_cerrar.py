@@ -20,6 +20,16 @@ def bandera(pais):
     return "".join(chr(0x1F1E6 + ord(c) - 65) for c in p) if len(p) == 2 and p.isalpha() else pais
 
 
+def segundo(fecha, estado, antes, hoy):
+    """🟡 y 🔵 se re-cuentan a los 3 y 7 días de la medición (Carlos, 2026-12-22): (próxima fecha o None, estado)."""
+    if estado.startswith("pendiente 7d"):
+        return None, ""                                               # ya tuvo los dos
+    m = re.search(r"\d+", antes)
+    if m and int(m.group()) >= 10:                                    # recién baja de 10: arranca sus dos re-conteos
+        return hoy + datetime.timedelta(3), "pendiente"
+    return max(fecha + datetime.timedelta(4), hoy + datetime.timedelta(1)), "pendiente 7d"   # fecha = medición + 3
+
+
 def veredicto(s, a, hoy, joven):
     """Tabla de cazas/nube/prompts/reconteos.md: (emoji y texto, próxima fecha o None)."""
     if s >= 10: return "✅ sigue", hoy + datetime.timedelta(3)
@@ -46,12 +56,15 @@ def main(a):
     c = [x.strip() for x in lineas[linea - 1].strip().strip("|").split("|")]
     if len(c) != 9 or not c[1].startswith("pendiente"):
         sys.exit(f"La línea {linea} no es una fila pendiente de 9 columnas: {lineas[linea - 1][:120]}")
-    fecha, _, quien, pid, pais, oferta, antes, _, origen = c
+    fecha, estado, quien, pid, pais, oferta, antes, _, origen = c
     v, prox = veredicto(s, act, hoy, joven)
+    sig = "pendiente"
+    if 4 <= s <= 9:
+        prox, sig = segundo(D(fecha), estado, antes, hoy)
     ahora = f"{s} / {act} {v} · {tandas} tandas" + (f" · {nota}" if nota else "")
     lineas[linea - 1] = "| " + " | ".join([fecha, f"hecho {hoy}", quien, pid, pais, oferta, antes, ahora, origen]) + " |"
     if prox:
-        nueva = "| " + " | ".join([prox.isoformat(), "pendiente", quien, pid, pais, oferta, f"{s} / {act}", "—",
+        nueva = "| " + " | ".join([prox.isoformat(), sig, quien, pid, pais, oferta, f"{s} / {act}", "—",
                                    f"reconteos {hoy}"]) + " |"
         while lineas and lineas[-1] == "":
             lineas.pop()

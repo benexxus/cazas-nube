@@ -171,6 +171,7 @@ navegador; acá no hay navegador y el disco es un clon de git.
 - **Agenda de re-conteos (desde el 2026-12-03):** cada señal 🟡 🔵 u observación que lleve fecha de re-conteo
   suma además **una fila por oferta × país** al final de la tabla de `cazas/agenda-reconteos.md` (fecha ·
   `pendiente` · anunciante · page_id · país · oferta / search_terms · conteo de hoy · — · tu sesión y fecha).
+  Fecha: hoy + 3. En 🟡 y 🔵 el segundo re-conteo, a los 7 días, lo abre solo `agenda_cerrar.py`.
   La rutina RECONTEOS (domingos 07:15, semanal) re-cuenta todo lo vencido desde la corrida anterior.
 - Si nadie pasa la vara: **una sola línea** («<XX> <fecha>: nada que pase la vara; se barrió X, Y, Z»). Nunca
   rellenar.
@@ -233,7 +234,7 @@ subagentes de la Etapa 1** (es el trabajo útil de §7.3).
    | **2. Tema vecino** | 2 | El mismo molde ganador sobre un tema de al lado | Carrera, profesión, examen o momento de vida contiguo (atlas de fisioterapia → odontología → veterinaria → podología). Temas de `semillas.md` §3-4. Incluye la perforación de nodos `virgen` (§5) |
    | **3. Vocabulario del ganador** | 1 | Otros operadores que usan la misma receta de copy | Las palabras que se repiten en los anuncios sobrevivientes de los ganadores: patrón del nombre («in pictures», «Mapped™», «Visuell»), estructura de oferta («6 volumes + 5 bonuses», «pago único», «+350 mapas»). «six volumes bonuses» ya dio 2 «pasa» |
    | **4. Red de operadores** | 2 | SKUs nuevos y hermanos de operadores conocidos | Nombres de producto y subdominios de «Ofertas conocidas» de `cola.md`, `impultienda` + tema del operador. Es aparte de la ronda de la Etapa 0, que va por `page_ids` |
-   | **5. Exploración** | **12** | Territorio nuevo, para no quedarnos solo en lo conocido | `semillas.md` (huellas §1, molde × tema §2-3, momentos §4), con la regla de §0: nunca usadas primero, ninguna antes de 7 días |
+   | **5. Exploración** | **12** | Territorio nuevo, para no quedarnos solo en lo conocido | `semillas.md` (huellas §1, molde × tema §2-3, momentos §4), con la regla de §0: nunca usadas primero, ninguna antes de 15 días (3 si trajo anuncios pero ninguna página con 10+), las que dieron cero no vuelven |
 
    - **Las 12 de exploración, contra el encierro en un molde** (Carlos, 2026-11-29: «No quiero que el método
      nos encierre en el mismo molde. Quiero descubrir cosas nuevas y diferentes»):

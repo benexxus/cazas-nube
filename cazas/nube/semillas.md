@@ -7,22 +7,24 @@ en `cazas/semillas-usadas.md`, para no repetir.
 
 ## 0. Cómo se usa (cada corrida, en la Etapa 1 de `NUBE.md` §7)
 
-1. **Una keyword no se repite antes de 7 días, y las nunca usadas van primero** (orden de Carlos,
-   2026-11-21: buscar productos y nichos que no tocamos, sin repetir keywords muy seguido). Antes de
+1. **Una keyword no se repite antes de 15 días, las nunca usadas van primero y las que dieron cero no vuelven**
+   (orden de Carlos, 2026-12-22; reemplaza los 7 días del 2026-11-21: buscar productos y nichos que no tocamos, sin repetir keywords muy seguido). Antes de
    elegir cada semilla, fijate cuándo se usó por última vez, en cualquier sesión, también antes de este
    archivo: `grep -rin -- "<keyword>" cazas/cola.md cazas/semillas-usadas.md RAW/cazas-auto/`. La fecha
    sale de la fila (cola y semillas-usadas) o del nombre del archivo (`RAW/cazas-auto/YYYY-MM-DD-...`);
    vale la más reciente. **Para las huellas de §1, `python3 cazas/nube/indice-cazas.py semillas <Idioma>` hace
    este mismo cruce de una vez** y las devuelve ordenadas (las fechas futuras de la cola, que son agenda, no cuentan).
    - **No aparece** → nunca se usó: es la mejor semilla.
-   - **Última vez hace 7+ días** → se puede volver a usar, pero solo cuando no quedan nunca usadas de
+   - **Alguna vez dio «cero activo»** → no vuelve.
+   - **Última vez trajo anuncios pero ninguna página con 10+ activos** → se revisa de nuevo a los 3 días (Carlos, 2026-12-22).
+   - **Última vez con alguna página de 10+, hace 15+ días** → se puede volver a usar, pero solo cuando no quedan nunca usadas de
      ese tipo. Al repetirla, mirá sobre todo las páginas que no salieron la vez anterior.
-   - **Última vez hace menos de 7 días** → saltala.
+   - **Todavía no cumplió su plazo (3 o 15 días)** → saltala.
 2. Desde el 2026-11-29 este archivo alimenta sobre todo el **motor 5, exploración: 12 keywords por corrida** (60 por día entre las 5 sesiones; reparto 4 huellas · 4 molde × tema · 4 momentos, fuera de los moldes que ya ganaron) (`NUBE.md` §7, Etapa 1), más los temas que usan los motores 2 (tema vecino, §3-4) y 1 (espejo). Si un motor no tiene materia prima, sus keywords salen de acá. Las 12 de exploración se eligen así, en el idioma nativo de tu mercado (lo de abajo era el reparto de las 20 semillas de antes; hoy se aplica en proporción):
    - **Si tu idioma tiene lista en §5 (fábrica de keywords): 6 de §5** marcadas «exploración», nunca usadas
      primero · **2 huellas** de §1 · **2 molde × tema** (§2 × §3) · **2 momentos** (§4).
    - **Si tu idioma no tiene lista en §5: 4 huellas · 4 molde × tema · 4 momentos.**
-   - En todos los casos, primero las nunca usadas, después las de 7+ días, la más vieja primero. Un tema que
+   - En todos los casos, primero las nunca usadas, después las que cumplieron su plazo, la más vieja primero. Un tema que
      ya es nodo en `cazas/cola.md` o que cae en un molde que ya ganó no cuenta: saltalo.
    - **Las de §5 marcadas «vecino»** (exámenes y concursos con fecha) son materia prima del **motor 2**: van
      antes que los temas de §3.
@@ -256,7 +258,7 @@ En español; cada sesión los pasa a su idioma nativo. **Saltá los que ya son n
   organización de la boda, divorcio y custodia, finanzas en pareja.
 
 **Sumados el 2026-11-23 para EN y ES (pedido de Carlos: nichos y productos que todavía no tocamos).**
-Ninguno es nodo de la cola. Van primero que los grupos de arriba en EN y ES, con la misma regla de 7 días.
+Ninguno es nodo de la cola. Van primero que los grupos de arriba en EN y ES, con la misma regla de 15 días.
 Los marcados 🇺🇸 solo existen en EE. UU.: en GB, CA y AU se buscan con su equivalente local o se saltan.
 - **Exámenes de salud y oficio (EN):** NCLEX 🇺🇸, CNA exam 🇺🇸, phlebotomy, medical coding, EMT, ASVAB 🇺🇸,
   GED 🇺🇸, HVAC certification, electrician exam (solo como examen; el oficio ya es nodo).

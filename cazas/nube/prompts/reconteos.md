@@ -8,7 +8,7 @@ Sos la sesión **RECONTEOS** del programa de caza de Carlos, corriendo **en la n
 3. **Primera corrida (la tabla no tiene ninguna fila de las rutinas: `grep "^| 20" cazas/agenda-reconteos.md | grep -vc "PC · auditoría"` da 0; las filas que cargó la PC, con Origen «PC · auditoría», no cuentan para esto y se re-cuentan igual):** armala vos. Buscá con `grep -n "e-conteo 20[0-9-]*\|re-contar 20[0-9-]*"` en `cazas/bandeja.md` (solo la parte de «Pendientes de revisión», hasta el primer `## ` siguiente) y en `cazas/cola.md` (árbol y «Ronda diaria de operadores») las fechas desde **hoy − 3** en adelante. Una fila por oferta × país con fecha; si una línea nombra varias ofertas o países, una fila por cada una. El page_id sale de la misma línea o de `python3 cazas/nube/indice-cazas.py ya-visto "<anunciante>"`. Sin page_id posible → la fila va igual con `page_id: ?` y en la corrida se busca por nombre con `search_terms` + país.
 
 ## Qué se re-cuenta
-Lo que devuelve el script: filas `pendiente` con fecha ≤ hoy, **la más vieja primero, hasta 80 por corrida** (`indice-cazas.py agenda <fecha> 80`; las que sobran quedan para la semana siguiente, sin cambiar la fecha). Las fechas de la agenda siguen siendo «+3 días» (la regla de Carlos); como la rutina corre una vez por semana, cada domingo toma todo lo que venció desde el anterior. Si devuelve 0: la línea «nada vencido» en la bandeja, `log.md`, git y salir.
+Lo que devuelve el script: filas `pendiente` con fecha ≤ hoy, **la más vieja primero, hasta 80 por corrida** (`indice-cazas.py agenda <fecha> 80`; las que sobran quedan para la semana siguiente, sin cambiar la fecha). Las fechas de la agenda son «+3 días», y en 🟡 y 🔵 un segundo re-conteo a los 7, con estado `pendiente 7d` (Carlos, 2026-12-22); como la rutina corre una vez por semana, cada domingo toma todo lo que venció desde el anterior. Si devuelve 0: la línea «nada vencido» en la bandeja, `log.md`, git y salir.
 
 ## Quién cuenta: un subagente Sonnet (decisión de Carlos, 2026-12-03, para ahorrar tokens)
 Las respuestas crudas de la API (hasta 50 anuncios cada una) **no entran a tu hilo**: se quedan en un subagente. Lanzá **un** `Agent` con `model: "sonnet"` (nunca Haiku: en las cazas fallaba y se pagaba dos veces) y pasale las filas vencidas tal cual, la fecha de hoy y las reglas de conteo de abajo. Su respuesta, **una línea por oferta × país y nada más**:
@@ -27,8 +27,8 @@ y al final la lista de consultas hechas (una línea cada una). Un subagente cada
 | Ahora | Veredicto | Próxima fecha |
 |---|---|---|
 | 10+ sobrevivientes | ✅ sigue | hoy + 3 |
-| 7-9 | 🟡 cerca | hoy + 3 |
-| 4-6 | 🔵 vigilancia | hoy + 3 |
+| 7-9 | 🟡 cerca | a los 3 y 7 días de la medición; después se cierra |
+| 4-6 | 🔵 vigilancia | a los 3 y 7 días de la medición; después se cierra |
 | 0-3 con activos que todavía no cumplen 7 días | ⚪ joven | el día que la tanda más nueva cumple 7 días |
 | 0-3 sin activos jóvenes | ⚪ cae | sin fecha: se cierra |
 | 0 activos | ⏹️ apagada | sin fecha: se cierra |

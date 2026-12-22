@@ -36,11 +36,11 @@ evidencia.
 | Veredicto | Sobrevivientes (oferta × país) | Qué hace la rutina |
 |---|---|---|
 | **Pasa** | **10+** | gate de 5 filtros → si pasa, **tarjeta** |
-| **Cerca** | 7-9 | señal en «Señales del día» con **fecha de re-conteo** (+3 d). Ni tarjeta ni descarte |
-| **Vigilancia** | 4-6 | señal en «Señales del día» con **fecha de re-conteo** (+3 d). Ni tarjeta ni descarte |
+| **Cerca** | 7-9 | señal en «Señales del día» con **fecha de re-conteo** (+3 d y +7 d). Ni tarjeta ni descarte |
+| **Vigilancia** | 4-6 | señal en «Señales del día» con **fecha de re-conteo** (+3 d y +7 d). Ni tarjeta ni descarte |
 | Señal | < 4 | a lo sumo una línea de señal, sin re-conteo |
 
-- **Re-conteo cada 3 días (Carlos, 2026-11-23):** toda fecha de re-conteo es **hoy + 3 d**. Al re-contar, la oferta sigue si conserva **10+ con 7+ días** en ese país, sin importar cuántos apagó. **Nunca un porcentaje.** Si baja de 10 → cerca o vigilancia con nueva fecha a +3 d.
+- **Re-conteo (Carlos, 2026-11-23 y 2026-12-22):** observación y ✅, **hoy + 3 d**; 🟡 y 🔵, a los **3 y 7 d** (regla arriba de §9). Al re-contar, la oferta sigue si conserva **10+ con 7+ días** en ese país, sin importar cuántos apagó. **Nunca un porcentaje.** Si baja de 10 → cerca o vigilancia, con re-conteos a los 3 y 7 d.
 - **WhatsApp afuera, sin excepciones (Carlos, 2026-11-23):** venta por WhatsApp/Messenger o mensaje directo = descarte, aunque pase la vara. **Desde el 2026-12-01 vale igual para LINE y KakaoTalk** (Asia: «LINEで無料鑑定», «카카오톡 채널»).
 - **Local, no escala, sin excepciones (Carlos, 2026-12-02):** si el contenido depende de la ley, los impuestos, los trámites, un examen o una certificación de **un solo país** (reforma fiscal, edital de concurso, examen de la orden, trámites rurales), es **descarte `[gate: local]`** aunque pase la vara. Ni tarjeta ni señal. Pregunta: ¿el producto se traduce a otro mercado sin reescribir el contenido? Lo que no escala es el contenido, no el país (ningún país se descarta). Casos: Mapa Fiscal 🇲🇽 13/32, Reforma Tributária 17/26, Imóvel Rural 10/21 y Edital OAB 14/55 🇧🇷.
 - **Adaptado al país no es local (Carlos, 2026-12-03):** si el mismo formato se vende igual en otros mercados y solo cambia la parte legal (guías por cantón o estado, modelos de testamento del país), **clasifica**. Caso: Le Classeur Si Demain 🇨🇭 (Equilia, 183 / 224), el mismo molde que los kits de herencia y papeles de 🇬🇧 y 🇦🇺. Local es solo lo que no tiene equivalente afuera: un examen, una reforma o un trámite de un solo país.
@@ -279,6 +279,22 @@ cambió, no se menciona.
   rellenable), **cuadernos ilustrados** (formato), **idiomas en PDF** (🟢, pares de lenguas
   libres), **movilidad deportiva**.
 - Los re-conteos con fecha del cerebro **no los hace la nube**: son a pedido de Carlos.
+
+<!-- regla:keywords-y-reconteo -->
+#### 🔁 Cuándo vuelve una keyword y cuándo se re-cuenta (Carlos, 2026-12-22)
+
+> *«Ninguna keyword de exploración se repite antes de 15 días; las nunca usadas van primero y las que dieron cero no vuelven. Cerca 🟡 y vigilancia 🔵 se re-cuentan a los 3 y 7 días. La regla manda sobre el plazo de 7 días de las guías viejas, y cada corrida deja registradas las keywords usadas con su fecha para poder aplicarla.»*
+
+- **Orden de la exploración:** nunca usadas → las que ya cumplieron su plazo, la más vieja primero. Las demás se saltean.
+- **Plazo:** 15 días si la última vez trajo alguna página con 10+ activos. **3 días si trajo anuncios pero ninguna página con 10+**
+  (Carlos, 2026-12-22: *«Vuelve a revisar a los 3 dias»*).
+- **Cero** = no trajo ningún anuncio activo («cero activo»). Traer anuncios pero ninguna página con 10+ no es cero.
+  Lo que no vuelve es la keyword; el país y el nicho siguen abiertos, y se buscan con otras palabras.
+- **🟡 y 🔵:** dos re-conteos, a los 3 y a los 7 días de la medición que las dejó ahí. Observación y ✅ siguen cada 3 días.
+- **No cambia:** la vara de 7+ días de cada anuncio, ni los 7 días sin repetir un nodo de la cola.
+- **Registro obligatorio al cerrar cada corrida**, una fila por keyword con su fecha. PC: `Cerebro/wiki/cazas/keywords-usadas.csv`, con
+  `scripts/keywords.py` (`filtrar` antes de buscar, `registrar` al cerrar). Nube: `cazas/semillas-usadas.md`.
+<!-- /regla:keywords-y-reconteo -->
 
 ## 9. Cómo se eligen las keywords — 5 motores (Carlos, 2026-11-29; PC y nube)
 

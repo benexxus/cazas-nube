@@ -11,8 +11,8 @@ Correr desde la raíz del clon. Solo librería estándar (Python 3.8+). No escri
       «🔎 Para re-contar en la PC», las tarjetas con esa fecha y los bloques «Señales del día» de esa fecha.
 
   python3 cazas/nube/indice-cazas.py semillas <Idioma> [AAAA-MM-DD]
-      Huellas del idioma (§1 de semillas.md) en el orden de uso de §0: nunca usadas, después usadas hace 7+ días
-      (la más vieja primero). Una huella cuenta como usada si aparece en semillas-usadas.md, en cola.md o en
+      Huellas del idioma (§1 de semillas.md) en el orden de uso de §0: nunca usadas, después las que cumplieron su plazo
+      (15 días; 3 si trajo anuncios pero ninguna página con 10+), la más vieja primero. Las que dieron «cero activo» no vuelven (Carlos, 2026-12-22). Una huella cuenta como usada si aparece en semillas-usadas.md, en cola.md o en
       RAW/cazas-auto/ (la fecha sale de la fila o del nombre del archivo). Ante la duda, la marca usada:
       puede saltear una semilla, nunca repetir una.
 
@@ -46,6 +46,11 @@ R = pathlib.Path(".")
 RX_PAGE = re.compile(r"view_all_page_id=(\d{10,20})")
 RX_FECHA = re.compile(r"\d{4}-\d{2}-\d{2}")
 MESES = "ene feb mar abr may jun jul ago sep oct nov dic".split()
+PLAZO_SIN10 = 3                                                # trajo anuncios pero ninguna página con 10+
+PLAZO_KW = 15                                                  # días sin repetir una keyword (Carlos, 2026-12-22)
+RX_CERO = re.compile(r"^(ninguna\s*)?\(?\s*(cero\b(?! útil)|0 activos?\b|0 anuncios\b)|^ninguna activa\b", re.I)
+RX_SIN10 = re.compile(r"^(—|-|$|ninguna|cero|0 a|ruido|sin tabla)", re.I)          # la fila no nombra ninguna página con 10+
+RX_CERO_PARCIAL = re.compile(r"activ[oa]s?\s+(en\s+)?[A-Z]{2}\b|con 10")   # cero solo en algunos países: no cuenta
 FUENTES = ["cazas/bandeja.md", "cazas/descartados.md", "cazas/bandeja-historico.md"]
 
 
@@ -126,18 +131,24 @@ def semillas(idioma, fecha):
         sys.exit(f"No encontré «{idioma}» en semillas.md §1. Idiomas: " + ", ".join(re.findall(r"\*\*([^*(]+?) \(", sec1)))
     huellas = re.findall(r"`([^`]+)`", b.group(1))
     # (fecha o None, texto en minúsculas) de cada lugar donde una keyword queda registrada como usada
-    registros = []
+    registros, ceros, con10 = [], set(), {}
     for l in leer("cazas/semillas-usadas.md").splitlines():
         c = [x.strip() for x in l.strip().strip("|").split("|")]
         if len(c) >= 5 and RX_FECHA.fullmatch(c[0]):
             registros.append((c[0], (c[3] + " | " + c[4]).lower()))
+            if len(c) >= 6:
+                k = (c[3].strip("`").lower(), c[0])
+                con10[k] = con10.get(k, False) or not RX_SIN10.search(c[5])
+            if len(c) >= 6 and RX_CERO.search(c[5]) and not RX_CERO_PARCIAL.search(c[5]):
+                ceros.add(c[3].strip("`").lower())
     for l in leer("cazas/cola.md").splitlines():
         m = [d for d in RX_FECHA.findall(l) if d <= fecha]        # las fechas futuras de la cola son agenda, no uso
         registros.append((max(m) if m else None, l.lower()))
     for f in sorted((R / "RAW/cazas-auto").glob("*.md")):
         m = RX_FECHA.match(f.name)
         registros.append((m.group(0) if m else None, f.read_text(encoding="utf-8").lower()))
-    corte = (hoy_ - datetime.timedelta(days=7)).isoformat()
+    no_vuelven = [h for h in huellas if h.lower() in ceros]
+    huellas = [h for h in huellas if h.lower() not in ceros]
     nunca, viejas, sin_fecha, frenadas = [], [], [], []
     for h in huellas:
         fechas = [d for d, t in registros if h.lower() in t]
@@ -147,13 +158,16 @@ def semillas(idioma, fecha):
             sin_fecha.append(h)
         else:
             u = max(d for d in fechas if d)
-            (viejas if u <= corte else frenadas).append((h, u))
+            plazo = PLAZO_KW if con10.get((h.lower(), u), True) else PLAZO_SIN10   # sin fila propia: 15, por las dudas
+            libre = datetime.date.fromisoformat(u) + datetime.timedelta(plazo) <= hoy_
+            (viejas if libre else frenadas).append((h, u))
     viejas.sort(key=lambda x: x[1])
-    print(f"{idioma}: {len(huellas)} huellas · corte {corte}")
+    print(f"{idioma}: {len(huellas) + len(no_vuelven)} huellas · al {fecha}")
     print("1. Nunca usadas:", " · ".join(nunca) or "—")
-    print("2. Usadas hace 7+ días:", " · ".join(f"{h} ({u})" for h, u in viejas) or "—")
+    print("2. Usadas, plazo cumplido ({} o {} días):".format(PLAZO_KW, PLAZO_SIN10), " · ".join(f"{h} ({u})" for h, u in viejas) or "—")
     print("3. Usadas, sin fecha (solo si faltan):", " · ".join(sin_fecha) or "—")
     print("No usar todavía:", " · ".join(f"{h} ({u})" for h, u in frenadas) or "—")
+    print("No vuelven (dieron cero):", " · ".join(no_vuelven) or "—")
     if len(nunca) + len(viejas) < 10:
         print(f"AVISO: quedan {len(nunca) + len(viejas)} huellas disponibles en {idioma} -> anotarlo en log-nube.md para sumar más")
 

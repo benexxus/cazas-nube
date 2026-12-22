@@ -158,6 +158,22 @@ lanzar ahí, no una búsqueda fallida. Una oferta que pasa con un molde fuera de
 **🆕 molde nuevo** y desde ahí alimenta los motores 1 a 3. **Total: 60 keywords nuevas por día entre
 las 5 sesiones de la nube.**
 
+<!-- regla:keywords-y-reconteo -->
+#### 🔁 Cuándo vuelve una keyword y cuándo se re-cuenta (Carlos, 2026-12-22)
+
+> *«Ninguna keyword de exploración se repite antes de 15 días; las nunca usadas van primero y las que dieron cero no vuelven. Cerca 🟡 y vigilancia 🔵 se re-cuentan a los 3 y 7 días. La regla manda sobre el plazo de 7 días de las guías viejas, y cada corrida deja registradas las keywords usadas con su fecha para poder aplicarla.»*
+
+- **Orden de la exploración:** nunca usadas → las que ya cumplieron su plazo, la más vieja primero. Las demás se saltean.
+- **Plazo:** 15 días si la última vez trajo alguna página con 10+ activos. **3 días si trajo anuncios pero ninguna página con 10+**
+  (Carlos, 2026-12-22: *«Vuelve a revisar a los 3 dias»*).
+- **Cero** = no trajo ningún anuncio activo («cero activo»). Traer anuncios pero ninguna página con 10+ no es cero.
+  Lo que no vuelve es la keyword; el país y el nicho siguen abiertos, y se buscan con otras palabras.
+- **🟡 y 🔵:** dos re-conteos, a los 3 y a los 7 días de la medición que las dejó ahí. Observación y ✅ siguen cada 3 días.
+- **No cambia:** la vara de 7+ días de cada anuncio, ni los 7 días sin repetir un nodo de la cola.
+- **Registro obligatorio al cerrar cada corrida**, una fila por keyword con su fecha. PC: `Cerebro/wiki/cazas/keywords-usadas.csv`, con
+  `scripts/keywords.py` (`filtrar` antes de buscar, `registrar` al cerrar). Nube: `cazas/semillas-usadas.md`.
+<!-- /regla:keywords-y-reconteo -->
+
 ### 🏭 Fábrica de keywords (en la PC a pedido: «armá keywords nuevas»; en la nube, los sábados)
 
 > Desde el 2026-12-03 también corre sola en la nube, los sábados a las 10:00 (Madrid), con
@@ -197,7 +213,7 @@ cuando la nube avisa «huellas agotadas en <idioma>».
    - cursos de oficio acreditados (nóminas, despachante en el Este): son formaciones largas y caras.
    Un sufijo puede salvar una keyword: «modelo», «Muster», «curso … online», «preguntas» o «PDF / imprimible»
    la llevan hacia el producto.
-3. **Se cruza contra lo ya usado** (`semillas-usadas.md`, `cola.md`, `semillas.md`, `bandeja.md`,
+3. **Se cruza contra lo ya usado** (`keywords-usadas.csv` con `keywords.py filtrar`, `semillas-usadas.md`, `cola.md`, `semillas.md`, `bandeja.md`,
    `descartados.md`) y se saca lo repetido.
 4. **Cada keyword se marca** «exploración» (tema o molde nuevo) o «vecino» (exámenes y concursos con fecha
    sobre el molde de estudio que ya ganó: van al motor 2, no a exploración).
@@ -224,6 +240,15 @@ Generar keywords por 5 ejes (**en el idioma nativo del mercado, nunca traducidas
 **Reglas de barrido que salieron de las cazas (local y nube):**
 - **El matcher es AND por token:** cada keyword de 2-3 palabras como máximo. Una frase de 4-5 palabras da casi cero por construcción. No agregarle `pdf`, `guide` ni `template` salvo que sea parte del molde (`<tema> in pictures`, `<tema> mind maps`).
 - **No se puede cazar por plataforma de cobro.** `hotmart`, `kiwify`, `digistore24`, `whop.com`, `myshopify.com`, `pay.hotmart.com`, `pay.kiwify.com.br` son **keywords contaminadas**. La excepción es **`impultienda`**: cada tienda vive en `<tienda>.impultienda.ar` y el nombre aparece en el anuncio. Tampoco sirven los símbolos de precio (`9,90 €`, `S/ 29.90`): el buscador los ignora. **Tampoco los dominios de hosting ni las frases de precio o entrega** (probado el 2026-11-30 en 🇧🇷): `vercel.app` trae ~25 mil anuncios mezclados (tiendas, belleza, apps) porque el buscador parte `vercel` y `app`; `pague uma vez` trae dramas cortos y apps. Por la misma razón no se cargan (sin probar una por una) `lovable.app`, `netlify.app`, `gamma.site` ni `somente hoje`.
+- **🧹 Barrido por plataforma con filtro de fecha (solo PC, desde el 2026-12-22; Carlos: «Sí, hacelo»).** El conector muestra solo los 50
+  anuncios más nuevos: con `impultienda` 🇵🇱 eran ~3.475 activos y los 50 tenían menos de un día. La Library web sí deja pedir **solo lo
+  creado hace 7+ días, con lo de más impresiones primero** (~1.400). Va **un país por vez**, con el script de siempre:
+  `python -I scripts/reconteo-navegador.py salida.json --hoy <AAAA-MM-DD> --tope 250 --pestanas 1 "PL~impultienda~..2026-12-04" "PL~impultienda~2026-12-05..2026-12-15"`
+  - Devuelve las páginas con su `page_id` real. **Son pistas, no conteos:** cruzarlas contra el cerebro, contar las nuevas por `page_id` + país
+    (Paso 2) y recién ahí el gate (Paso 3). No ve lo de la última semana, así que nunca da el «total activos».
+  - Contar un creativo solo si está en un idioma del país (regla de abajo): en 🇵🇱 aparecen muchos en español, italiano y turco.
+  - Sirve con plataformas que ponen su nombre en el dominio (`impultienda`). Con `pay.hotmart.com` y `lovable.app` dio ruido (22-12).
+  - El `page_id` sale de los datos de Meta. El número del link de la tarjeta (`6158…`, `6159…`) es del perfil y al contar da 0.
 - **El cero no descarta.** Antes de decir que un nicho no da en un mercado hacen falta: (a) 4-5 keywords nativas, (b) un nivel de subnichos por avatar, materia o formato, y (c) repetir con `ALL`, que distingue un hueco de un cementerio. Antes de eso es «barrido superficial». En húngaro, lengua aglutinante, un cero vale todavía menos.
 - **Buscar angosto para ver la cola larga.** En nichos con mucho churn la keyword amplia trae 50 anuncios de las últimas 48 h y los sobrevivientes quedan invisibles.
 - **Un número grande de resultados no es un nicho ocupado:** mirar cuántos anunciantes distintos hay y si venden lo nuestro (una app puede llenar un barrido entero).
@@ -298,10 +323,10 @@ Para cada candidato, partir sus ads activos en dos grupos usando `ad_creation_ti
 | **Vigilancia** | 4-6 | No se descarta ni se entrega: se fija **fecha de re-conteo** |
 | Señal | menos de 4 | Una línea de señal, sin re-conteo |
 
-> **Re-conteo cada 3 días (Carlos, 2026-11-23).** Toda **fecha de re-conteo** es **hoy + 3 días**.
+> **Re-conteo (Carlos, 2026-11-23 y 2026-12-22).** Observación y ✅: **hoy + 3 días**. 🟡 y 🔵: **a los 3 y a los 7 días** (ver «Cuándo vuelve una keyword»).
 > Al re-contar, la oferta **sigue si conserva 10+ con 7+ días en ese país, sin importar cuántos
 > apagó** — nunca un porcentaje: si testeó 50 y dejó 10, esos 10 son los que venden (ganador
-> fresco, no falso negativo). Si baja de 10, pasa a Cerca o Vigilancia con nueva fecha a 3 días.
+> fresco, no falso negativo). Si baja de 10, pasa a Cerca o Vigilancia y arranca sus re-conteos a los 3 y 7 días.
 
 - **Un solo número en todos los mercados.** Ya no hay vara por región.
 - **Se reporta el veredicto**: «pasa», «cerca», «vigilancia». El conteo crudo
@@ -717,6 +742,12 @@ la nube no puede cerrar**: la lista «🔎 Para re-contar en la PC» y las tarje
   ya muestra apagados (Paul Miller 🇨🇿: 14 «sobrevivientes», 0 reales); la web agrupa versiones
   bajo la fecha del anuncio más viejo y contarlas así infla (Céline Moreau 🇫🇷: 10 en la web, 5 por
   API). El script cuenta **cada tarjeta una vez (piso)** y da las versiones solo como techo.
+
+**Para muchas páginas de una vez: [scripts/reconteo-navegador.py](scripts/reconteo-navegador.py)** (desde el 2026-12-20). Corre solo, con
+Chrome sin ventana y sin sesión, 2 pestañas como máximo; retoma lo que falta y devuelve sobrevivientes / activos, tandas, +Duplicado y
++Antiguo por landing. También cuenta frases exactas. Uso y cómo leer «fin», en el encabezado. Control del 20-12: 107 / 107 y 74 / 74 iguales.
+**Con `~` en vez de `|` barre por fecha** (ver «Barrido por plataforma» en el Paso 1).
+**Límite:** con 900+ anuncios tarda 10-20 min y puede quedar parcial (`CORTADO` o `tiempo`): no usar ese número como total.
 
 **Cómo: [scripts/reconteo-auto.js](scripts/reconteo-auto.js), una vuelta por página × país** (desde el
 2026-11-23; reemplaza `reconteo-scroll.js` + `reconteo-extraer.js`, que quedan solo de respaldo). El
