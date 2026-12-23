@@ -223,6 +223,11 @@ subagentes de la Etapa 1** (es el trabajo útil de §7.3).
 
 ### Etapa 1 — barrido (2 subagentes Sonnet)
 
+**🧪 Prueba de 100 keywords por zona (Carlos, 2026-12-23).** Mientras tu zona tenga keywords sin usar en `cazas/nube/prueba-100.md`, las 20 de
+la corrida salen de ahí: `python3 cazas/nube/prueba100.py <EN|BR|ES|EU|ESTE|ASIA>`. Ya viene con el reparto 3 · 2 · 1 · 2 · 12, así que el armado
+del punto 1 no se hace; todo lo demás (subagentes, vara, gate, registro en `semillas-usadas.md`, tarjetas) sigue igual, y vale para cualquier modo del
+día. La última columna dice qué encontró la PC. Cuando el script avisa «Prueba terminada», se vuelve al punto 1.
+
 1. Armá la lista de **20 keywords** de la corrida, repartidas en **5 motores** (Carlos, 2026-11-29). **La
    Etapa 1 no arranca con menos de 20.** La materia prima de los motores 1 a 4 son **los ganadores**: las
    tarjetas de `cazas/bandeja.md` de los últimos 30 días (`python3 cazas/nube/indice-cazas.py bandeja`) y los
