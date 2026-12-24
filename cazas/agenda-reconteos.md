@@ -151,3 +151,8 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-27 | pendiente | Bdigital17 | 109445844653723 | BR | Mais de 100 scripts para sua clínica por R$ 37 | BR 4 / 4 (24-12) | | BR · 2026-12-24 |
 | 2026-12-27 | pendiente | Notion Estudos (TO y RH) | 128822573650748 | BR | Caderno do Acadêmico de Terapia Ocupacional / Recursos Humanos | BR 0 / 10 + 0 / 10 (todos 12-18) | | BR · 2026-12-24 |
 | 2026-12-27 | pendiente | PsiDoc Pronto | 102254535444751 | BR | 158 itens para psicólogas | BR 0 / 12 (12-21/23) | | BR · 2026-12-24 |
+| 2026-12-27 | pendiente | Terapia Digital (Inverter Board Repair Visual Atlas) | 133673059829864 | MX | Explore the Inverter Board Repair Visual Atlas (EN) | MX 9 / 9 · ES 9 · CL 8 · PE 8 · CO 7 (24-12) | | ES · 2026-12-24 |
+| 2026-12-27 | pendiente | Sebastián Rivas | 1455291911009849 | CO MX ES CL PE | Ventilación Mecánica: El Atlas Visual Completo | 8 ads en cada país, todos 12-21 (24-12) | | ES · 2026-12-24 |
+| 2026-12-27 | pendiente | Código Morfo | 1383971264806558 | CO | Llega a Neuro / Osteo entendiéndolo todo | CO 0 / 16 (todos 12-20) (24-12) | | ES · 2026-12-24 |
+| 2026-12-27 | pendiente | Kit RR.HH. Chile | 1558591693998325 | CL | 58 plantillas de RR. HH. listas para usar | CL 0 / 10 (12-20) (24-12) | | ES · 2026-12-24 |
+| 2026-12-27 | pendiente | Pautas Listas · Ruta TES | 1358096157393957 | ES | Ruta TES · la guía visual del TES | ES ≈ 0 / 34 (12-23) (24-12) | | ES · 2026-12-24 |

@@ -1355,3 +1355,23 @@ nunca se reescribe.
 | 2026-12-24 | BR (jue) | exploración-molde | fichas de anamnese | fichas de anamnese (BR) | Ficha Pronta 23 [vigilancia 6 / 29] | — |
 | 2026-12-24 | BR (jue) | exploración-molde | anamnese estética | anamnese estética (BR) | Sous Clinic 10 [software] | — |
 | 2026-12-24 | BR (jue) | exploración-molde | prontuário psicologia | prontuário psicologia (BR) | M3 Clínico 15 [software]; PsiDoc Pronto 8 [<4 sobrev.] | — |
+| 2026-12-24 | ES (jue) | espejo | leer estados financieros | leer estados financieros (CO MX ES CL PE) | Alejandro Cardona 25 [no: curso de bolsa, marca personal] | — |
+| 2026-12-24 | ES (jue) | espejo | manual de cerrajería | manual de cerrajería (CO MX ES CL PE) | ninguna (Biblioteca Digital Práctica 7 [<4 sobrev.]) | — |
+| 2026-12-24 | ES (jue) | espejo | atlas visual terapia | atlas visual terapia (CO MX ES CL PE) | ninguna con 10+ (Terapia Digital 9 [cerca]; Sebastián Rivas 8 [<7 d]) | — |
+| 2026-12-24 | ES (jue) | vecino | flashcards enfermería | flashcards enfermería (CO MX ES CL PE) | Código Morfo 16 [recontar, <7 d] | — |
+| 2026-12-24 | ES (jue) | vecino | farmacología esquemas | farmacología esquemas (CO MX ES CL PE) | Estudia Sencillo 31 [conocido] | — |
+| 2026-12-24 | ES (jue) | vocabulario | ilustrado bonos incluidos | ilustrado bonos incluidos (CO MX ES CL PE) | Mente Académica 21 [conocido]; Elevify 6 | — |
+| 2026-12-24 | ES (jue) | operadores | la mente estoica | la mente estoica (CO MX ES CL PE) | Mente estoica 30 [<7 d, gratis]; Lobo en crecimiento 20 [<7 d, gratis] | — |
+| 2026-12-24 | ES (jue) | operadores | sobremesa juego | sobremesa juego (CO MX ES CL PE) | Sobremesa. 22 [pasa]; Alicia Collins 22 [<7 d] | juego-de-preguntas-familia (propuesto) |
+| 2026-12-24 | ES (jue) | exploración-huella | guiones de venta | guiones de venta (CO MX ES CL PE) | Venta Simple 19 [pasa]; Jordi Seguès 15 [gate: marca personal] | — |
+| 2026-12-24 | ES (jue) | exploración-molde | guiones inmobiliarios | guiones inmobiliarios (CO MX ES CL PE) | ninguna | — |
+| 2026-12-24 | ES (jue) | exploración-molde | contratos editables | contratos editables (CO MX ES CL PE) | Media Center México 12 [ya en bandeja] | — |
+| 2026-12-24 | ES (jue) | exploración-molde | plantillas recursos humanos | plantillas recursos humanos (CO MX ES CL PE) | Kit RR.HH. Chile 10 [<7 d, recontar] | — |
+| 2026-12-24 | ES (jue) | exploración-molde | manual de funciones | manual de funciones (CO MX ES CL PE) | ninguna (ruido de comercio físico) | — |
+| 2026-12-24 | ES (jue) | exploración-molde | plantillas para restaurantes | plantillas para restaurantes (CO MX ES CL PE) | Fer Rendon 7 [ya en bandeja] | — |
+| 2026-12-24 | ES (jue) | exploración-molde | costos para restaurantes | costos para restaurantes (CO MX ES CL PE) | Le Cordon Bleu PE 25 [no: universidad] | — |
+| 2026-12-24 | ES (jue) | exploración-molde | plantillas para constructoras | plantillas para constructoras (CO MX ES CL PE) | ninguna (cero activo en CL) | — |
+| 2026-12-24 | ES (jue) | exploración-momento | presupuesto de obra excel | presupuesto de obra excel (CO MX ES CL PE) | CCD (PMI) 12 [no: cursos]; Buscador de Arquitectura 4 | — |
+| 2026-12-24 | ES (jue) | exploración-momento | precios unitarios excel | precios unitarios excel (CO MX ES CL PE) | Buscador de Arquitectura 18 [pasa] | presupuestos-de-obra (propuesto) |
+| 2026-12-24 | ES (jue) | exploración-momento | fichas clínicas estética | fichas clínicas estética (CO MX ES CL PE) | ninguna | — |
+| 2026-12-24 | ES (jue) | exploración-momento | historia clínica psicología | historia clínica psicología (CO MX ES CL PE) | ninguna con 10+ (Todo Lab 6 [gate: portafolio]) | — |
