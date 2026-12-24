@@ -1275,3 +1275,23 @@ nunca se reescribe.
 | 2026-12-07 | ESTE (lun) | exploración-molde | költözés checklist | költözés checklist (HU) | cero activo | — |
 | 2026-12-07 | ESTE (lun) | exploración-momento | przeprowadzka checklista | przeprowadzka checklista (PL) | cero activo | — |
 | 2026-12-07 | ESTE (lun) | exploración-momento | pensionare ghid | pensionare ghid (RO) | ninguna activa (ALL: Educația financiară 15) | — |
+| 2026-12-24 | EN (jue) | espejo | glp-1 guide nurses | glp-1 guide nurses (US GB CA AU) | cero activo (GB ALL: solo inactivos, no infoproducto) | — |
+| 2026-12-24 | EN (jue) | espejo | reading financial statements | reading financial statements (US GB CA AU) | ninguna (short-dramas y novelas) | — |
+| 2026-12-24 | EN (jue) | espejo | hydraulic schematics | hydraulic schematics (US GB CA AU) | ninguna con 10+ (Zonaebook.pro 6 ads) | — |
+| 2026-12-24 | EN (jue) | vecino | nursing visual atlas | nursing visual atlas (US GB CA AU) | Digital Box US 21 / 21 GB 20 / 20 CA 21 / 21 AU 10 / 10 [pasa] · Nexora US 8 / 13 [cerca] · Zentra 3 [<4] | — |
+| 2026-12-24 | EN (jue) | vecino | hvac illustrated guide | hvac illustrated guide (US GB CA AU) | Magistium US 16 [no verificada: kit HVAC sin medir] · Fenix Library US 9 [<4] · Made Easy US 5 [<4] | — |
+| 2026-12-24 | EN (jue) | vocabulario | exam illustrated | exam illustrated (US GB CA AU) | Psychology Made Visual AU ≥ 35 / 50 [pasa] · PM Clarity [<4, ads < 7 d] · Pencraft Manuals [<4, ads < 7 d] | — |
+| 2026-12-24 | EN (jue) | operadores | nurseatlas | nurseatlas (US GB CA AU) | Digital Box [pasa] · Nexora [cerca] | — |
+| 2026-12-24 | EN (jue) | operadores | pocus study kit | pocus study kit (US GB CA AU) | Magistium US 13 / 13 [pasa] · GB CA AU cero activo | — |
+| 2026-12-24 | EN (jue) | exploración-molde | photography cheat sheet | photography cheat sheet (US GB CA AU) | PictureCorrect 11-13 · Photzy 14-16 · TimsPhotos 16-18 [no verificada: marcas viejas] | — |
+| 2026-12-24 | EN (jue) | exploración-molde | project manager templates | project manager templates (US GB CA AU) | ninguna con 10+ (Dragon Fire Method 5 [<4]) | — |
+| 2026-12-24 | EN (jue) | exploración-molde | locksmith guide | locksmith guide (US GB CA AU) | ninguna (lead-gen de cursos; Alex Morgan 3 [<4]) | — |
+| 2026-12-24 | EN (jue) | exploración-molde | survival handbook | survival handbook (US GB CA AU) | Mining & Petroleum 9 [<4, ads < 7 d] | — |
+| 2026-12-24 | EN (jue) | exploración-molde | herbalist guide | herbalist guide (US GB CA AU) | Rewilded Health GB 10 [gate: D certificación] · Megan Tsao [marca personal] | — |
+| 2026-12-24 | EN (jue) | exploración-molde | guitar chord chart | guitar chord chart (US GB CA AU) | The Guitar Institute GB 50 vis. [gate: A marca personal; 0 sobrev.] | — |
+| 2026-12-24 | EN (jue) | exploración-molde | solar installer guide | solar installer guide (US GB CA AU) | ninguna | — |
+| 2026-12-24 | EN (jue) | exploración-molde | boat owner guide | boat owner guide (US GB CA AU) | ninguna | — |
+| 2026-12-24 | EN (jue) | exploración-molde | chakra guide | chakra guide (US GB CA AU) | Sociedade Gnóstica 10 [curso] · Hermetic Made Visual 6 [vigilancia] | — |
+| 2026-12-24 | EN (jue) | exploración-molde | python cheat sheet | python cheat sheet (US GB CA AU) | ninguna con 10+ | — |
+| 2026-12-24 | EN (jue) | exploración-molde | difficult conversations scripts | difficult conversations scripts (US GB CA AU) | ninguna con 10+ (Year Sorted 5, ads < 7 d) | — |
+| 2026-12-24 | EN (jue) | exploración-molde | salary negotiation scripts | salary negotiation scripts (US GB CA AU) | ninguna (AU cero activo) | — |

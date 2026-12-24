@@ -133,3 +133,6 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-10 | pendiente | Mapas de Fluidez | 1245700741952766 | CO | 5 idiomas por landing | francés 5 / 12 · alemán 5 / 10 · italiano 4 / 15 (07-12) 🔵 | | PC · Barrido Opus 07-12 |
 | 2026-12-10 | pendiente | Zentra Digital | 1105623172639006 | US GB CA AU | PsychAtlas 210 + psychatlas-400 | US 20 / 29 tarjetas · 400: 0 / 13 (07-12) | | PC · Barrido Opus 07-12 |
 | 2026-12-10 | pendiente | Sienna Morel | 1365159920010578 | CO MX | Mapas Mentales de Portugués | CO 0 activos ⏹️ · MX sin confirmar (07-12) | | PC · Barrido Opus 07-12 |
+| 2026-12-27 | pendiente | Nexora | 1198702456659886 | US GB | NurseAtlas / `Nursing Study Sheets` | US 8 / 13 · GB 8 / 13 (24-12) | | EN · 2026-12-24 |
+| 2026-12-27 | pendiente | Magistium | 201532649717913 | US | ultrasound kit (`search_terms ultrasound`) | US 13 / 13 (24-12) | | EN · 2026-12-24 |
+| 2026-12-27 | pendiente | Hermetic Made Visual | 1535530336290751 | US | tarot/hermetic (sin search_terms) | 6 por barrido (24-12) | | EN · 2026-12-24 |
