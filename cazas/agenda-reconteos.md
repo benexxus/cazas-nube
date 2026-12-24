@@ -141,3 +141,7 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-27 | pendiente | Axon Academy | 1077014278820945 | FR | «La Carte de l'Italien» (`search_terms` Italien) | FR 8 visibles (24-12) | | EU · 2026-12-24 |
 | 2026-12-27 | pendiente | PrepMaster Digital Italia | 1388312337700229 | IT | `search_terms` greco antico | IT 9 / 26 entrega (24-12) | | EU · 2026-12-24 |
 | 2026-12-27 | pendiente | Pharmacologie Simplifiée | 1391162887408497 | BE FR | «Top 200 Médicaments Simplifiés» | BE 0 / 36 · FR 0 / 14 (24-12) | | EU · 2026-12-24 |
+| 2026-12-27 | pendiente | Księgarnia Narzędzi psychologicznych | 622146840988741 | PL | «22 medytacje» / cuadernos CBT (`ksiegarnianarzedzipsychologicznych.pl`) | PL 7 / 36 medytacje, 23 de 7+ d en ~8 SKUs (24-12) | | ESTE · 2026-12-24 |
+| 2026-12-27 | pendiente | Lunara | 1477176142147581 | CZ | «Tentokrát si zvol sebe» / «Rozpočet mámy» | CZ 4 / 10 (24-12) | | ESTE · 2026-12-24 |
+| 2026-12-29 | pendiente | Smart Books · Visual Guides | 1317535328116121 · 984256791445213 | PL · RO | título «⭐ (4.9/5.0)» | PL 0 / 10 · RO 0 / 11 (todos 12-22) | | ESTE · 2026-12-24 |
+| 2026-12-31 | pendiente | Fenix Library | 1455853117614278 | HU | Energetikai / Talajmechanika / Világosító (SKUs 12-23) | HU 0 / 50 visibles, 1.113 est. (24-12) | | ESTE · 2026-12-24 |

@@ -1315,3 +1315,23 @@ nunca se reescribe.
 | 2026-12-24 | EU (jue) | exploración-huella | pavimento pélvico exercícios | pavimento pélvico exercícios (PT) | ninguna con 10+ | — |
 | 2026-12-24 | EU (jue) | exploración-molde | modelli contratti | modelli contratti (IT CH) | ninguna (micro-dramas) | — |
 | 2026-12-24 | EU (jue) | exploración-molde | règlement intérieur modèle | règlement intérieur modèle (FR BE CH) | ninguna (micro-dramas) | — |
+| 2026-12-24 | ESTE (jue) | espejo | citirea bilanțului | citirea bilanțului (RO) | cero activo | — |
+| 2026-12-24 | ESTE (jue) | espejo | umysł stoika | umysł stoika (PL) | cero activo (ALL: Tomasz Wolski 5 apagados) | — |
+| 2026-12-24 | ESTE (jue) | espejo | atlas anatomie jógy | atlas anatomie jógy (CZ) | cero activo (ALL: Avanza Digital) | — |
+| 2026-12-24 | ESTE (jue) | vecino | fișe asistent medical | fișe asistent medical (RO) | ninguna (físico/editorial) | — |
+| 2026-12-24 | ESTE (jue) | vecino | fiszki pielęgniarstwo | fiszki pielęgniarstwo (PL) | ninguna | — |
+| 2026-12-24 | ESTE (jue) | vocabulario | ilustrat bonusuri | ilustrat bonusuri (RO) | Visual Guides 11 [<4: todos 12-22] | — |
+| 2026-12-24 | ESTE (jue) | operadores | mintea celor mari | mintea celor mari (RO) | ninguna | — |
+| 2026-12-24 | ESTE (jue) | operadores | psychofarmakologia w obrazkach | psychofarmakologia w obrazkach (PL) | Janet Woolsley 29 / 29 [pasa] | Janet Woolsley a la ronda |
+| 2026-12-24 | ESTE (jue) | exploración-huella | scripturi de vânzări | scripturi de vânzări (RO) | ninguna (agencias) | — |
+| 2026-12-24 | ESTE (jue) | exploración-huella | skrypty sprzedażowe | skrypty sprzedażowe (PL) | ninguna | — |
+| 2026-12-24 | ESTE (jue) | exploración-huella | karta klienta kosmetika | karta klienta kosmetika (CZ) | cero activo | — |
+| 2026-12-24 | ESTE (jue) | exploración-huella | értékesítési szkriptek | értékesítési szkriptek (HU) | cero activo | — |
+| 2026-12-24 | ESTE (jue) | exploración-molde | modele de contracte | modele de contracte (RO) | ninguna (autos) | — |
+| 2026-12-24 | ESTE (jue) | exploración-molde | karta klienta kosmetyka | karta klienta kosmetyka (PL) | cero activo | — |
+| 2026-12-24 | ESTE (jue) | exploración-molde | cvičení sebevědomí | cvičení sebevědomí (CZ) | ninguna [dudas: Jógarama minikurz gratis] | — |
+| 2026-12-24 | ESTE (jue) | exploración-molde | önbizalom munkafüzet | önbizalom munkafüzet (HU) | ninguna (libro físico) | — |
+| 2026-12-24 | ESTE (jue) | exploración-momento | caiet stimă de sine | caiet stimă de sine (RO) | cero activo | — |
+| 2026-12-24 | ESTE (jue) | exploración-momento | ćwiczenia poczucie wartości | ćwiczenia poczucie wartości (PL) | Księgarnia Narzędzi psychologicznych [cerca: 7 / 36 en medytacje]; Smart Books 10 [<4: 12-22] | — |
+| 2026-12-24 | ESTE (jue) | exploración-momento | otázky pro páry | otázky pro páry (CZ) | ninguna (juegos de cartas físicos) | — |
+| 2026-12-24 | ESTE (jue) | exploración-momento | kérdések pároknak | kérdések pároknak (HU) | ninguna (juegos de cartas físicos) | — |

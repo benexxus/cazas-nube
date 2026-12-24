@@ -127,3 +127,4 @@
 ## [2026-12-07] caza-auto | ESTE B perforar fotografia-celular embudo20 → 0 candidatos a bandeja (señales: Fotografie cu Samsung RO 20 / 20 [gate: D suscripción]; espejo yoga 0 activo en RO PL CZ; Mapa hmatníku CZ 3 / 35)
 ## [2026-12-24] caza-auto | EN A huella prueba100 embudo20 → 3 candidatos a bandeja (NurseAtlas / Digital Box US 21 GB 20 CA 21 AU 10 · Psychology Made Visual AU ≥ 35 · Magistium ultrasound kit US 13; señales: Nexora 8 / 13 cerca)
 ## [2026-12-24] caza-auto | EU A huella prueba100 embudo20 → 1 candidato a bandeja (Foto Compass IT ≥ 22 / 50; señales: Giulia Ferri 7 / 26, Axon Carte de l'Italien 8, PrepMaster greco 9; Atelier Horizon [gate: D libro impreso])
+## [2026-12-24] caza-auto | ESTE B prueba100 embudo20 → 1 candidato a bandeja (Janet Woolsley PL 29 / 29; señales: Księgarnia PL cerca, Lunara CZ vigilancia, SKUs nuevos Fenix y Edu Digital HU)
