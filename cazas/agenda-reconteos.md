@@ -156,3 +156,9 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-27 | pendiente | Código Morfo | 1383971264806558 | CO | Llega a Neuro / Osteo entendiéndolo todo | CO 0 / 16 (todos 12-20) (24-12) | | ES · 2026-12-24 |
 | 2026-12-27 | pendiente | Kit RR.HH. Chile | 1558591693998325 | CL | 58 plantillas de RR. HH. listas para usar | CL 0 / 10 (12-20) (24-12) | | ES · 2026-12-24 |
 | 2026-12-27 | pendiente | Pautas Listas · Ruta TES | 1358096157393957 | ES | Ruta TES · la guía visual del TES | ES ≈ 0 / 34 (12-23) (24-12) | | ES · 2026-12-24 |
+| 2026-12-27 | pendiente | Northpage · ソフトテニス練習メニュー大全500 | 109412195383990 | JP | ソフトテニス練習メニュー大全500 | ≈10 / 10 activos, 0 con 7+ d (12-22) (24-12) | | ASIA · 2026-12-24 |
+| 2026-12-27 | pendiente | Northpage · 卓球練習メニュー大全500 | 109412195383990 | JP | 卓球練習メニュー大全500 | ≈10 activos, 0 con 7+ d (12-22) (24-12) | | ASIA · 2026-12-24 |
+| 2026-12-27 | pendiente | Northpage · バドミントン練習メニュー大全500 | 109412195383990 | JP | バドミントン練習メニュー大全500 | ≈10 activos, 0 con 7+ d (12-21) (24-12) | | ASIA · 2026-12-24 |
+| 2026-12-27 | pendiente | Northpage · バレーボール練習メニュー大全500 | 109412195383990 | JP | バレーボール練習メニュー大全500 | ≈14 activos (12-17), 0 con 7+ d por entrega (24-12) | | ASIA · 2026-12-24 |
+| 2026-12-27 | pendiente | Northpage · 救急図解ノート | 109412195383990 | JP | 救急 図解ノート | 14 activos (12-19), 0 con 7+ d (24-12) | | ASIA · 2026-12-24 |
+| 2026-12-27 | pendiente | SigmaSmart.en · 어르신 활동 프로그램 | 1240702875795368 | KR | 100+ 바로 쓰는 어르신 활동 프로그램 | 5 activos (12-21), 0 con 7+ d (24-12) | | ASIA · 2026-12-24 |

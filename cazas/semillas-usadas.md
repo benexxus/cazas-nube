@@ -1375,3 +1375,23 @@ nunca se reescribe.
 | 2026-12-24 | ES (jue) | exploración-momento | precios unitarios excel | precios unitarios excel (CO MX ES CL PE) | Buscador de Arquitectura 18 [pasa] | presupuestos-de-obra (propuesto) |
 | 2026-12-24 | ES (jue) | exploración-momento | fichas clínicas estética | fichas clínicas estética (CO MX ES CL PE) | ninguna | — |
 | 2026-12-24 | ES (jue) | exploración-momento | historia clínica psicología | historia clínica psicología (CO MX ES CL PE) | ninguna con 10+ (Todo Lab 6 [gate: portafolio]) | — |
+| 2026-12-24 | ASIA (jue) | vecino | 宅建 過去問 | 宅建 過去問 (JP) | Gakken LEAP 3 [<4] | — |
+| 2026-12-24 | ASIA (jue) | vecino | 公職 考古題 | 公職 考古題 (TW) | KIAO 贏戰公職 26 [gate: D/local]; 雪薇英文 6 [<4] | — |
+| 2026-12-24 | ASIA (jue) | vecino | 공무원 기출 | 공무원 기출 (KR) | ORZO 40 [no: app] | — |
+| 2026-12-24 | ASIA (jue) | vecino | 電気工事士 過去問 | 電気工事士 過去問 (JP) | ninguna (cero activo) | — |
+| 2026-12-24 | ASIA (jue) | vecino | 不動產經紀人 考試 | 不動產經紀人 考試 (TW) | KIAO 25 [gate: D/local]; Jasper 16 [gate: A/local] | — |
+| 2026-12-24 | ASIA (jue) | vecino | 컴활 1급 | 컴활 1급 (KR) | ninguna (libro físico Yes24, academias) | — |
+| 2026-12-24 | ASIA (jue) | vecino | 臨床検査技師 国家試験 | 臨床検査技師 国家試験 (JP) | ninguna (universidades) | — |
+| 2026-12-24 | ASIA (jue) | vecino | TQC 證照 | TQC 證照 (TW) | ninguna (academias presenciales) | — |
+| 2026-12-24 | ASIA (jue) | exploración-huella | ねんねトレーニング | ねんねトレーニング (JP) | ninguna (4 ads) | — |
+| 2026-12-24 | ASIA (jue) | exploración-🟣 | 高齢者 レク | 高齢者 レク (JP) | ninguna con 10+ (Rehab Cloud 2) [<4] | — |
+| 2026-12-24 | ASIA (jue) | exploración-molde | 育兒 懶人包 | 育兒 懶人包 (TW) | BabyLike 10 [no: afiliado]; 奇奇一起玩樂趣 7 [<4] | — |
+| 2026-12-24 | ASIA (jue) | exploración-🟣 | 長照 活動設計 | 長照 活動設計 (TW) | ninguna (ruido de retail y servicios) | — |
+| 2026-12-24 | ASIA (jue) | exploración-momento | 굿노트 가계부 | 굿노트 가계부 (KR) | ninguna (cero activo) | — |
+| 2026-12-24 | ASIA (jue) | exploración-🟣 | 어르신 활동지 | 어르신 활동지 (KR) | SigmaSmart.en 5 [<4: todos 12-21] | — |
+| 2026-12-24 | ASIA (jue) | exploración-huella | 心理カウンセラー 資格 | 心理カウンセラー 資格 (JP) | Expressive Art Prompt Library 11 → 33 / 33 JP y ≥ 29 TW [pasa]; キュンとき！夫婦改善 10 y 16 [no verificada: lead gen] | — |
+| 2026-12-24 | ASIA (jue) | exploración-🟣 | 介護 レク ネタ | 介護 レク ネタ (JP) | ninguna (cero activo) | — |
+| 2026-12-24 | ASIA (jue) | exploración-molde | 鋼琴 自學 教材 | 鋼琴 自學 教材 (TW) | ninguna (1 ad libro) | — |
+| 2026-12-24 | ASIA (jue) | exploración-🟣 | 長輩 認知訓練 | 長輩 認知訓練 (TW) | ninguna (cursos presenciales) | — |
+| 2026-12-24 | ASIA (jue) | exploración-molde | 기타 독학 교재 | 기타 독학 교재 (KR) | ninguna (cero activo) | — |
+| 2026-12-24 | ASIA (jue) | exploración-🟣 | 주간보호 프로그램 자료 | 주간보호 프로그램 자료 (KR) | ninguna (cero activo) | — |
