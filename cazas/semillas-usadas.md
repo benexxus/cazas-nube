@@ -1295,3 +1295,23 @@ nunca se reescribe.
 | 2026-12-24 | EN (jue) | exploración-molde | python cheat sheet | python cheat sheet (US GB CA AU) | ninguna con 10+ | — |
 | 2026-12-24 | EN (jue) | exploración-molde | difficult conversations scripts | difficult conversations scripts (US GB CA AU) | ninguna con 10+ (Year Sorted 5, ads < 7 d) | — |
 | 2026-12-24 | EN (jue) | exploración-molde | salary negotiation scripts | salary negotiation scripts (US GB CA AU) | ninguna (AU cero activo) | — |
+| 2026-12-24 | EU (jue) | espejo | atlante anatomia yoga | atlante anatomia yoga (IT CH) | IT: KINEA 49 [conocida]; CH cero activo | — |
+| 2026-12-24 | EU (jue) | espejo | lire un bilan | lire un bilan (FR BE CH) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | espejo | Bilanzen lesen | Bilanzen lesen (DE AT CH) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | vecino | schede infermieristica | schede infermieristica (IT CH) | Giulia Ferri 21 [cerca] · Practical Guides 10 [recontar 12-25] · PrepMaster 9 [cerca] | — |
+| 2026-12-24 | EU (jue) | vecino | fiches infirmière | fiches infirmière (FR BE CH) | Pharmacologie Simplifiée 36 BE [<4] | — |
+| 2026-12-24 | EU (jue) | vocabulario | illustrato bonus inclusi | illustrato bonus inclusi (IT CH) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | operadores | fotografia risolta | fotografia risolta (IT CH) | Foto Compass 50 [pasa] | — |
+| 2026-12-24 | EU (jue) | operadores | atelier horizon physique | atelier horizon physique (FR BE CH) | Atelier Horizon 39 [gate: D libro impreso] | — |
+| 2026-12-24 | EU (jue) | exploración-molde | script di vendita | script di vendita (IT CH) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | exploración-molde | scripts de vente | scripts de vente (FR BE CH) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | exploración-molde | Verkaufsskripte | Verkaufsskripte (DE AT CH) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | exploración-molde | verkoopscripts | verkoopscripts (NL BE) | cero activo | — |
+| 2026-12-24 | EU (jue) | exploración-molde | modelos de contratos | modelos de contratos (PT) | ninguna con 10+ (micro-dramas) | — |
+| 2026-12-24 | EU (jue) | exploración-huella | gestione della rabbia | gestione della rabbia (IT CH) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | exploración-huella | modèle facture artisan | modèle facture artisan (FR BE CH) | ninguna (2 activos; BE CH cero activo) | — |
+| 2026-12-24 | EU (jue) | exploración-molde | Vertragsvorlagen | Vertragsvorlagen (DE AT CH) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | exploración-huella | zelfvertrouwen werkboek | zelfvertrouwen werkboek (NL BE) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | exploración-huella | pavimento pélvico exercícios | pavimento pélvico exercícios (PT) | ninguna con 10+ | — |
+| 2026-12-24 | EU (jue) | exploración-molde | modelli contratti | modelli contratti (IT CH) | ninguna (micro-dramas) | — |
+| 2026-12-24 | EU (jue) | exploración-molde | règlement intérieur modèle | règlement intérieur modèle (FR BE CH) | ninguna (micro-dramas) | — |

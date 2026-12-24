@@ -136,3 +136,8 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-27 | pendiente | Nexora | 1198702456659886 | US GB | NurseAtlas / `Nursing Study Sheets` | US 8 / 13 · GB 8 / 13 (24-12) | | EN · 2026-12-24 |
 | 2026-12-27 | pendiente | Magistium | 201532649717913 | US | ultrasound kit (`search_terms ultrasound`) | US 13 / 13 (24-12) | | EN · 2026-12-24 |
 | 2026-12-27 | pendiente | Hermetic Made Visual | 1535530336290751 | US | tarot/hermetic (sin search_terms) | 6 por barrido (24-12) | | EN · 2026-12-24 |
+| 2026-12-25 | pendiente | Practical Guides | 1398484193357703 | IT | «+100 Schede da consultare» | IT 10 / 10 creación, 0 / 10 entrega (24-12) | | EU · 2026-12-24 |
+| 2026-12-27 | pendiente | Giulia Ferri | 1424687570730566 | IT | «+100 Schede da consultare» | IT 7 / 26 (24-12) | | EU · 2026-12-24 |
+| 2026-12-27 | pendiente | Axon Academy | 1077014278820945 | FR | «La Carte de l'Italien» (`search_terms` Italien) | FR 8 visibles (24-12) | | EU · 2026-12-24 |
+| 2026-12-27 | pendiente | PrepMaster Digital Italia | 1388312337700229 | IT | `search_terms` greco antico | IT 9 / 26 entrega (24-12) | | EU · 2026-12-24 |
+| 2026-12-27 | pendiente | Pharmacologie Simplifiée | 1391162887408497 | BE FR | «Top 200 Médicaments Simplifiés» | BE 0 / 36 · FR 0 / 14 (24-12) | | EU · 2026-12-24 |

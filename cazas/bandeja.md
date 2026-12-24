@@ -1012,6 +1012,16 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Fotografia Risolta (120 schede visive en app + 6 bonos, US$ 19,99) — Foto Compass 🇮🇹 IT · `fotografia` (molde «schede visive» de un hobby) · 2026-12-24 · sesión EU
+- **Qué es:** pack de 120 fichas visuales en 8 módulos (cámara, exposición, enfoque, composición, luz, retratos, paisaje y noche, situaciones especiales) para quien dispara en automático; entrega en app (Impultienda) con fichas descargables o imprimibles + 6 bonos (diagnóstico de 30 problemas, 25 fichas de fotografía con móvil, 20 pasos de edición, reto de 30 días, guía de primeros encargos, 5 videos de 1 minuto). **US$ 19,99** pago único (tachado 67), garantía 30 días.
+- **Por qué es ganador:** **pasa · 🇮🇹 ≥ 22 / 50** (oferta única; 50 visibles de 112 est., el más viejo del 05-12 = 19 d; ≥ 22 con 7+ d por creación y por entrega, piso). 🇨🇭 también 50 visibles (66 est.), sin recontar por país. Hermanas de la misma tienda en otros idiomas (`fotografia-resolvida-pt`, `fotografija-isspresta`). Rotación de creativos con un solo título («⭐⭐⭐⭐⭐ 4,9/5»).
+- **Qué hacer:** modelar el pack de «120 fichas + 6 bonos» de fotografía para quien sale del modo automático · destino 🇮🇹 (ya vende); llevarlo a 🇫🇷 🇩🇪 🇪🇸 🇺🇸 🇬🇧 (nadie medido todavía con este molde).
+- **Ads Library por país:** 🇮🇹 https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1298142890057270 · 🇨🇭 https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CH&view_all_page_id=1298142890057270
+- **Landing:** https://fotografia-risolta.impultienda.ar/ (checkout `/checkout`; sin WhatsApp, sin persona ni cara; pie de la tienda no inspeccionado).
+- **Score:** observar (45+ d: 0, el más viejo 19 d; 50+: no medible, piso 22; duplicación sin medir; ④ hueco: por medir).
+- **Decisión:** —
+- Evidencia: API (longevidad por API); `page_ids` + país con tope de 50 (piso); snapshot (anuncio 2077437512969932) y landing leídos con Firecrawl (lectura dirigida). Original vs clon: «Clon: por verificar» (sin script). Alerta de relanzamiento: no evaluada. `ALL` no mirado.
+
 ### 🎯 L'Année d'Éveil Prête (planning anual 0-3 años, 200 jornadas × 3 edades, PDF + Word, 21,16 €) — L'Année d'Éveil Prête 🇫🇷 FR · `profesiones/material-de-clase-listo` (nodo nuevo `infancia/planning-asistentes-maternales`) · 2026-12-06 · sesión EU
 - **Qué es:** libro-planning en PDF a imprimir + versión editable (Word / Google Docs), ~300 páginas, para asistentes maternales («assistantes maternelles»): 40 semanas con un tema cada una, 200 jornadas de actividades (una actividad en 3 niveles: bebé, mediano, grande, con el mismo material), lista de material semanal, «mot pour les parents» escrito por jornada, repère de seguridad y tabla de concordancia con la Charte nationale para la visita de la PMI. **21,16 €** pago único (tachado 165,36 €, «oferta de lanzamiento» con cuenta atrás de 7 días), acceso por e-mail, garantía 30 días. Quiz de 6 preguntas antes de la oferta.
 - **Por qué es ganador:** **pasa · 🇫🇷 11 / 21** (oferta única «L'Année d'Éveil Prête»; 11 con 7+ días en los dos relojes, el más viejo del 13-nov = 23 d). 🇧🇪 0 y 🇨🇭 0 activos (solo se corre en FR). Con `ALL` la página tiene 110 anuncios (50 visibles): rota creativos a diario y solo 21 siguen activos; ángulo «PMI demain», «sans Pinterest», «5 minutes par semaine». Sin alerta de relanzamiento (7 de los 11 sobrevivientes son de los últimos 5 días: 64 %, bajo el 70 %). Un solo operador (moneda de los anuncios en USD, vendedor «Making Support», tienda Impultienda). Molde ya conocido en el cerebro: «Begin Early Activities» (Rachel Bennett, 280579905138659), aquí dirigido a un oficio con visita de control.
@@ -1033,6 +1043,15 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 - **Decisión:** —
 - Evidencia: API (longevidad por API); páginas con varias fechas de creación y ads de los últimos 30 d; `page_ids` + país con < 50; snapshot (anuncio 2402827653788427) y landing verificados con Firecrawl (lectura completa en markdown: el formato `query` no existe en esta versión de la herramienta). Filtro A por confirmar en la PC (sin redes visibles; la persona no se pudo descartar al 100 %).
 - **Re-conteo Opus 2026-12-05 (API):** ✅ 🇫🇷 **35 / 35** · 🇧🇪 **32 / 32** (más viejo 25-11). Filtro A sigue por confirmar. Re-conteo 2026-12-08.
+
+**Señales del día EU 2026-12-24**
+- Giulia Ferri (`1424687570730566`) 🇮🇹 «+100 Schede da consultare in 3 secondi» (schede de enfermería): 7 / 26 → cerca. Practical Guides (`1398484193357703`) 🇮🇹 misma oferta: 10 / 10 por creación (12-17) pero 0 / 10 por entrega (12-17 mañana) → no pasa hoy, re-conteo 2026-12-25; operador de ambas no probado, no se suman.
+- Axon Academy (`1077014278820945`) 🇫🇷: SKU nuevo «La Carte de l'Italien™ · 520 cartes» 8 con 7+ d (50 visibles / 62 est.) → cerca, re-conteo 2026-12-27 (3 d) y 12-31.
+- PrepMaster Digital Italia (`1388312337700229`) 🇮🇹 «Greco antico: il libro con i disegni»: 9 / 26 por entrega (13 por creación) → cerca, re-conteo 12-27 (¿libro impreso? por verificar landing). Otras ofertas (tributario, INPS, DSGA) = concurso de un solo país.
+- Atelier Horizon (`988601281012434`) 🇫🇷 «La physique expliquée en 60 secondes» 16-19 / 39 pasa la vara, pero `[gate: D libro impreso]` (landing oyvi.store, «Physics in a Minute», libro con envío); no tarjeta.
+- Pharmacologie Simplifiée (`1391162887408497`) 🇧🇪 36 / 🇫🇷 14 activos «Top 200 Médicaments Simplifiés» (cahier de coloriage): todo creado 12-22 → 0 sobrevivientes; re-conteo 2026-12-27.
+- Hueco: `verkoopscripts` 0 activos en 🇳🇱 🇧🇪 · `modèle facture artisan` 0 activos en 🇧🇪 🇨🇭 · `atlante anatomia yoga` 0 activos en 🇨🇭 (KINEA solo IT) · guiones de venta en PDF: nadie en FR IT DE (solo reclutamiento y marcas personales).
+- Keywords contaminadas por micro-dramas «(Doppiaggio)»: `modelli contratti`, `modelos de contratos`, `règlement intérieur modèle`.
 
 **Señales del día EU 2026-12-06**
 - Download Studio (`1344017652136102`) 🇨🇭: 14 / 19 con 7+ días, repartidos en 5+ ofertas distintas en inglés (planes de clase de yoga / pilates reformer, «Complete Research Methods Course», «Whole Course. One Pack.»); sin corte por oferta → vigilancia. Re-conteo 2026-12-09 por título.
