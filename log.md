@@ -128,3 +128,4 @@
 ## [2026-12-24] caza-auto | EN A huella prueba100 embudo20 → 3 candidatos a bandeja (NurseAtlas / Digital Box US 21 GB 20 CA 21 AU 10 · Psychology Made Visual AU ≥ 35 · Magistium ultrasound kit US 13; señales: Nexora 8 / 13 cerca)
 ## [2026-12-24] caza-auto | EU A huella prueba100 embudo20 → 1 candidato a bandeja (Foto Compass IT ≥ 22 / 50; señales: Giulia Ferri 7 / 26, Axon Carte de l'Italien 8, PrepMaster greco 9; Atelier Horizon [gate: D libro impreso])
 ## [2026-12-24] caza-auto | ESTE B prueba100 embudo20 → 1 candidato a bandeja (Janet Woolsley PL 29 / 29; señales: Księgarnia PL cerca, Lunara CZ vigilancia, SKUs nuevos Fenix y Edu Digital HU)
+## [2026-12-24] caza-auto | BR B prueba100 embudo20 → 1 candidato a bandeja (Sofia Bellini 12 / 16 farmacologia dentistas; señales: Ficha Pronta 6 / 29, Arq Marina Costa 5 / 33, TESTE 4 / 26, Bdigital17 4 / 4 vigilancia; Ficha Técnica PRO gate D)

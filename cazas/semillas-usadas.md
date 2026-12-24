@@ -1335,3 +1335,23 @@ nunca se reescribe.
 | 2026-12-24 | ESTE (jue) | exploración-momento | ćwiczenia poczucie wartości | ćwiczenia poczucie wartości (PL) | Księgarnia Narzędzi psychologicznych [cerca: 7 / 36 en medytacje]; Smart Books 10 [<4: 12-22] | — |
 | 2026-12-24 | ESTE (jue) | exploración-momento | otázky pro páry | otázky pro páry (CZ) | ninguna (juegos de cartas físicos) | — |
 | 2026-12-24 | ESTE (jue) | exploración-momento | kérdések pároknak | kérdések pároknak (HU) | ninguna (juegos de cartas físicos) | — |
+| 2026-12-24 | BR (jue) | espejo | demonstrações financeiras ilustradas | demonstrações financeiras ilustradas (BR) | cero activo (ALL: 2 fanpages apagadas) | — |
+| 2026-12-24 | BR (jue) | espejo | esquemas hidráulicos | esquemas hidráulicos (BR) | ninguna [<4] | — |
+| 2026-12-24 | BR (jue) | espejo | apostila de chaveiro | apostila de chaveiro (BR) | ninguna [<4] | — |
+| 2026-12-24 | BR (jue) | vecino | enfermagem mapas mentais | enfermagem mapas mentais (BR) | TESTE 17 [vigilancia: 4 / 26 por entrega] | — |
+| 2026-12-24 | BR (jue) | vecino | farmacologia flashcards | farmacologia flashcards (BR) | Sofia Bellini 16 [pasa 12 / 16]; Notion Estudos 17 [operador conocido] | — |
+| 2026-12-24 | BR (jue) | vocabulario | mapas ilustrados bônus | mapas ilustrados bônus (BR) | ninguna [<4] | — |
+| 2026-12-24 | BR (jue) | operadores | pack de moldes | pack de moldes (BR) | Lab Clube 20 [no: kits físicos] | — |
+| 2026-12-24 | BR (jue) | operadores | atlas de patologias | atlas de patologias (BR) | Arq Marina Costa 31 [vigilancia 5 / 33] | — |
+| 2026-12-24 | BR (jue) | exploración-molde | script para corretor | script para corretor (BR) | ninguna [<4] | — |
+| 2026-12-24 | BR (jue) | exploración-molde | scripts atendimento clínica | scripts atendimento clínica (BR) | ninguna 10+ (Bdigital17 4 / 4 [vigilancia]) | — |
+| 2026-12-24 | BR (jue) | exploración-molde | contrato prestação serviços | contrato prestação serviços (BR) | ninguna (abogados y servicios) | — |
+| 2026-12-24 | BR (jue) | exploración-molde | planilha para confeitaria | planilha para confeitaria (BR) | Ficha Técnica PRO 12 [gate: D software] | — |
+| 2026-12-24 | BR (jue) | exploración-molde | planilha para salão | planilha para salão (BR) | Cantinho das Histórias 24 [no infoproducto] | — |
+| 2026-12-24 | BR (jue) | exploración-molde | planilha para oficina | planilha para oficina (BR) | ninguna (software) | — |
+| 2026-12-24 | BR (jue) | exploración-molde | planilha de treino | planilha de treino (BR) | ninguna | — |
+| 2026-12-24 | BR (jue) | exploración-molde | planilha de obra | planilha de obra (BR) | ninguna (apps/calculadoras) | — |
+| 2026-12-24 | BR (jue) | exploración-molde | precificação de serviços | precificação de serviços (BR) | ninguna | — |
+| 2026-12-24 | BR (jue) | exploración-molde | fichas de anamnese | fichas de anamnese (BR) | Ficha Pronta 23 [vigilancia 6 / 29] | — |
+| 2026-12-24 | BR (jue) | exploración-molde | anamnese estética | anamnese estética (BR) | Sous Clinic 10 [software] | — |
+| 2026-12-24 | BR (jue) | exploración-molde | prontuário psicologia | prontuário psicologia (BR) | M3 Clínico 15 [software]; PsiDoc Pronto 8 [<4 sobrev.] | — |

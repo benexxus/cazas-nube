@@ -145,3 +145,9 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-27 | pendiente | Lunara | 1477176142147581 | CZ | «Tentokrát si zvol sebe» / «Rozpočet mámy» | CZ 4 / 10 (24-12) | | ESTE · 2026-12-24 |
 | 2026-12-29 | pendiente | Smart Books · Visual Guides | 1317535328116121 · 984256791445213 | PL · RO | título «⭐ (4.9/5.0)» | PL 0 / 10 · RO 0 / 11 (todos 12-22) | | ESTE · 2026-12-24 |
 | 2026-12-31 | pendiente | Fenix Library | 1455853117614278 | HU | Energetikai / Talajmechanika / Világosító (SKUs 12-23) | HU 0 / 50 visibles, 1.113 est. (24-12) | | ESTE · 2026-12-24 |
+| 2026-12-27 | pendiente | Ficha Pronta | 1540297872494100 | BR | Termos e fichas com o nome da sua clínica | BR 6 / 29 (24-12) | | BR · 2026-12-24 |
+| 2026-12-27 | pendiente | Arq Marina Costa | 1498513230270862 | BR | Atlas visual para consultar na obra | BR 5 / 33 (24-12) | | BR · 2026-12-24 |
+| 2026-12-27 | pendiente | TESTE | 332924783241859 | BR | 350 Mapas Mentais de Enfermagem por R$ 17,90 | BR 4 / 26 por entrega, 13 por creación (24-12) | | BR · 2026-12-24 |
+| 2026-12-27 | pendiente | Bdigital17 | 109445844653723 | BR | Mais de 100 scripts para sua clínica por R$ 37 | BR 4 / 4 (24-12) | | BR · 2026-12-24 |
+| 2026-12-27 | pendiente | Notion Estudos (TO y RH) | 128822573650748 | BR | Caderno do Acadêmico de Terapia Ocupacional / Recursos Humanos | BR 0 / 10 + 0 / 10 (todos 12-18) | | BR · 2026-12-24 |
+| 2026-12-27 | pendiente | PsiDoc Pronto | 102254535444751 | BR | 158 itens para psicólogas | BR 0 / 12 (12-21/23) | | BR · 2026-12-24 |
