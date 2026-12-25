@@ -1495,3 +1495,23 @@ nunca se reescribe.
 | 2026-12-25 | ES (vie) | exploración-momento | devocional para mujeres | devocional para mujeres (CO MX ES CL PE) | Siendo Feliz 17 [lead magnet, no verificada] | — |
 | 2026-12-25 | ES (vie) | exploración-molde | manual de tarot | manual de tarot (CO MX ES CL PE) | Soyjulietacelis 8 [persona, no verificada] | — |
 | 2026-12-25 | ES (vie) | exploración-huella | numerología guía | numerología guía (CO MX ES CL PE) | Lectura Integral 10 CO [WhatsApp, no verificada] | — |
+| 2026-12-25 | ASIA (vie) | vecino | SQLD 기출 | SQLD 기출 (KR) | cero activo | — |
+| 2026-12-25 | ASIA (vie) | vecino | 小学校教員 資格認定試験 | 小学校教員 資格認定試験 (JP) | 記憶の学校 1 [<4] | — |
+| 2026-12-25 | ASIA (vie) | exploración-huella | 果樹 剪定 図解 | 果樹 剪定 図解 (JP) | cero activo | — |
+| 2026-12-25 | ASIA (vie) | exploración-momento | 介護 レク 素材 | 介護 レク 素材 (JP) 🟣 | Pokwsku studio 5 [<4] | — |
+| 2026-12-25 | ASIA (vie) | exploración-huella | 果樹 修剪 | 果樹 修剪 (TW) | ruido físico | — |
+| 2026-12-25 | ASIA (vie) | exploración-momento | 情緒 圖卡 | 情緒 圖卡 (TW) 🟣 | 茜茜 3 [<4] | — |
+| 2026-12-25 | ASIA (vie) | exploración-molde | 영업 화법 | 영업 화법 (KR) | 윤미애 43 [gate: marca personal] | — |
+| 2026-12-25 | ASIA (vie) | exploración-momento | 노인 미술활동 | 노인 미술활동 (KR) 🟣 | cero activo | — |
+| 2026-12-25 | ASIA (vie) | exploración-molde | 認知行動療法 ワークシート | 認知行動療法 ワークシート (JP) | cero activo | — |
+| 2026-12-25 | ASIA (vie) | exploración-momento | ビジョントレーニング プリント | ビジョントレーニング プリント (JP) 🟣 | cero activo | — |
+| 2026-12-25 | ASIA (vie) | exploración-molde | 諮商 技巧 | 諮商 技巧 (TW) | 天下雜誌 3 [<4] | — |
+| 2026-12-25 | ASIA (vie) | exploración-momento | 特教 教材 | 特教 教材 (TW) 🟣 | ONG 1 [<4] | — |
+| 2026-12-25 | ASIA (vie) | exploración-huella | 감정카드 PDF | 감정카드 PDF (KR) | cero activo | — |
+| 2026-12-25 | ASIA (vie) | exploración-momento | 발달장애 활동지 | 발달장애 활동지 (KR) 🟣 | cero activo | — |
+| 2026-12-25 | ASIA (vie) | vecino | 臨床心理師 考試 | 臨床心理師 考試 (TW) | KidPro 2 [<4] | — |
+| 2026-12-25 | ASIA (vie) | vecino | 직업상담사 기출 | 직업상담사 기출 (KR) | cero activo | — |
+| 2026-12-25 | ASIA (vie) | vecino | ネイリスト 検定 | ネイリスト 検定 (JP) | escuelas físicas [<4] | — |
+| 2026-12-25 | ASIA (vie) | vecino | 語言治療 國考 | 語言治療 國考 (TW) | DREX 1 [<4] | — |
+| 2026-12-25 | ASIA (vie) | vecino | 작업치료사 국시 | 작업치료사 국시 (KR) | cero activo | — |
+| 2026-12-25 | ASIA (vie) | vecino | 第二種電気工事士 過去問 | 第二種電気工事士 過去問 (JP) | cero activo | — |
