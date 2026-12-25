@@ -171,3 +171,9 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-28 | pendiente | Emotionale Fragen · 100+ Fragen für echte Gespräche | 434068459781946 | DE | search_terms `Fragen` | ≥ 50 activos de 12-22/23, 0 con 7+ d (12-25) | | EU · 2026-12-25 |
 | 2026-12-28 | pendiente | Download Studio · All of Nutrition in 240 Maps | 1344017652136102 | CH | `Nutrition` | 6 activos (3 de 12-15), 0 con 7+ d (12-25) | | EU · 2026-12-25 |
 | 2026-12-28 | pendiente | Tom H · Parkinson guide pratique | 1435763346280212 | FR | `Parkinson` | 8 ads de 12-23, 0 con 7+ d (12-25) | | EU · 2026-12-25 |
+| 2026-12-28 | pendiente | Könnyű Office · Excel a nulláról, képekkel / Kész órai anyagok | 1511487042043336 | HU | `Excel` + page_ids | ≥ 37 / 58 (12-25), piso por tope de 50 | | ESTE · 2026-12-25 |
+| 2026-12-28 | pendiente | Marta Kamińska · 215 lekcji angielskiego | 1401824573015752 | PL | `215 lekcji angielskiego` | ≥ 16 / 50 (12-25), piso | | ESTE · 2026-12-25 |
+| 2026-12-28 | pendiente | Marta Kamińska · Cała matematyka w 120 mapach | 1401824573015752 | PL | `MATEMATYKA W 120 MAPACH` | ≥ 19 / 50 (12-25), piso | | ESTE · 2026-12-25 |
+| 2026-12-28 | pendiente | Atlas Terapeutic Vizual · FizioHarta | 1408033785736088 | RO | page_ids + RO | 10 / 16 (12-25), cohorte justa | | ESTE · 2026-12-25 |
+| 2026-12-28 | pendiente | Terápiás Vizuális Atlasz | 1311458505394563 | HU | page_ids + HU | 10 / 16 (12-25), bajó de ≥ 26 / 50 | | ESTE · 2026-12-25 |
+| 2026-12-30 | pendiente | Fluent Maps Lab · Mów. Nie tylko się ucz. | 1582720951594600 | PL | page_ids + PL | 16 activos de 12-22, 0 con 7+ d (12-25) | | ESTE · 2026-12-25 |

@@ -1435,3 +1435,23 @@ nunca se reescribe.
 | 2026-12-25 | EU (vie) | exploración-huella | exercices confiance en soi | exercices confiance en soi (FR BE CH) | ninguna (MentorShow 17 curso) | — |
 | 2026-12-25 | EU (vie) | exploración-molde | Fragen für Paare | Fragen für Paare (DE AT CH) | Emotionale Fragen 20 [recontar 12-28: 0 / ≥ 50] | — |
 | 2026-12-25 | EU (vie) | exploración-momento | overgang gids | overgang gids (NL BE) | ninguna | — |
+| 2026-12-25 | ESTE (vie) | espejo | pénzügyi beszámoló olvasása | pénzügyi beszámoló olvasása (HU) | cero activo | — |
+| 2026-12-25 | ESTE (vie) | espejo | scheme hidraulice | scheme hidraulice (RO) | 2 activos de bombas de calor (Meseriva) | — |
+| 2026-12-25 | ESTE (vie) | espejo | angielski mapy myśli | angielski mapy myśli (PL) | Fluent Maps Lab 16 [cerca/vigilancia: 0 sobrev., lote 12-22] · Instytut Lingwistyki 42 [gate: servicio] · Marta Kamińska 50+ [pasa]  | Marta Kamińska (idiomas/mapas escolares PL) |
+| 2026-12-25 | ESTE (vie) | vecino | ošetřovatelství kartičky | ošetřovatelství kartičky (CZ) | 1 activo (AnatoSchema, < 7 d) [<4] | — |
+| 2026-12-25 | ESTE (vie) | vecino | ápolás jegyzet | ápolás jegyzet (HU) | cero activo (ALL: ruido) | — |
+| 2026-12-25 | ESTE (vie) | vocabulario | w rysunkach bonusy | w rysunkach bonusy (PL) | Fenix Library ~46 [no verificada: 12-23/24, 0 sobrev.] | — |
+| 2026-12-25 | ESTE (vie) | operadores | könnyű office | könnyű office (HU) | Könnyű Office ≥ 37 / 58 [pasa → tarjeta] | Könnyű Office (HU) |
+| 2026-12-25 | ESTE (vie) | operadores | śpiewnik bez barre | śpiewnik bez barre (PL) | Vivian Hartwell [recontar PC: ACTIVE 0 con ads del 12-19] | — |
+| 2026-12-25 | ESTE (vie) | exploración-molde | întrebări pentru cupluri | întrebări pentru cupluri (RO) | Mindwill 20 [gate: D físico, juego de cartas] | — |
+| 2026-12-25 | ESTE (vie) | exploración-molde | pytania dla par | pytania dla par (PL) | ninguna con 10+ (Daria Kamińska 2, Nest Moments 1) | — |
+| 2026-12-25 | ESTE (vie) | exploración-huella | citová závislost | citová závislost (CZ) | ninguna (Everyday Astrology 4 quiz) | — |
+| 2026-12-25 | ESTE (vie) | exploración-huella | érzelmi függőség | érzelmi függőség (HU) | ninguna | — |
+| 2026-12-25 | ESTE (vie) | exploración-huella | dependență emoțională | dependență emoțională (RO) | ninguna (Editura Gold 6 libros infantiles) | — |
+| 2026-12-25 | ESTE (vie) | exploración-huella | uzależnienie emocjonalne | uzależnienie emocjonalne (PL) | ninguna | — |
+| 2026-12-25 | ESTE (vie) | exploración-momento | tarot příručka | tarot příručka (CZ) | cero activo (ALL 5) | — |
+| 2026-12-25 | ESTE (vie) | exploración-momento | tarot kézikönyv | tarot kézikönyv (HU) | cero activo (ALL 13) | — |
+| 2026-12-25 | ESTE (vie) | exploración-momento | manual tarot | manual tarot (RO) | ninguna (2-3 ads) | — |
+| 2026-12-25 | ESTE (vie) | exploración-momento | podręcznik tarota | podręcznik tarota (PL) | cero activo (ALL 13: Lumera 5 de 12-01) | — |
+| 2026-12-25 | ESTE (vie) | exploración-molde | léčivé bylinky průvodce | léčivé bylinky průvodce (CZ) | cero activo (ALL 17: libros físicos 3x1) | — |
+| 2026-12-25 | ESTE (vie) | exploración-molde | gyógynövény útmutató | gyógynövény útmutató (HU) | ninguna (Brahmayurveda 20 servicio; Elveszett Bölcsesség 7 libro) | — |
