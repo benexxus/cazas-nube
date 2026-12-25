@@ -334,6 +334,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | ESTE (vie 05:46) | C operadores → prueba 100 + embudo 20 keywords en 5 motores | — | en curso | — | — |
 | 2026-12-25 | EU (vie 05:15) | B perforar → prueba 100 + embudo 20 keywords en 5 motores | — | 20 keywords (3 espejo · 2 vecino · 1 vocabulario · 2 operadores · 12 exploración) × IT CH FR BE DE AT NL PT en 2 subagentes Sonnet (ambos con tabla) + ronda de 5 operadores + 3 pasos rápidos + 2 `firecrawl_scrape` | 0 tarjetas · señales: Thomas Bernard «200 Cartes Neuropsychologie» FR ≥ 28 / BE 23 por creación, 6,9 d por entrega (re-conteo 12-26), Emotionale Fragen DE ≥ 50 de 12-22/23, Download Studio CH SKU nuevos Nutrition | sin nodo (prueba 100) |
 | 2026-12-25 | EN (vie 01:10) | B perforar → prueba 100 + embudo 20 keywords en 5 motores | — | en curso |
 | 2026-12-24 | ASIA (jue 09:15) | A huella (prueba 100) + embudo 20 keywords en 5 motores | — | 20 keywords de prueba-100 (8 vecino · 12 exploración, 5 con 🟣) × JP 7 · TW 7 · KR 6 en 2 subagentes Sonnet (ambos con tabla completa en ~1 min) + ronda de operadores (Northpage JP, 비주얼 KR) + 6 páginas verificadas; Firecrawl abrió snapshot (`links`) y landing | 1 tarjeta (Expressive Art Prompt Library JP 33 / 33 · TW ≥ 29 / 84, 🟣 borde) + señales (Northpage SKUs nuevos, SigmaSmart KR 🟣) | sin nodo; alta `profesiones/arte-expresivo-material-clinico` (virgen) |
