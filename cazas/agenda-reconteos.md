@@ -162,3 +162,8 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-27 | pendiente | Northpage · バレーボール練習メニュー大全500 | 109412195383990 | JP | バレーボール練習メニュー大全500 | ≈14 activos (12-17), 0 con 7+ d por entrega (24-12) | | ASIA · 2026-12-24 |
 | 2026-12-27 | pendiente | Northpage · 救急図解ノート | 109412195383990 | JP | 救急 図解ノート | 14 activos (12-19), 0 con 7+ d (24-12) | | ASIA · 2026-12-24 |
 | 2026-12-27 | pendiente | SigmaSmart.en · 어르신 활동 프로그램 | 1240702875795368 | KR | 100+ 바로 쓰는 어르신 활동 프로그램 | 5 activos (12-21), 0 con 7+ d (24-12) | | ASIA · 2026-12-24 |
+| 2026-12-28 | pendiente | Studio Visivo · Myofascial & Trigger Point | 1453132321211846 | GB | 120+ Myofascial & Trigger Point Techniques | 9 sobrev. (12-25), AU 11 · CA 6 | | EN · 2026-12-25 |
+| 2026-12-28 | pendiente | Daniel G · Scripts Built for Your Deal / The Stall | 720712971131621 | US GB CA | Scripts Built for Your Deal · The Stall Has an Answer | ≈ 19 sobrev. en total, 4-5 por oferta (12-25) | | EN · 2026-12-25 |
+| 2026-12-28 | pendiente | Ultimate Life OS · planilla anfitrión de alquiler | 258977330641466 | US | Signs Go Up Before The First Guest | ≈ 4-5 activos creados 12-19/20 (12-25) | | EN · 2026-12-25 |
+| 2026-12-28 | pendiente | Couples Therapy Visual Atlas · USA | 1523746094156810 | US | Couples Therapist? 120 visual maps | 5 activos de 12-23, 0 con 7+ d (12-25) | | EN · 2026-12-25 |
+| 2026-12-29 | pendiente | Grafetta · Illustrated + 2 bonus books | 1519501427902439 | GB CA AU | Septic Tanks Illustrated + 2 gifts | 35 GB / 23 CA / 20 AU activos de 12-22/23, 0 con 7+ d (12-25) | | EN · 2026-12-25 |

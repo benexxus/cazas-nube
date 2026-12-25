@@ -1395,3 +1395,23 @@ nunca se reescribe.
 | 2026-12-24 | ASIA (jue) | exploración-🟣 | 長輩 認知訓練 | 長輩 認知訓練 (TW) | ninguna (cursos presenciales) | — |
 | 2026-12-24 | ASIA (jue) | exploración-molde | 기타 독학 교재 | 기타 독학 교재 (KR) | ninguna (cero activo) | — |
 | 2026-12-24 | ASIA (jue) | exploración-🟣 | 주간보호 프로그램 자료 | 주간보호 프로그램 자료 (KR) | ninguna (cero activo) | — |
+| 2026-12-25 | EN (vie) | espejo | therapy visual atlas | therapy visual atlas (US GB CA AU) | Northpage [conocida] · Studio Visivo 1453132321211846 [pasa] · Couples Therapy Visual Atlas 1523746094156810 [<4, nuevo 12-23] | — |
+| 2026-12-25 | EN (vie) | espejo | stoic mind guide | stoic mind guide (US GB CA AU) | ninguna (US 3 págs, CA y AU cero activo) | — |
+| 2026-12-25 | EN (vie) | espejo | cheese aging guide | cheese aging guide (US GB CA AU) | ninguna (GB CA AU cero activo) | — |
+| 2026-12-25 | EN (vie) | vecino | pharmacology visual guide | pharmacology visual guide (US GB CA AU) | Mayra Chacón 1087759584429418 [pasa] · Claire Harmon 103640742056692 [recontar PC] | — |
+| 2026-12-25 | EN (vie) | vecino | pharmacology flashcards | pharmacology flashcards (US GB CA AU) | Mayra Chacón [pasa] · Claire Harmon [recontar PC] | — |
+| 2026-12-25 | EN (vie) | vocabulario | illustrated bonus books | illustrated bonus books (US GB CA AU) | Grafetta 1519501427902439 [<4, nuevo 12-22] · Sketchwise Books 1533033793216190 [<4] · Pencraft Manuals 1528406293682526 [<4] · Fenix Library [conocida] | — |
+| 2026-12-25 | EN (vie) | operadores | wood frame basics | wood frame basics (US GB CA AU) | Magistium [conocida] (CA AU cero activo) | — |
+| 2026-12-25 | EN (vie) | operadores | german grammar visual | german grammar visual (US GB CA AU) | German Grammar Made Visual 1469941799530737 [conocida] | — |
+| 2026-12-25 | EN (vie) | exploración-molde | real estate scripts | real estate scripts (US GB CA AU) | Daniel G 720712971131621 [vigilancia] | — |
+| 2026-12-25 | EN (vie) | exploración-molde | cold call scripts | cold call scripts (US GB CA AU) | ninguna | — |
+| 2026-12-25 | EN (vie) | exploración-molde | new manager toolkit | new manager toolkit (US GB CA AU) | ninguna (Upstream HR 7 ads) | — |
+| 2026-12-25 | EN (vie) | exploración-molde | performance review templates | performance review templates (US GB CA AU) | ninguna | — |
+| 2026-12-25 | EN (vie) | exploración-molde | employee handbook template | employee handbook template (US GB CA AU) | ninguna (GB AU cero activo) | — |
+| 2026-12-25 | EN (vie) | exploración-molde | property management templates | property management templates (US GB CA AU) | ninguna | — |
+| 2026-12-25 | EN (vie) | exploración-molde | bookkeeping templates | bookkeeping templates (US GB CA AU) | Excelbychris 316333711567922 [gate: A marca personal] | — |
+| 2026-12-25 | EN (vie) | exploración-molde | freelance contract templates | freelance contract templates (US GB CA AU) | ninguna (cero activo en los 4) | — |
+| 2026-12-25 | EN (vie) | exploración-molde | therapy session templates | therapy session templates (US GB CA AU) | ninguna | — |
+| 2026-12-25 | EN (vie) | exploración-molde | private practice forms | private practice forms (US GB CA AU) | ninguna (ruido de dramas) | — |
+| 2026-12-25 | EN (vie) | exploración-molde | massage intake forms | massage intake forms (US GB CA AU) | Kit Online 694829257056991 [ya en bandeja] | — |
+| 2026-12-25 | EN (vie) | exploración-molde | salon business templates | salon business templates (US GB CA AU) | ninguna | — |
