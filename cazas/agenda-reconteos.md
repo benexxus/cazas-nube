@@ -177,3 +177,7 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-28 | pendiente | Atlas Terapeutic Vizual · FizioHarta | 1408033785736088 | RO | page_ids + RO | 10 / 16 (12-25), cohorte justa | | ESTE · 2026-12-25 |
 | 2026-12-28 | pendiente | Terápiás Vizuális Atlasz | 1311458505394563 | HU | page_ids + HU | 10 / 16 (12-25), bajó de ≥ 26 / 50 | | ESTE · 2026-12-25 |
 | 2026-12-30 | pendiente | Fluent Maps Lab · Mów. Nie tylko się ucz. | 1582720951594600 | PL | page_ids + PL | 16 activos de 12-22, 0 con 7+ d (12-25) | | ESTE · 2026-12-25 |
+| 2026-12-28 | pendiente | Alpha Desbravador · «Aplicativo para Pregadores» (esboços adventistas) | 913114855224790 | BR | page_ids + BR | cerca 9 / 10 (12-25); entregable app + PDF (gate D) | | BR · 2026-12-25 |
+| 2026-12-28 | pendiente | Larissa Lima («4.9 / 5.0») | 1011679655359418 | BR | page_ids + BR | vigilancia 4 / 8 (12-25); oferta sin abrir | | BR · 2026-12-25 |
+| 2026-12-28 | pendiente | Fundamento da Fé · Kit R$ 9,90 «Aliança na Palavra» / «Palavra Viva» | 1527551567111308 | BR | page_ids + BR | 0 / 17, tanda 12-24 (observación) | | BR · 2026-12-25 |
+| 2026-12-28 | pendiente | Bíblia Católica Desvendada · «A partir de R$ 9,90» | 1506249762577629 | BR | page_ids + BR | 0 / 12, tanda 12-24 (observación) | | BR · 2026-12-25 |

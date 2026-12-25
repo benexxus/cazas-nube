@@ -1455,3 +1455,23 @@ nunca se reescribe.
 | 2026-12-25 | ESTE (vie) | exploración-momento | podręcznik tarota | podręcznik tarota (PL) | cero activo (ALL 13: Lumera 5 de 12-01) | — |
 | 2026-12-25 | ESTE (vie) | exploración-molde | léčivé bylinky průvodce | léčivé bylinky průvodce (CZ) | cero activo (ALL 17: libros físicos 3x1) | — |
 | 2026-12-25 | ESTE (vie) | exploración-molde | gyógynövény útmutató | gyógynövény útmutató (HU) | ninguna (Brahmayurveda 20 servicio; Elveszett Bölcsesség 7 libro) | — |
+| 2026-12-25 | BR (vie) | espejo | mente estoica | mente estoica (BR) | Mente Mulher Estoica 12 [posible zombi: sin ads de los últimos 30 d], Conceito Estoico 26 [posible zombi: una sola fecha de creación, 19-feb] | — |
+| 2026-12-25 | BR (vie) | espejo | inglês em mapas | inglês em mapas (BR) | Biblioteca Mapeada 13 [<4: 3 con 7+ d] | — |
+| 2026-12-25 | BR (vie) | espejo | italiano ilustrado | italiano ilustrado (BR) | ninguna (Mapa Ilustrado & Visual 4 de 12-18) | — |
+| 2026-12-25 | BR (vie) | vecino | veterinária mapas mentais | veterinária mapas mentais (BR) | ninguna (≤2 ads) | — |
+| 2026-12-25 | BR (vie) | vecino | odontologia resumos | odontologia resumos (BR) | Portal Odonto Cursos 24 [no verificada: cursos], Dentista On 10 [no verificada: cupom/curso] | — |
+| 2026-12-25 | BR (vie) | vocabulario | ilustrado passo a passo | ilustrado passo a passo (BR) | Êxito Formação Profissional 36 [no infoproducto] | — |
+| 2026-12-25 | BR (vie) | operadores | manual do eletricista ilustrado | manual do eletricista ilustrado (BR) | ninguna (≤6 ads; Elétrica na Prática y Manual do eletricista 2-3) | — |
+| 2026-12-25 | BR (vie) | operadores | nova mind manual | nova mind manual (BR) | ninguna (4 anuncios en total) | — |
+| 2026-12-25 | BR (vie) | exploración | recursos terapêuticos | recursos terapêuticos (BR) | Fernanda Oliveira 10 [no verificada: de 12-24] | — |
+| 2026-12-25 | BR (vie) | exploración | baralho terapêutico | baralho terapêutico (BR) | ninguna (Editora Garden 7 físico) | — |
+| 2026-12-25 | BR (vie) | exploración | autoestima exercícios | autoestima exercícios (BR) | Pilates em Casa 23 [no infoproducto: fitness] | — |
+| 2026-12-25 | BR (vie) | exploración | ansiedade caderno | ansiedade caderno (BR) | André Tomé 16 [gate A: marca personal] | — |
+| 2026-12-25 | BR (vie) | exploración | dependência emocional | dependência emocional (BR) | Elton Euler 33 [gate A: marca personal] | — |
+| 2026-12-25 | BR (vie) | exploración | perguntas para casal | perguntas para casal (BR) | Fundamento da Fé 10 [<4: 0 / 17, tanda de 12-24] | — |
+| 2026-12-25 | BR (vie) | exploración | esboços de sermões | esboços de sermões (BR) | Alpha Desbravador 10 [cerca: 9 / 10; gate D: app] | — |
+| 2026-12-25 | BR (vie) | exploración | mapa da bíblia | mapa da bíblia (BR) | Bíblia Católica Desvendada 12 [<4: 0 / 12, de 12-24], Fundamento da Fé 12 [<4] | — |
+| 2026-12-25 | BR (vie) | exploración | devocional para mulheres | devocional para mulheres (BR) | Gabi Terapeuta Cristã 14 [no verificada: terapeuta, gancho WhatsApp] | — |
+| 2026-12-25 | BR (vie) | exploración | curso de teologia apostila | curso de teologia apostila (BR) | ninguna (9 ads en total) | — |
+| 2026-12-25 | BR (vie) | exploración | tarot apostila | tarot apostila (BR) | Fernanda Beppler 47 [gate A: marca personal; 0 con 7+ d entre los 50 visibles] | — |
+| 2026-12-25 | BR (vie) | exploración | numerologia guia | numerologia guia (BR) | ninguna (≤4 ads por página) | — |
