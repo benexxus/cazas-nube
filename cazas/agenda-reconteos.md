@@ -167,3 +167,7 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-28 | pendiente | Ultimate Life OS · planilla anfitrión de alquiler | 258977330641466 | US | Signs Go Up Before The First Guest | ≈ 4-5 activos creados 12-19/20 (12-25) | | EN · 2026-12-25 |
 | 2026-12-28 | pendiente | Couples Therapy Visual Atlas · USA | 1523746094156810 | US | Couples Therapist? 120 visual maps | 5 activos de 12-23, 0 con 7+ d (12-25) | | EN · 2026-12-25 |
 | 2026-12-29 | pendiente | Grafetta · Illustrated + 2 bonus books | 1519501427902439 | GB CA AU | Septic Tanks Illustrated + 2 gifts | 35 GB / 23 CA / 20 AU activos de 12-22/23, 0 con 7+ d (12-25) | | EN · 2026-12-25 |
+| 2026-12-26 | pendiente | Thomas Bernard · 200 Cartes Visuelles de Neuropsychologie | 1257844197417780 | FR BE CH | search_terms `Neuropsychologie` | FR ≥ 28 · BE 23 / 26 por creación 12-17, 6,9 d por entrega (12-25) | | EU · 2026-12-25 |
+| 2026-12-28 | pendiente | Emotionale Fragen · 100+ Fragen für echte Gespräche | 434068459781946 | DE | search_terms `Fragen` | ≥ 50 activos de 12-22/23, 0 con 7+ d (12-25) | | EU · 2026-12-25 |
+| 2026-12-28 | pendiente | Download Studio · All of Nutrition in 240 Maps | 1344017652136102 | CH | `Nutrition` | 6 activos (3 de 12-15), 0 con 7+ d (12-25) | | EU · 2026-12-25 |
+| 2026-12-28 | pendiente | Tom H · Parkinson guide pratique | 1435763346280212 | FR | `Parkinson` | 8 ads de 12-23, 0 con 7+ d (12-25) | | EU · 2026-12-25 |

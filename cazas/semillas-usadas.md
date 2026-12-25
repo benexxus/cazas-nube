@@ -1415,3 +1415,23 @@ nunca se reescribe.
 | 2026-12-25 | EN (vie) | exploración-molde | private practice forms | private practice forms (US GB CA AU) | ninguna (ruido de dramas) | — |
 | 2026-12-25 | EN (vie) | exploración-molde | massage intake forms | massage intake forms (US GB CA AU) | Kit Online 694829257056991 [ya en bandeja] | — |
 | 2026-12-25 | EN (vie) | exploración-molde | salon business templates | salon business templates (US GB CA AU) | ninguna | — |
+| 2026-12-25 | EU (vie) | espejo | jaarrekening lezen | jaarrekening lezen (NL BE) | ninguna (NL 3 ads; BE cero activo) | — |
+| 2026-12-25 | EU (vie) | espejo | atlas anatomia ioga | atlas anatomia ioga (PT) | cero activo (2 mediciones) | — |
+| 2026-12-25 | EU (vie) | espejo | leggere il bilancio | leggere il bilancio (IT CH) | ninguna con 10+ (Mirco Gasparotto 41 [gate: A consultor, no verificada]) | — |
+| 2026-12-25 | EU (vie) | vecino | Pflege Lernkarten | Pflege Lernkarten (DE AT CH) | ninguna | — |
+| 2026-12-25 | EU (vie) | vecino | verpleegkunde samenvatting | verpleegkunde samenvatting (NL BE) | cero activo | — |
+| 2026-12-25 | EU (vie) | vocabulario | illustré bonus offerts | illustré bonus offerts (FR BE CH) | Grafetta 28 [<4: 0 / 34] | — |
+| 2026-12-25 | EU (vie) | operadores | elektronica visuele gids | elektronica visuele gids (NL BE) | Fenix Library 5 [<4] | — |
+| 2026-12-25 | EU (vie) | operadores | casa inteligente guia | casa inteligente guia (PT) | ninguna (dramas) | — |
+| 2026-12-25 | EU (vie) | exploración-molde | Kundenkartei Kosmetik | Kundenkartei Kosmetik (DE AT CH) | ninguna (software) | — |
+| 2026-12-25 | EU (vie) | exploración-molde | vragen voor koppels | vragen voor koppels (NL BE) | ninguna | — |
+| 2026-12-25 | EU (vie) | exploración-momento | sono do bebé | sono do bebé (PT) | ninguna (dramas) | — |
+| 2026-12-25 | EU (vie) | exploración-molde | schede clienti estetica | schede clienti estetica (IT CH) | ninguna | — |
+| 2026-12-25 | EU (vie) | exploración-molde | fiches clients esthétique | fiches clients esthétique (FR BE CH) | ninguna | — |
+| 2026-12-25 | EU (vie) | exploración-huella | Selbstwert Arbeitsbuch | Selbstwert Arbeitsbuch (DE AT CH) | ninguna | — |
+| 2026-12-25 | EU (vie) | exploración-huella | tarot handleiding | tarot handleiding (NL BE) | ninguna | — |
+| 2026-12-25 | EU (vie) | exploración-momento | treino de cachorros | treino de cachorros (PT) | ninguna (dramas) | — |
+| 2026-12-25 | EU (vie) | exploración-huella | esercizi autostima | esercizi autostima (IT CH) | ninguna con 10+ (Oltre l'ansia CH 17 servicio) | — |
+| 2026-12-25 | EU (vie) | exploración-huella | exercices confiance en soi | exercices confiance en soi (FR BE CH) | ninguna (MentorShow 17 curso) | — |
+| 2026-12-25 | EU (vie) | exploración-molde | Fragen für Paare | Fragen für Paare (DE AT CH) | Emotionale Fragen 20 [recontar 12-28: 0 / ≥ 50] | — |
+| 2026-12-25 | EU (vie) | exploración-momento | overgang gids | overgang gids (NL BE) | ninguna | — |

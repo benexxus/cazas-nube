@@ -1143,6 +1143,16 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 - Evidencia: API (longevidad por API); páginas con varias fechas de creación y ads de los últimos 30 d; `page_ids` + país con < 50; snapshot (anuncio 2402827653788427) y landing verificados con Firecrawl (lectura completa en markdown: el formato `query` no existe en esta versión de la herramienta). Filtro A por confirmar en la PC (sin redes visibles; la persona no se pudo descartar al 100 %).
 - **Re-conteo Opus 2026-12-05 (API):** ✅ 🇫🇷 **35 / 35** · 🇧🇪 **32 / 32** (más viejo 25-11). Filtro A sigue por confirmar. Re-conteo 2026-12-08.
 
+**Señales del día EU 2026-12-25** (vie, B perforar · prueba 100)
+- EU 2026-12-25: nada que pase la vara; se barrió jaarrekening lezen, leggere il bilancio, Pflege Lernkarten, illustré bonus offerts, Fragen für Paare, exercices confiance en soi y 14 más (20 keywords × 43 búsquedas).
+- Thomas Bernard (`1257844197417780`) 🇫🇷 🇧🇪 SKU nuevo «200 Cartes Visuelles de Neuropsychologie» (`neuropsychologie.lovable.app`, Hotmart 14,99 €, vendedor «Prime Digital», gate pasa): FR ≥ 28 · BE 23 / 26 por creación (12-17) pero 6,9 d por entrega (12-18) → cerca por reloj; re-conteo 2026-12-26 y 12-29; si cumple, tarjeta.
+- Download Studio (`1344017652136102`) 🇨🇭 SKU nuevos «All of Nutrition in 240 Maps» (6 activos, 3 de 12-15) y «Nutrition, Made Visual» (2): 0 / 8 → re-conteo 12-28.
+- Emotionale Fragen (`434068459781946`) 🇩🇪 «100+ Fragen für echte Gespräche» ≥ 50 activos de 12-22/23, 0 con 7+ d → re-conteo 12-28.
+- Tom H (`1435763346280212`) 🇫🇷 «Parkinson : le guide pratique à faire chez soi» 8 ads de 12-23 (0 / 8) → re-conteo 12-28.
+- Grafetta (`1519501427902439`) 🇫🇷 34 activos «X illustré + 2 livres offerts», 0 con 7+ d (más viejo 12-19); Sketchcrest (`945654325296313`) y Drawnleaf (`1324183297455293`) mismo molde, creados 12-22/24 → con la red de la agenda 12-29.
+- Hueco: `jaarrekening lezen` BE cero activo · `atlas anatomia ioga` PT cero activo (solo apagados) · `elektronica visuele gids` BE · `verpleegkunde samenvatting` NL · `Kundenkartei Kosmetik` AT CH (solo software) · preguntas para parejas en PDF: solo Emotionale Fragen en DE.
+- Keywords contaminadas por micro-dramas «(Dublagem)»/«Verbotene Liebe»: `casa inteligente guia`, `sono do bebé`, `treino de cachorros` (PT), `Fragen für Paare` (AT CH).
+
 **Señales del día EU 2026-12-24**
 - Giulia Ferri (`1424687570730566`) 🇮🇹 «+100 Schede da consultare in 3 secondi» (schede de enfermería): 7 / 26 → cerca. Practical Guides (`1398484193357703`) 🇮🇹 misma oferta: 10 / 10 por creación (12-17) pero 0 / 10 por entrega (12-17 mañana) → no pasa hoy, re-conteo 2026-12-25; operador de ambas no probado, no se suman.
 - Axon Academy (`1077014278820945`) 🇫🇷: SKU nuevo «La Carte de l'Italien™ · 520 cartes» 8 con 7+ d (50 visibles / 62 est.) → cerca, re-conteo 2026-12-27 (3 d) y 12-31.
