@@ -209,20 +209,12 @@ sobrevivientes** · ④ hueco de arbitraje en un destino. 4/4 = A · 3 = B · �
 
 | Idioma | Footprints |
 |---|---|
-| 🇺🇸🇬🇧🇨🇦🇦🇺 | `printable` · `print-ready` · `instant PDF` · `instant download` · `worksheets` · `fillable` · `workbook` · `no-prep` · `done-for-you` · `templates` · `cheat sheet` · `binder` · `checklist` |
-| 🇩🇪🇦🇹🇨🇭 | `zum Ausfüllen` · `druckfertig` · `Vorlagen` · `Sofort-Download` · `Arbeitsblätter` · `PDF zum Ausdrucken` · `Komplettset` |
-| 🇫🇷🇧🇪🇨🇭 | `à imprimer` · `imprimable` · `modèles` · `téléchargement immédiat` · `fiches` · `classeur` |
-| 🇮🇹🇨🇭 | `da stampare` · `stampabile` · `modelli` · `schede` · `download immediato` |
-| 🇧🇷🇵🇹 | `para imprimir` · `imprimível` · `modelos` · `planilhas` · `apostila` · `download imediato` · `pronto para aplicar` · `fichas` |
-| 🇨🇴🇲🇽🇪🇸🇨🇱🇵🇪 | `para imprimir` · `imprimible` · `plantillas` · `fichas` · `descarga inmediata` · `listo para aplicar` · `cuadernillo` · `guía paso a paso` · `formato PDF` |
-| 🇳🇱🇧🇪 | `printbare werkbladen` · `werkbladen pdf` · `kant-en-klare sjablonen` · `direct downloaden` · `stappenplan pdf` |
-| 🇵🇱 | `do druku` · `gotowe do wydruku` · `szablony` · `karty pracy` |
-| 🇷🇴 | `de printat` · `printabil` · `șabloane` · `fișe` |
-| 🇨🇿 | `k vytištění` · `pracovní listy` · `hotové šablony` · `okamžité stažení` · `ve formátu pdf` · `pracovní sešit` |
-| 🇭🇺 | `nyomtatható pdf` · `feladatlapok` · `kész sablonok` · `azonnali letöltés` · `pdf útmutató` |
+| 🇺🇸🇬🇧🇨🇦🇦🇺 | `cheat sheet` |
+| 🇫🇷🇧🇪🇨🇭 | `classeur` |
+| 🇨🇿 | `pracovní listy` |
+| 🇭🇺 | `nyomtatható pdf` · `feladatlapok` · `azonnali letöltés` · `pdf útmutató` |
 
-La lista larga por idioma (~40) sigue en `semillas.md` §1; esta tabla es la misma que la de
-`skills/cazar/SKILL.md` en la PC.
+Quedan solo las que trajeron productos (2026-12-25). La lista completa es la lista única: `ganadoras.py lista <ZONA>`.
 
 **Anti-keywords:** si el nicho solo trae `video lessons`, `masterclass`, `membership`,
 `subscription`, `paperback`, `free shipping`, es un **hueco de formato** (anotalo como señal).
@@ -281,19 +273,22 @@ cambió, no se menciona.
 - Los re-conteos con fecha del cerebro **no los hace la nube**: son a pedido de Carlos.
 
 <!-- regla:keywords-y-reconteo -->
-#### 🔁 Cuándo vuelve una keyword y cuándo se re-cuenta (Carlos, 2026-12-22)
+#### 🔁 La lista única: qué keywords se buscan y cuándo vuelven (Carlos, 2026-12-22 y 2026-12-25)
 
-> *«Ninguna keyword de exploración se repite antes de 15 días; las nunca usadas van primero y las que dieron cero no vuelven. Cerca 🟡 y vigilancia 🔵 se re-cuentan a los 3 y 7 días. La regla manda sobre el plazo de 7 días de las guías viejas, y cada corrida deja registradas las keywords usadas con su fecha para poder aplicarla.»*
+> *«Elimina toda la keywords que no funcionaron o no han traido nada. El cebro y la nube deben tener toda la informacion sincronizada, para ograr cazas mas efecctivas, solo deben quedar las palabras que han traido productos.»* (25-12)
 
-- **Orden de la exploración:** nunca usadas → las que ya cumplieron su plazo, la más vieja primero. Las demás se saltean.
-- **Plazo:** 15 días si la última vez trajo alguna página con 10+ activos. **3 días si trajo anuncios pero ninguna página con 10+**
-  (Carlos, 2026-12-22: *«Vuelve a revisar a los 3 dias»*).
-- **Cero** = no trajo ningún anuncio activo («cero activo»). Traer anuncios pero ninguna página con 10+ no es cero.
-  Lo que no vuelve es la keyword; el país y el nicho siguen abiertos, y se buscan con otras palabras.
+- **Una sola lista, igual en la PC y en la nube:** `keywords-ganadoras.csv` (PC: `Cerebro/wiki/cazas/`; nube: `cazas/nube/`). Solo tiene
+  keywords que trajeron un producto, con su zona, sus países y la página que trajeron.
+- **Vuelve a los 15 días**, la más vieja primero: `scripts/ganadoras.py lista <ZONA>`.
+- **La que no trae un producto se descarta en la primera búsqueda**, haya traído cero o anuncios que no sirven. Reemplaza el «volver a
+  revisar a los 3 días» del 22-12. No se pierde nada: las ofertas 🟡 y 🔵 se re-cuentan por página, no por keyword.
+- **`keywords-descartadas.txt` no se lee ni se busca.** Solo la usa el script para no volver a inventarlas. Antes de buscar una keyword
+  nueva: `scripts/ganadoras.py dup`; si sale DESCARTADA, se cambia. Lo descartado es la keyword; el país y el nicho siguen abiertos.
 - **🟡 y 🔵:** dos re-conteos, a los 3 y a los 7 días de la medición que las dejó ahí. Observación y ✅ siguen cada 3 días.
 - **No cambia:** la vara de 7+ días de cada anuncio, ni los 7 días sin repetir un nodo de la cola.
-- **Registro obligatorio al cerrar cada corrida**, una fila por keyword con su fecha. PC: `Cerebro/wiki/cazas/keywords-usadas.csv`, con
-  `scripts/keywords.py` (`filtrar` antes de buscar, `registrar` al cerrar). Nube: `cazas/semillas-usadas.md`.
+- **Al cerrar cada corrida:** una fila por keyword con su fecha (PC: `keywords.py registrar`; nube: `cazas/semillas-usadas.md`) y después
+  `scripts/ganadoras.py cerrar`, que suma las que trajeron producto y descarta las demás. La PC deja las dos copias iguales con
+  `ganadoras.py unir Cerebro/wiki/cazas <clon>/cazas/nube`, antes y después de cazar, y push.
 <!-- /regla:keywords-y-reconteo -->
 
 ## 9. Cómo se eligen las keywords — 5 motores (Carlos, 2026-11-29; PC y nube)
@@ -308,32 +303,23 @@ cambió, no se menciona.
 | 2. Tema vecino | 2 | El mismo molde ganador sobre un tema de al lado (carrera, profesión, examen, momento de vida) |
 | 3. Vocabulario del ganador | 1 | Las palabras que repiten los anuncios sobrevivientes («in pictures», «Mapped™», «6 volumes + 5 bonuses») |
 | 4. Red de operadores | 2 | SKUs nuevos y dominios hermanos de operadores conocidos |
-| 5. Exploración | **12** | Territorio nuevo (`semillas.md`), **nunca en un molde que ya ganó** |
+| 5. Exploración | **12** | 8 de la lista única (ya trajeron productos) + 4 combinaciones nuevas de `semillas.md` §2-4, estas **nunca en un molde que ya ganó** |
 
 **Los moldes que más ganaron hasta hoy (38 tarjetas):** material de estudio visual de carrera, profesión o
 examen (mapas mentales, fichas, atlas, «ilustrado»: ~25) · kit de papeles de un momento de vida (executor
 kit, ordenador de papeles) · planos para construir (van, granja, ahumador) · idiomas en mapas.
 
-**60 keywords de exploración por día entre las 5 sesiones** (Carlos: «No quiero que el método nos encierre en
-el mismo molde»). Los moldes de arriba **no se exploran**: se trabajan con los motores 1 a 4. Una página que pasa
+(Carlos: «No quiero que el método nos encierre en el mismo molde».) Los moldes de arriba **no se exploran**
+con combinaciones nuevas: se trabajan con los motores 1 a 4. Una página que pasa
 con un molde fuera de esta lista es **🆕 molde nuevo** y se suma acá en el próximo barrido Opus.
 
 El reparto lo cambia **solo Carlos**, mirando el tablero semanal de motores (`NUBE.md` §7, Etapa 2.6), que
 incluye una alarma si en la semana no apareció ningún molde nuevo.
 
-## 10. Fábrica de keywords — los 14 idiomas tienen lista (Carlos, 2026-11-29; Asia el 2026-12-01; PC y nube)
+## 10. Fábrica de keywords (PC y nube)
 
-Las 6 keywords de la fábrica que lleva cada corrida en exploración (y las «vecino» del motor 2) salen de
-`semillas.md` §5. Las arma Opus en la PC, a pedido de Carlos («armá keywords nuevas»), con Google Trends
-sembrado con un tema concreto, el calendario de exámenes y el revisor nativo. Hoy hay **850**:
-
-| Tanda | Idiomas | Keywords |
-|---|---|---|
-| 1 | EN · PT · FR · IT | 148 |
-| 2 | ES · DE · NL · RO · PL · CZ · HU | 166 |
-| Refuerzo | RO · PL · CZ · HU (el Este tiene 93 de exploración) | 51 |
-| ASIA 1 y 2 | JA · ZH-TW · KO (2026-12-01; 46 de exploración, 71 vecino, más 65 huellas en §1) | 117 |
-| ASIA 3 | JA · ZH-TW · KO (2026-12-01; nichos con demanda probada: material para profesionales) | 368 |
+Agrega keywords **nuevas** en `semillas.md` §5, a pedido de Carlos («armá keywords nuevas»). Las 850 que había ya se probaron: las que
+trajeron productos pasaron a la lista única y el resto se eliminó el 2026-12-25.
 
 **Reglas de la fábrica desde el 2026-12-25 (Carlos: «Sí, cambiala» en la PC, «Sí, pasalas» en la nube):** palabra de formato nativa, de 2 o
 3 palabras, copiada de anuncios vivos; prueba de 10 por idioma antes de armar el resto. Detalle en `prompts/fabrica.md` §2. Las 12 de

@@ -28,12 +28,8 @@ Las reglas de evidencia (sobrevivientes 7+, gate de 5 filtros, links por país) 
 
 No parte de un nicho: parte de la **huella del formato** y deja que el nicho emerja.
 
-- Keywords de arranque por sesión (pares de palabras, el matcher es AND por token):
-  - **br:** `impultienda`, `acesso imediato`, `e-book`, `passo a passo`, `apostila`, `planilhas`, `para imprimir`, `método`, `segredo`, `desafio`.
-  - **en:** `impultienda`, `instant download`, `printable`, `digital download`, `worksheets`, `print-ready`, `blueprint`, `protocol`, `cheat sheet`.
-  - **es:** `impultienda`, `acceso inmediato`, `PDF`, `guía`, `plantillas`, `imprimible`, `descarga inmediata`, `método`, `paso a paso`.
-  - La lista completa por idioma está en `cazas/nube/semillas.md` §1. Sin plataformas de cobro ni
-    símbolos de precio: el buscador los contamina o los ignora (`CEREBRO.md` §2.7).
+- Keywords: las 20 de la Etapa 1 de `NUBE.md` §7, con las de la lista única primero (`python3 skills/cazar/scripts/ganadoras.py lista <ZONA>`).
+  Sin plataformas de cobro ni símbolos de precio: el buscador los contamina o los ignora (`CEREBRO.md` §2.7).
 - Correr 8-12 huellas × los países de la sesión. Agrupar por anunciante; para los que asoman, contar
   el arsenal con `page_ids` + `countries`.
 - **Clasificar cada anunciante que pasa el filtro madre en un nicho.** Si el nicho no existe en la

@@ -147,8 +147,7 @@ queda para cuando X no da nada.
 **🇺🇸 Inglés primero en la PC (Carlos, 2026-12-23):** *«Y las que esta en ingles quiero que las use mas a partir de
 ahora. Porque es de donde mas quiero buscar productos ganadores»*. **12 de las 20 keywords de cada caza en la PC van en
 inglés** (🇺🇸 🇬🇧 🇨🇦 🇦🇺) y las otras 8 en los demás idiomas (aprobado: «Sí, las dos cosas»). El reparto por motores no
-cambia. Las inglesas salen primero de `Cerebro/wiki/cazas/keywords-ingles-para-cazar.md`, que dice a qué motor va cada
-una. Si Carlos pide un país o un idioma puntual, manda su pedido. **La nube no cambia:** ya tiene su corrida diaria EN.
+cambia. Las inglesas salen primero de la lista única (`ganadoras.py lista EN`). Si Carlos pide un país o un idioma puntual, manda su pedido. **La nube no cambia:** ya tiene su corrida diaria EN.
 
 **Los moldes que más ganaron hasta hoy:** material de estudio visual de carrera, profesión o examen
 (mapas mentales, fichas, atlas, «ilustrado») · kit de papeles de un momento de vida · planos para
@@ -157,27 +156,30 @@ construir · idiomas en mapas. Cada keyword corrida se anota con su motor; el re
 
 **Contra el encierro en un molde** (Carlos, 2026-11-29: «Quiero descubrir cosas nuevas y
 diferentes»): las **12 de exploración** nunca caen en un molde que ya ganó ni en un tema que ya es
-nodo; se reparten 6 de la fábrica de keywords · 2 huellas · 2 molde × tema · 2 momentos de vida (sin
-lista de fábrica en ese idioma: 4 · 4 · 4, cambiando de grupo de temas cada corrida), y al menos 8 de
-las 12 nunca se usaron. **Un espejo que da cero es un hueco** para
+nodo; se reparten **8 de la lista única** (las que ya trajeron productos y cumplieron 15 días; ver «La lista
+única») · 2 molde × tema · 2 momentos de vida. Si la lista no llega a 8, se completa con combinaciones nuevas,
+cambiando de grupo de temas cada corrida. Las de la lista pueden caer en un molde que ya ganó: por eso están ahí. **Un espejo que da cero es un hueco** para
 lanzar ahí, no una búsqueda fallida. Una oferta que pasa con un molde fuera de la lista lleva
-**🆕 molde nuevo** y desde ahí alimenta los motores 1 a 3. **Total: 60 keywords nuevas por día entre
-las 5 sesiones de la nube.**
+**🆕 molde nuevo** y desde ahí alimenta los motores 1 a 3. Es el mismo reparto en la PC y en las 6
+sesiones de la nube.
 
 <!-- regla:keywords-y-reconteo -->
-#### 🔁 Cuándo vuelve una keyword y cuándo se re-cuenta (Carlos, 2026-12-22)
+#### 🔁 La lista única: qué keywords se buscan y cuándo vuelven (Carlos, 2026-12-22 y 2026-12-25)
 
-> *«Ninguna keyword de exploración se repite antes de 15 días; las nunca usadas van primero y las que dieron cero no vuelven. Cerca 🟡 y vigilancia 🔵 se re-cuentan a los 3 y 7 días. La regla manda sobre el plazo de 7 días de las guías viejas, y cada corrida deja registradas las keywords usadas con su fecha para poder aplicarla.»*
+> *«Elimina toda la keywords que no funcionaron o no han traido nada. El cebro y la nube deben tener toda la informacion sincronizada, para ograr cazas mas efecctivas, solo deben quedar las palabras que han traido productos.»* (25-12)
 
-- **Orden de la exploración:** nunca usadas → las que ya cumplieron su plazo, la más vieja primero. Las demás se saltean.
-- **Plazo:** 15 días si la última vez trajo alguna página con 10+ activos. **3 días si trajo anuncios pero ninguna página con 10+**
-  (Carlos, 2026-12-22: *«Vuelve a revisar a los 3 dias»*).
-- **Cero** = no trajo ningún anuncio activo («cero activo»). Traer anuncios pero ninguna página con 10+ no es cero.
-  Lo que no vuelve es la keyword; el país y el nicho siguen abiertos, y se buscan con otras palabras.
+- **Una sola lista, igual en la PC y en la nube:** `keywords-ganadoras.csv` (PC: `Cerebro/wiki/cazas/`; nube: `cazas/nube/`). Solo tiene
+  keywords que trajeron un producto, con su zona, sus países y la página que trajeron.
+- **Vuelve a los 15 días**, la más vieja primero: `scripts/ganadoras.py lista <ZONA>`.
+- **La que no trae un producto se descarta en la primera búsqueda**, haya traído cero o anuncios que no sirven. Reemplaza el «volver a
+  revisar a los 3 días» del 22-12. No se pierde nada: las ofertas 🟡 y 🔵 se re-cuentan por página, no por keyword.
+- **`keywords-descartadas.txt` no se lee ni se busca.** Solo la usa el script para no volver a inventarlas. Antes de buscar una keyword
+  nueva: `scripts/ganadoras.py dup`; si sale DESCARTADA, se cambia. Lo descartado es la keyword; el país y el nicho siguen abiertos.
 - **🟡 y 🔵:** dos re-conteos, a los 3 y a los 7 días de la medición que las dejó ahí. Observación y ✅ siguen cada 3 días.
 - **No cambia:** la vara de 7+ días de cada anuncio, ni los 7 días sin repetir un nodo de la cola.
-- **Registro obligatorio al cerrar cada corrida**, una fila por keyword con su fecha. PC: `Cerebro/wiki/cazas/keywords-usadas.csv`, con
-  `scripts/keywords.py` (`filtrar` antes de buscar, `registrar` al cerrar). Nube: `cazas/semillas-usadas.md`.
+- **Al cerrar cada corrida:** una fila por keyword con su fecha (PC: `keywords.py registrar`; nube: `cazas/semillas-usadas.md`) y después
+  `scripts/ganadoras.py cerrar`, que suma las que trajeron producto y descarta las demás. La PC deja las dos copias iguales con
+  `ganadoras.py unir Cerebro/wiki/cazas <clon>/cazas/nube`, antes y después de cazar, y push.
 <!-- /regla:keywords-y-reconteo -->
 
 ### 🏭 Fábrica de keywords (en la PC a pedido: «armá keywords nuevas»; en la nube, los sábados)
@@ -188,9 +190,8 @@ las 5 sesiones de la nube.**
 > usar. Stock y repetidos con `python3 cazas/nube/stock_fabrica.py` (y su modo `dup`); en la PC
 > conviene usar el mismo script en vez de leer los archivos enteros.
 
-Las 12 de exploración salen primero de una lista ya filtrada (`cazas/nube/semillas.md` §5), no del
-azar. Las dos primeras tandas se armaron el 2026-11-29 y cubren los 11 idiomas; ASIA (japonés, chino tradicional y coreano) tiene dos tandas desde el 2026-12-01. Se rehace cuando Carlos la pide o
-cuando la nube avisa «huellas agotadas en <idioma>».
+La fábrica agrega keywords **nuevas** en `cazas/nube/semillas.md` §5, que quedó vacía en la limpieza del 2026-12-25: las tandas
+viejas ya se probaron, y las que trajeron productos están en la lista única. Se rehace cuando Carlos la pide.
 
 **📐 Cómo se arma cada keyword (Carlos, 2026-12-25: *«Sí, cambiala»*; en la nube, *«Sí, pasalas»*).** Sale de la caza grande, 5.244 búsquedas:
    - **Palabra de formato nativa, sola o con un tema** (`quick reference`, `<tema> illustrated`). Trajeron una página con 10+ anuncios de
@@ -199,8 +200,10 @@ cuando la nube avisa «huellas agotadas en <idioma>».
    - **Se copia de los anuncios vivos, nunca se traduce ni se arma por combinación.** `<tema> illustrated guide / handbook` dio 5 de 95.
    - **Probar 10 por idioma antes de armar más.** Si menos de 5 traen anuncios, se cambia el molde y no se siguen armando.
    - **Se cuentan operadores distintos, no solo aciertos:** las 260 keywords que sirvieron llevan a 83 páginas. Las 12 de exploración de
-     cada 20 no cambian: las de formato van en sus lugares de «huellas» y «molde × tema».
-   - **Inglés primero.** La lista vive en `Cerebro/wiki/cazas/keywords-ingles-para-cazar.md`.
+     cada 20 no cambian: las de formato van en sus lugares de «molde × tema».
+   - **Inglés primero.**
+   - **Moldes que traen anuncios:** `study cards`, `visual guide`, `cheat sheet`, `one-page maps`. **No rinden:** `visual handbook`,
+     `illustrated handbook`.
    - **Primera prueba (25-12, inglés, 🇺🇸 🇬🇧): 10 de 10 trajeron anuncios.** Descubrió la que nombra el formato (`one-page maps`: un operador
      nuevo); `<tema> illustrated` trae sobre todo fábricas ya conocidas. Si el revisor y los anuncios vivos no coinciden, manda el anuncio.
 
@@ -233,8 +236,7 @@ cuando la nube avisa «huellas agotadas en <idioma>».
    - cursos de oficio acreditados (nóminas, despachante en el Este): son formaciones largas y caras.
    Un sufijo puede salvar una keyword: «modelo», «Muster», «curso … online», «preguntas» o «PDF / imprimible»
    la llevan hacia el producto.
-3. **Se cruza contra lo ya usado** (`keywords-usadas.csv` con `keywords.py filtrar`, `semillas-usadas.md`, `cola.md`, `semillas.md`, `bandeja.md`,
-   `descartados.md`) y se saca lo repetido.
+3. **Se cruza contra lo ya probado** con `scripts/ganadoras.py dup`: solo siguen las NUEVA.
 4. **Cada keyword se marca** «exploración» (tema o molde nuevo) o «vecino» (exámenes y concursos con fecha
    sobre el molde de estudio que ya ganó: van al motor 2, no a exploración).
 5. **Revisión nativa con el agente revisor-traducciones** antes de cargarla.
@@ -285,24 +287,16 @@ estos como `search_terms` combinados con el nicho:
 
 | Idioma | Footprints |
 |---|---|
-| 🇺🇸🇬🇧 | `printable` · `print-ready` · `instant PDF` · `instant download` · `worksheets` · `fillable` · `workbook` · `no-prep` · `done-for-you` · `templates` · `cheat sheet` · `checklist` · `binder` |
-| 🇩🇪 | `zum Ausfüllen` · `druckfertig` · `Vorlagen` · `Sofort-Download` · `Arbeitsblätter` · `PDF zum Ausdrucken` · `Komplettset` |
-| 🇫🇷 | `à imprimer` · `imprimable` · `modèles` · `téléchargement immédiat` · `fiches` · `classeur` |
-| 🇮🇹 | `da stampare` · `stampabile` · `modelli` · `schede` · `download immediato` |
-| 🇧🇷🇵🇹 | `para imprimir` · `imprimível` · `modelos` · `planilhas` · `apostila` · `download imediato` · `pronto para aplicar` · `fichas` |
-| 🇨🇴🇲🇽 | `para imprimir` · `imprimible` · `plantillas` · `fichas` · `descarga inmediata` · `listo para aplicar` · `cuadernillo` · `guía paso a paso` · `formato PDF` |
-| 🇵🇱 | `do druku` · `gotowe do wydruku` · `szablony` · `karty pracy` |
-| 🇷🇴 | `de printat` · `printabil` · `șabloane` · `fișe` |
-| 🇨🇿 | `k vytištění` · `pracovní listy` · `hotové šablony` · `okamžité stažení` · `ve formátu pdf` · `pracovní sešit` |
-| 🇭🇺 | `nyomtatható pdf` · `feladatlapok` · `kész sablonok` · `azonnali letöltés` · `pdf útmutató` |
-| 🇳🇱🇧🇪 | `printbare werkbladen` · `werkbladen pdf` · `kant-en-klare sjablonen` · `direct downloaden` · `stappenplan pdf` |
-| 🇯🇵 | `印刷して使える` · `PDF教材` · `テンプレート集` · `ワークシート` · `早見表` · `書き込み式 シート` · `問題集 PDF` · `買い切り` |
-| 🇹🇼 | `可列印` · `PDF 下載` · `學習單` · `範本 下載` · `懶人包 PDF` · `考古題 PDF` · `電子檔` · `一次買斷` |
-| 🇰🇷 | `출력용` · `인쇄용 PDF` · `PDF 다운로드` · `워크시트` · `요약노트` · `굿노트 속지` · `기출문제 PDF` · `평생 소장` |
+| 🇺🇸🇬🇧 | `cheat sheet` |
+| 🇫🇷 | `classeur` |
+| 🇨🇿 | `pracovní listy` |
+| 🇭🇺 | `nyomtatható pdf` · `feladatlapok` · `azonnali letöltés` · `pdf útmutató` |
+| 🇯🇵 | `印刷して使える` · `テンプレート集` · `問題集 PDF` |
+| 🇹🇼 | `PDF 下載` · `考古題 PDF` |
+| 🇰🇷 | `인쇄용 PDF` · `PDF 다운로드` |
 
-> La nube tiene unas 40 huellas por idioma (`cazas/nube/semillas.md` §1, revisadas por
-> revisor-traducciones). Estas son las de formato PDF; para barrer a fondo un mercado del Este
-> o del Benelux desde la PC, usar la lista completa de ahí.
+> Quedan solo las que trajeron productos (limpieza del 2026-12-25). La lista completa por zona, con su país y la página que trajo
+> cada una, es la lista única: `ganadoras.py lista <ZONA>`.
 >
 > **El formato que más rinde hoy: el «cuaderno ilustrado»** — PDF de 50-92 páginas, una idea
 > por página, dibujada («in pictures», «made visual», «in mappe», «în imagini»,
@@ -817,6 +811,7 @@ que da siempre el mismo resultado. Python real: `C:\Users\Carlos\AppData\Local\P
 
 | Script | Para qué | Uso |
 |---|---|---|
+| [scripts/ganadoras.py](scripts/ganadoras.py) | la lista única de keywords, igual en PC y nube: qué buscar hoy, si una ya se probó, cerrar la corrida y dejar las dos copias iguales | `lista <ZONA>` · `dup` · `cerrar` · `unir <carpeta> <carpeta>` (2026-12-25) |
 | [scripts/tablero.py](scripts/tablero.py) | ranking de «Candidatos vivos» (score ↓ · sobrevivientes ↓ · días ↓ · ticket ↓, con cambio fijo fechado) y chequeo tabla ↔ ficha ↔ índice | `tablero.py ranking --min-usd 13 --top 20` · `tablero.py chequear` |
 | [scripts/simbolos.py](scripts/simbolos.py) | cambiar un símbolo de la [[leyenda]] en todo lo vivo (nunca RAW/ ni log.md), pares a la vez para intercambios, con contexto y texto protegido | sin `--aplicar` simula; ver la ayuda del archivo |
 | [scripts/nube-sync.sh](scripts/nube-sync.sh) | clon/pull de `benexxus/cazas-nube` → comando → skill PC → repo → commit → push → verifica `origin/main` | `SCRATCH=<scratchpad> bash nube-sync.sh "<mensaje>" <comando>` |

@@ -42,8 +42,8 @@ navegador; acá no hay navegador y el disco es un clon de git.
    **`cazas/bandeja.md` y `cazas/semillas-usadas.md` no se leen enteros**, aunque la skill lo diga (desde el 2026-11-23:
    pesan 115 KB y 51 KB, crecen cada día y se releen en cada turno). En su lugar:
    - `python3 cazas/nube/indice-cazas.py bandeja` → una línea por tarjeta (fecha · sesión · anunciante · page_id · slug), para no duplicar;
-   - `python3 cazas/nube/indice-cazas.py semillas <Idioma>` → tus huellas ya ordenadas con la regla de §0 de `semillas.md`
-     (cruza semillas-usadas, cola y `RAW/cazas-auto/`); si avisa que quedan pocas, anotalo en `log-nube.md`;
+   - `python3 skills/cazar/scripts/ganadoras.py lista <EN|BR|ES|EU|ESTE|ASIA>` → las keywords de tu zona que ya trajeron productos y
+     cumplieron 15 días. `cazas/nube/keywords-descartadas.txt` no se lee nunca: es del script;
    - antes de armar cada tarjeta, `python3 cazas/nube/indice-cazas.py ya-visto <page_id> "<anunciante>"` (busca en bandeja,
      descartados e histórico; las tarjetas viejas sin page_id se encuentran por nombre).
    Si `python3` no existe o el script falla, volvé a la lectura completa y anotalo en `log-nube.md`.
@@ -223,10 +223,9 @@ subagentes de la Etapa 1** (es el trabajo útil de §7.3).
 
 ### Etapa 1 — barrido (2 subagentes Sonnet)
 
-**🧪 Prueba de 100 keywords por zona (Carlos, 2026-12-23).** Mientras tu zona tenga keywords sin usar en `cazas/nube/prueba-100.md`, las 20 de
-la corrida salen de ahí: `python3 cazas/nube/prueba100.py <EN|BR|ES|EU|ESTE|ASIA>`. Ya viene con el reparto 3 · 2 · 1 · 2 · 12, así que el armado
-del punto 1 no se hace; todo lo demás (subagentes, vara, gate, registro en `semillas-usadas.md`, tarjetas) sigue igual, y vale para cualquier modo del
-día. La última columna dice qué encontró la PC. Cuando el script avisa «Prueba terminada», se vuelve al punto 1.
+**🏆 La lista única (Carlos, 2026-12-25: *«solo deben quedar las palabras que han traido productos»*).** `cazas/nube/keywords-ganadoras.csv` es la
+misma lista que usa la PC. Se lee con `python3 skills/cazar/scripts/ganadoras.py lista <ZONA>`. **Toda keyword que armes vos** (motores 1 a 5)
+pasa antes por `python3 skills/cazar/scripts/ganadoras.py dup < /tmp/candidatas.txt` (una por línea): si sale `DESCARTADA`, cambiala por otra.
 
 1. Armá la lista de **20 keywords** de la corrida, repartidas en **5 motores** (Carlos, 2026-11-29). **La
    Etapa 1 no arranca con menos de 20.** La materia prima de los motores 1 a 4 son **los ganadores**: las
@@ -239,19 +238,18 @@ día. La última columna dice qué encontró la PC. Cuando el script avisa «Pru
    | **2. Tema vecino** | 2 | El mismo molde ganador sobre un tema de al lado | Carrera, profesión, examen o momento de vida contiguo (atlas de fisioterapia → odontología → veterinaria → podología). Temas de `semillas.md` §3-4. Incluye la perforación de nodos `virgen` (§5) |
    | **3. Vocabulario del ganador** | 1 | Otros operadores que usan la misma receta de copy | Las palabras que se repiten en los anuncios sobrevivientes de los ganadores: patrón del nombre («in pictures», «Mapped™», «Visuell»), estructura de oferta («6 volumes + 5 bonuses», «pago único», «+350 mapas»). «six volumes bonuses» ya dio 2 «pasa» |
    | **4. Red de operadores** | 2 | SKUs nuevos y hermanos de operadores conocidos | Nombres de producto y subdominios de «Ofertas conocidas» de `cola.md`, `impultienda` + tema del operador. Es aparte de la ronda de la Etapa 0, que va por `page_ids` |
-   | **5. Exploración** | **12** | Territorio nuevo, para no quedarnos solo en lo conocido | `semillas.md` (huellas §1, molde × tema §2-3, momentos §4), con la regla de §0: nunca usadas primero, ninguna antes de 15 días (3 si trajo anuncios pero ninguna página con 10+), las que dieron cero no vuelven |
+   | **5. Exploración** | **12** | Territorio nuevo, para no quedarnos solo en lo conocido | La lista única de tu zona + combinaciones nuevas de `semillas.md` (molde × tema §2-3, momentos §4) |
 
    - **Las 12 de exploración, contra el encierro en un molde** (Carlos, 2026-11-29: «No quiero que el método
      nos encierre en el mismo molde. Quiero descubrir cosas nuevas y diferentes»):
      - **Ninguna puede caer en un molde que ya ganó** (material de estudio visual de carrera, profesión o
        examen · kit de papeles de un momento de vida · planos para construir · idiomas en mapas; lista en
        `CEREBRO.md` §9) **ni en un tema que ya es nodo** de `cazas/cola.md`.
-     - **Reparto:** si tu idioma tiene lista en la **fábrica de keywords** (`semillas.md` §5): 6 de la fábrica ·
-       2 huellas (§1) · 2 molde × tema (§2 × §3) · 2 momentos (§4). Si no tiene: 4 huellas · 4 molde × tema
-       (con un **grupo de temas de §3 distinto al de tu corrida anterior**) · 4 momentos de vida u otros cruces
-       nuevos (§3 × §4).
-     - **Al menos 8 de las 12 nunca usadas.** Si no alcanzan, armá combinaciones nuevas de §2 × §3 o §3 × §4 que
-       no aparezcan en `semillas-usadas.md` (grep) y anotá «huellas casi agotadas en <idioma>» en `log-nube.md`.
+     - **Reparto: 8 de la lista única** (`ganadoras.py lista <ZONA>`, en el orden en que salen, cada una en los países que dice) ·
+       2 molde × tema (§2 × §3) · 2 momentos (§4). Las de la lista pueden caer en un molde que ya ganó: por eso están ahí.
+     - **Si la lista trae menos de 8** (casi todas se probaron entre el 23 y el 25-12 y vuelven desde el 07-01): completá con las de
+       `semillas.md` §5 si hay y, si no, con combinaciones nuevas de §2 × §3 o §3 × §4, con un **grupo de temas distinto al de tu
+       corrida anterior**. Siempre 20 en total, siempre pasadas por `dup`.
    - **El espejo que da cero es un hueco, no una búsqueda fallida:** va a «Señales del día» como «hueco:
      <producto o molde> 0 anuncios en <país> (keyword)». Es dato para lanzar ahí.
    - **Molde nuevo:** si una página pasa con un molde que no está en la lista de `CEREBRO.md` §9, la tarjeta
@@ -364,6 +362,9 @@ día. La última columna dice qué encontró la PC. Cuando el script avisa «Pru
    huellas cada 60 días** (el primero el 2027-01-01, después 2027-03-02, 2027-05-01…): qué tipos de huella traen páginas que pasan y cuáles
    no, para que Carlos tome decisiones. Una rutina nunca cambia las huellas por su cuenta— y, en el informe de `RAW/cazas-auto/`, una
    sección «Embudo» con cuántas keywords barrió la Etapa 1 **por motor**, cuántas páginas salieron y cuáles verificaste.
+   - **Después de anotar las 20 y antes del commit final: `python3 skills/cazar/scripts/ganadoras.py cerrar`** (Carlos, 2026-12-25). La keyword que
+     trajo un producto (`[pasa]`, o una página ya conocida: escribí `[conocida]`) entra a la lista; las demás quedan descartadas y no vuelven. Las
+     ofertas `[cerca]` y `[vigilancia]` no se pierden: van a la agenda por página. Los dos archivos `keywords-*` y `semillas-usadas.md` entran en el commit.
    - **Tablero semanal de motores** (desde el 2026-11-29): en el primer «procesá la bandeja» de cada semana, en la PC,
      se arma la tabla «motor · keywords · páginas con 10+ · pasa · tasa» de los últimos 7 días. **Carlos decide** si
      cambia el reparto 3 · 2 · 1 · 2 · 12. El tablero lleva además **cuántos moldes nuevos (🆕) aparecieron**: si en una semana
