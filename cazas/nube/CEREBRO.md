@@ -335,6 +335,10 @@ sembrado con un tema concreto, el calendario de exámenes y el revisor nativo. H
 | ASIA 1 y 2 | JA · ZH-TW · KO (2026-12-01; 46 de exploración, 71 vecino, más 65 huellas en §1) | 117 |
 | ASIA 3 | JA · ZH-TW · KO (2026-12-01; nichos con demanda probada: material para profesionales) | 368 |
 
+**Reglas de la fábrica desde el 2026-12-25 (Carlos: «Sí, cambiala» en la PC, «Sí, pasalas» en la nube):** palabra de formato nativa, de 2 o
+3 palabras, copiada de anuncios vivos; prueba de 10 por idioma antes de armar el resto. Detalle en `prompts/fabrica.md` §2. Las 12 de
+exploración de cada corrida diaria y su reparto no cambian.
+
 **Cuando armes vos una keyword** (huella, molde × tema, momento), evitá lo que el revisor sacó en la fábrica.
 Esto trae servicios, apps o productos físicos en vez de un infoproducto:
 - trámites que hace una gestoría, un contador o un abogado (altas de autónomo, impuestos, recursos,

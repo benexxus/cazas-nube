@@ -144,6 +144,12 @@ nativas de X por idioma del bloque pedido, y apenas aparece una oferta que pasa 
 los motores 1 a 3 (espejo en los otros mercados, temas vecinos y su vocabulario). La exploración
 queda para cuando X no da nada.
 
+**🇺🇸 Inglés primero en la PC (Carlos, 2026-12-23):** *«Y las que esta en ingles quiero que las use mas a partir de
+ahora. Porque es de donde mas quiero buscar productos ganadores»*. **12 de las 20 keywords de cada caza en la PC van en
+inglés** (🇺🇸 🇬🇧 🇨🇦 🇦🇺) y las otras 8 en los demás idiomas (aprobado: «Sí, las dos cosas»). El reparto por motores no
+cambia. Las inglesas salen primero de `Cerebro/wiki/cazas/keywords-ingles-para-cazar.md`, que dice a qué motor va cada
+una. Si Carlos pide un país o un idioma puntual, manda su pedido. **La nube no cambia:** ya tiene su corrida diaria EN.
+
 **Los moldes que más ganaron hasta hoy:** material de estudio visual de carrera, profesión o examen
 (mapas mentales, fichas, atlas, «ilustrado») · kit de papeles de un momento de vida · planos para
 construir · idiomas en mapas. Cada keyword corrida se anota con su motor; el reparto lo cambia
@@ -176,7 +182,8 @@ las 5 sesiones de la nube.**
 
 ### 🏭 Fábrica de keywords (en la PC a pedido: «armá keywords nuevas»; en la nube, los sábados)
 
-> Desde el 2026-12-03 también corre sola en la nube, los sábados a las 10:00 (Madrid), con
+> La versión de la nube está escrita desde el 2026-12-03 para los sábados a las 10:00 (Madrid), **pero su rutina todavía no
+> está creada: al 2026-12-25 nunca corrió.** Usa
 > `cazas/nube/prompts/fabrica.md`: repone los 3 idiomas con menos de 20 keywords de exploración sin
 > usar. Stock y repetidos con `python3 cazas/nube/stock_fabrica.py` (y su modo `dup`); en la PC
 > conviene usar el mismo script en vez de leer los archivos enteros.
@@ -185,7 +192,20 @@ Las 12 de exploración salen primero de una lista ya filtrada (`cazas/nube/semil
 azar. Las dos primeras tandas se armaron el 2026-11-29 y cubren los 11 idiomas; ASIA (japonés, chino tradicional y coreano) tiene dos tandas desde el 2026-12-01. Se rehace cuando Carlos la pide o
 cuando la nube avisa «huellas agotadas en <idioma>».
 
+**📐 Cómo se arma cada keyword (Carlos, 2026-12-25: *«Sí, cambiala»*; en la nube, *«Sí, pasalas»*).** Sale de la caza grande, 5.244 búsquedas:
+   - **Palabra de formato nativa, sola o con un tema** (`quick reference`, `<tema> illustrated`). Trajeron una página con 10+ anuncios de
+     7+ días: formato 23 de cada 100 búsquedas · exploración 7 · tema vecino 5 · banco traducido 3.
+   - **2 o 3 palabras, nunca 4.** En 🇺🇸: con 2, 8 de 27 · con 3, 19 de 145 · con 4 o más, 4 de 220.
+   - **Se copia de los anuncios vivos, nunca se traduce ni se arma por combinación.** `<tema> illustrated guide / handbook` dio 5 de 95.
+   - **Probar 10 por idioma antes de armar más.** Si menos de 5 traen anuncios, se cambia el molde y no se siguen armando.
+   - **Se cuentan operadores distintos, no solo aciertos:** las 260 keywords que sirvieron llevan a 83 páginas. Las 12 de exploración de
+     cada 20 no cambian: las de formato van en sus lugares de «huellas» y «molde × tema».
+   - **Inglés primero.** La lista vive en `Cerebro/wiki/cazas/keywords-ingles-para-cazar.md`.
+   - **Primera prueba (25-12, inglés, 🇺🇸 🇬🇧): 10 de 10 trajeron anuncios.** Descubrió la que nombra el formato (`one-page maps`: un operador
+     nuevo); `<tema> illustrated` trae sobre todo fábricas ya conocidas. Si el revisor y los anuncios vivos no coinciden, manda el anuncio.
+
 1. **Fuentes, en este orden:**
+   - los textos de los anuncios vivos de los que pasaron la vara: cómo nombran el formato;
    - calendario de exámenes, concursos y trámites con fecha;
    - Google Trends (`firecrawl-trends` → `trends/related_queries`, últimos 3 meses), **sembrado con un tema o
      molde concreto**: `apostila pdf` 🇧🇷 dio concursos con fecha, y `printable pdf` 🇺🇸 dio solo plantillas
@@ -200,7 +220,7 @@ cuando la nube avisa «huellas agotadas en <idioma>».
    - hay urgencia o fecha;
    - se produce como PDF, guía o plantilla;
    - no es un nicho excluido ni un molde que ya ganó;
-   - se busca en 2-3 palabras nativas.
+   - se busca en 2-3 palabras nativas (esta es obligatoria desde el 2026-12-25).
    **No pasan** (el revisor sacó 62 de 222 en la segunda tanda por esto):
    - trámites que hace una gestoría, un contador o un abogado: altas de autónomo, impuestos, recursos y prestaciones;
    - alquiler turístico, vender una casa y emigrar: traen inmobiliarias, agencias y ofertas de empleo;
@@ -217,7 +237,10 @@ cuando la nube avisa «huellas agotadas en <idioma>».
    `descartados.md`) y se saca lo repetido.
 4. **Cada keyword se marca** «exploración» (tema o molde nuevo) o «vecino» (exámenes y concursos con fecha
    sobre el molde de estudio que ya ganó: van al motor 2, no a exploración).
-5. **Revisión nativa con el agente revisor-traducciones** antes de cargarla. Después, push a la nube.
+5. **Revisión nativa con el agente revisor-traducciones** antes de cargarla.
+6. **Prueba de 10** en la Library web (anuncios creados hace 7+ días, un país por búsqueda) y registro con `keywords.py`. Recién con 5 o más
+   que traigan anuncios se arma el resto y se hace el push a la nube.
+   En la nube no hay navegador: la prueba va por la API (`cazas/nube/prompts/fabrica.md` §2).
 
 Costo de referencia: unos 5 créditos de Firecrawl por consulta a Trends. La tanda de 4 idiomas usó 16 consultas y la de 7 usó 20.
 
