@@ -1475,3 +1475,23 @@ nunca se reescribe.
 | 2026-12-25 | BR (vie) | exploración | curso de teologia apostila | curso de teologia apostila (BR) | ninguna (9 ads en total) | — |
 | 2026-12-25 | BR (vie) | exploración | tarot apostila | tarot apostila (BR) | Fernanda Beppler 47 [gate A: marca personal; 0 con 7+ d entre los 50 visibles] | — |
 | 2026-12-25 | BR (vie) | exploración | numerologia guia | numerologia guia (BR) | ninguna (≤4 ads por página) | — |
+| 2026-12-25 | ES (vie) | espejo | carpeta por si falto | carpeta por si falto (CO MX ES CL PE) | ninguna (apps y dramas; 0 infoproducto) | — |
+| 2026-12-25 | ES (vie) | espejo | canciones sin cejilla | canciones sin cejilla (CO MX ES CL PE) | Vivian Hartwell 30 ES [ya visto: cancionero PL, bandeja] | — |
+| 2026-12-25 | ES (vie) | espejo | muebles de cocina planos | muebles de cocina planos (CO MX ES CL PE) | Creativo AZ 8 CO, Kovida 2 CL, Oficios Maestros [no verificadas] | — |
+| 2026-12-25 | ES (vie) | vecino | veterinaria mapas mentales | veterinaria mapas mentales (CO MX ES CL PE) | ninguna (cero activo en 5 países; apagados en BRL) | — |
+| 2026-12-25 | ES (vie) | vecino | odontología esquemas | odontología esquemas (CO MX ES CL PE) | ninguna (≤5 ads por página) | — |
+| 2026-12-25 | ES (vie) | vocabulario | guía visual bonos | guía visual bonos (CO MX ES CL PE) | Neuromapa360pro 18 CO [<4: 0 con 7+ d] | — |
+| 2026-12-25 | ES (vie) | operadores | autocad 3d visual | autocad 3d visual (CO MX ES CL PE) | ninguna (≤7 ads por página) | — |
+| 2026-12-25 | ES (vie) | operadores | biblioteca profesional guía | biblioteca profesional guía (CO MX ES CL PE) | Luisa 10 CO [pasa]; Espacio 3D Studio 9 [no verificada, curso]; Psicoideas 20 CO [<10 por oferta] | — |
+| 2026-12-25 | ES (vie) | exploración-huella | recursos para psicólogos | recursos para psicólogos (CO MX ES CL PE) | Sesión Lista 4, Sofia Martin 4, Martu Penarol 5 ES [<4], Psicoideas [<10 por oferta]  | — |
+| 2026-12-25 | ES (vie) | exploración-huella | cartas terapéuticas | cartas terapéuticas (CO MX ES CL PE) | Infolabs Digital 5 CO [no verificada] | — |
+| 2026-12-25 | ES (vie) | exploración-molde | cuaderno autoestima | cuaderno autoestima (CO MX ES CL PE) | Niños con visión 11 [no verificada; niños] | — |
+| 2026-12-25 | ES (vie) | exploración-molde | dependencia emocional guía | dependencia emocional guía (CO MX ES CL PE) | ninguna (≤6 ads por página) | — |
+| 2026-12-25 | ES (vie) | exploración-momento | contacto cero guía | contacto cero guía (CO MX ES CL PE) | ninguna (Cata Pelay 3, marca personal por revisar) | — |
+| 2026-12-25 | ES (vie) | exploración-momento | preguntas para parejas | preguntas para parejas (CO MX ES CL PE) | ninguna (≤4 ads por página) | — |
+| 2026-12-25 | ES (vie) | exploración-huella | bosquejos de sermones | bosquejos de sermones (CO MX ES CL PE) | Reino Hub 6 [<4 por oferta]; Predicación Poderosa 4 [no verificada] | — |
+| 2026-12-25 | ES (vie) | exploración-huella | estudios bíblicos PDF | estudios bíblicos PDF (CO MX ES CL PE) | El Prediccador Certero 16 CO [gate: D software] | — |
+| 2026-12-25 | ES (vie) | exploración-molde | mapas bíblicos | mapas bíblicos (CO MX ES CL PE) | Reino Hub 4, Publicidad RYD 7 [no verificadas]; Cleones Vendas 6 CO [vigilancia] | — |
+| 2026-12-25 | ES (vie) | exploración-momento | devocional para mujeres | devocional para mujeres (CO MX ES CL PE) | Siendo Feliz 17 [lead magnet, no verificada] | — |
+| 2026-12-25 | ES (vie) | exploración-molde | manual de tarot | manual de tarot (CO MX ES CL PE) | Soyjulietacelis 8 [persona, no verificada] | — |
+| 2026-12-25 | ES (vie) | exploración-huella | numerología guía | numerología guía (CO MX ES CL PE) | Lectura Integral 10 CO [WhatsApp, no verificada] | — |

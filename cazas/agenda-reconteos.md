@@ -181,3 +181,8 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-28 | pendiente | Larissa Lima («4.9 / 5.0») | 1011679655359418 | BR | page_ids + BR | vigilancia 4 / 8 (12-25); oferta sin abrir | | BR · 2026-12-25 |
 | 2026-12-28 | pendiente | Fundamento da Fé · Kit R$ 9,90 «Aliança na Palavra» / «Palavra Viva» | 1527551567111308 | BR | page_ids + BR | 0 / 17, tanda 12-24 (observación) | | BR · 2026-12-25 |
 | 2026-12-28 | pendiente | Bíblia Católica Desvendada · «A partir de R$ 9,90» | 1506249762577629 | BR | page_ids + BR | 0 / 12, tanda 12-24 (observación) | | BR · 2026-12-25 |
+| 2026-12-28 | pendiente | Luisa · «15 LIBROS DE PODOLOGÍA + 4 RECURSOS» | 1005352902670031 | CO | page_ids + CO | 10 / 10 (12-25, tarjeta) | | ES · 2026-12-25 |
+| 2026-12-28 | pendiente | Cleones Vendas · «Lleva tu estudio bíblico a otro nivel» | 1198404606697426 | CO | page_ids + CO | vigilancia 6 / 6 (12-25) | | ES · 2026-12-25 |
+| 2026-12-28 | pendiente | Psicoideas Recursos Digitales · kits | 1497714856754943 | CO | page_ids + CO | 13 / 20 en ~8 kits, ninguna oferta ≥ 10 (12-25) | | ES · 2026-12-25 |
+| 2026-12-28 | pendiente | Bienestar Emocional · «Kit +200 recursos» | 1068310459696756 | CO | page_ids + CO | cerca 9 por entrega / 18 por creación de 31 (12-25) | | ES · 2026-12-25 |
+| 2026-12-28 | pendiente | Mente Académica · «200 Mapas Visuales de Neuropsicología» | 1239880759219492 | CO | page_ids + CO + search_terms «Neuropsicología» | 0 / ≈26, tanda 12-18 a 12-22 (observación) | | ES · 2026-12-25 |
