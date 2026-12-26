@@ -212,6 +212,9 @@ repetidos.
 
 ### Etapa 0 — ronda de operadores (cada corrida, sea cual sea el modo; desde el 2026-11-22)
 
+> **Zona EN (Carlos, 2026-12-26: «Sí, como en la PC»):** la ronda va solo los lunes. En EN manda el «Orden fijo de la zona EN» de
+> `prompts/en.md` sobre esta etapa y sobre el reparto de la Etapa 1.
+
 Los ganadores comparten molde y los operadores que ya pasaron la vara lanzan SKUs nuevos seguido (Edu
 Digital sacó «estoicos» y «estrategas» a los 10 días; map-visio corre Pflege y Kita). Mirar una página
 conocida cuesta **una consulta** y rinde más que una keyword al azar. Se hace **mientras corren los
@@ -239,7 +242,7 @@ subagentes de la Etapa 1** (es el trabajo útil de §7.3).
 misma lista que usa la PC. Se lee con `python3 skills/cazar/scripts/ganadoras.py lista <ZONA>`. **Toda keyword que armes vos** (motores 1 a 5)
 pasa antes por `python3 skills/cazar/scripts/ganadoras.py dup < /tmp/candidatas.txt` (una por línea): si sale `DESCARTADA`, cambiala por otra.
 
-1. Armá la lista de **20 keywords** de la corrida, repartidas en **5 motores** (Carlos, 2026-11-29). **La
+1. **(Zona EN: 30 keywords + 4 de Impultienda con el orden fijo de `prompts/en.md`, Carlos 2026-12-26; los 5 motores, solo los lunes.)** Armá la lista de **20 keywords** de la corrida, repartidas en **5 motores** (Carlos, 2026-11-29). **La
    Etapa 1 no arranca con menos de 20.** La materia prima de los motores 1 a 4 son **los ganadores**: las
    tarjetas de `cazas/bandeja.md` de los últimos 30 días (`python3 cazas/nube/indice-cazas.py bandeja`) y los
    ya cazados de `CEREBRO.md` §7.

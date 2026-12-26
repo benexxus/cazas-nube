@@ -124,7 +124,7 @@ Llamar a `ads_library_search` con:
 - `limit`: hasta 50.
 - `advertiser_request`: el pedido del usuario con sus palabras (ej: "cazá recetas keto").
 
-### 🚪 Orden fijo de la caza en la PC: primero, operadores nuevos (Carlos, 2026-12-25; la nube NO)
+### 🚪 Orden fijo de la caza en la PC: primero, operadores nuevos (Carlos, 2026-12-25; en la nube, solo la zona EN desde el 26-12)
 
 > *«Pero quiero encontrar cosas nuevas, quiero encontrar tambien nuevo operadores, por estamos mirando siempre el mismo circulo.»* · *«Sí, hacela así»* · *«Sí, dejalo fijo»*
 
@@ -142,7 +142,9 @@ idioma puntual (ahí manda su pedido).
 5. Contar, abrir landings, gate, original o clon, score y guardar, como siempre. **La vara no baja para llegar a 10:** si salen 8, se
    entregan 8 y se dice. El informe dice siempre cuántos operadores son nuevos.
 
-Sigue siendo **a pedido**: no corre sola. Primera corrida (25-12): 6 operadores nuevos, más 2 de la prueba anterior; sirvieron 4 de las 30 keywords, todas en inglés.
+**Zona EN de la nube (Carlos, 2026-12-26: «Sí, como en la PC»):** corre este mismo orden todos los días, adaptado: 30 keywords en inglés, 4 de `impultienda` + formato (sin filtro de fecha) y los conocidos solo los lunes; detalle en `cazas/nube/prompts/en.md`. Las otras 5 zonas siguen con los 5 motores.
+
+En la PC sigue siendo **a pedido**: no corre sola. Primera corrida (25-12): 6 operadores nuevos, más 2 de la prueba anterior; sirvieron 4 de las 30 keywords, todas en inglés.
 
 ### 🎯 Cómo se eligen las keywords — 5 motores (Carlos, 2026-11-29; en la PC, desde el 25-12, manda el orden fijo de arriba)
 
