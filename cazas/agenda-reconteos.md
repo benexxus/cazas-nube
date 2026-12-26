@@ -211,3 +211,6 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-29 | pendiente | Nathalia Educa · «(4.9) ⭐» (oferta sin abrir) | 1639716292551155 | BR | page_ids + BR | 9 / 9 por creación, 0 por entrega (12-26) | | BR · 2026-12-26 |
 | 2026-12-29 | pendiente | Turminha da Bíblia · 600 desenhos / biblioteca cristã | 1522484204281087 | BR | page_ids + BR | 0 / 27, tanda del 12-22 al 12-26 (12-26) | | BR · 2026-12-26 |
 | 2026-12-29 | pendiente | Mapinhavisual · R$ 7,90 acesso vitalício | 290223020843119 | BR | page_ids + BR | 0 / 13, tanda del 12-22 al 12-26 (12-26) | | BR · 2026-12-26 |
+| 2026-12-29 | pendiente | Mentalimon · TCC +250 Herramientas Clínicas | 937628419441570 | PE | page_ids + PE | 8 / 25 (12-26) | | ES · 2026-12-26 |
+| 2026-12-29 | pendiente | Técnico Pro Lavadoras · +140 Fichas de Fallas de Lavadoras | 1510007592188201 | CO MX CL | page_ids + país | 0 / 5 por país, tanda 12-24 (12-26) | | ES · 2026-12-26 |
+| 2026-12-29 | pendiente | Aprendo Facil · Conoce nuestro pack | 579021191969932 | ES CL PE CO | page_ids + país | 0 / ~30, tanda 12-25 (12-26) | | ES · 2026-12-26 |

@@ -235,3 +235,23 @@ sacaron todas las que no habían traído nada (Carlos).
 | 2026-12-26 | BR (sáb) | vocabulario | mais de 300 mapas | mais de 300 mapas (BR) | concursos, ≤ 6 ads por página [no verificada] | — |
 | 2026-12-26 | BR (sáb) | operadores | caderno do acadêmico | caderno do acadêmico (BR) | Biblioteca dos Professores 46 [recontar PC] | — |
 | 2026-12-26 | BR (sáb) | operadores | fichas tcc | fichas tcc (BR) | Biblioteca dos Professores 32 [recontar PC] · NeuroKit Clínico 8 [conocida] | — |
+| 2026-12-26 | ES (sáb) | espejo | atlas anatomía masaje | atlas anatomía masaje (CO MX ES CL PE) | — (Vitta Library 2, solo ALL; MX CL PE chat) [no verificada] | — |
+| 2026-12-26 | ES (sáb) | espejo | kit duelo | kit duelo (CO MX ES CL PE) | Bienestar Emocional 16 [conocida] · Psicologia & Recursos 2025 7 [vigilancia-portafolio] | — |
+| 2026-12-26 | ES (sáb) | espejo | fichas anatomía musculación | fichas anatomía musculación (CO MX ES CL PE) | — (ATLAS ADN CL 2) [<4] | — |
+| 2026-12-26 | ES (sáb) | vecino | carpeta higiene restaurante | carpeta higiene restaurante (CO MX ES CL PE) | Negocio en Regla MX 3 [<4] · Clear Guides MX 1 [<4] | — |
+| 2026-12-26 | ES (sáb) | vecino | manual bpm cocina | manual bpm cocina (CO MX ES CL PE) | cero activo CO ES CL PE (ALL: Aprende y Emprende apagado) [no verificada] | — |
+| 2026-12-26 | ES (sáb) | vocabulario | bonos incluidos mapas | bonos incluidos mapas (CO MX ES CL PE) | To Be Simple 6-7 [conocida] · Notas Prácticas 9 [<4: 12-24] · Material Premium PE 10 [<4: 12-24] | — |
+| 2026-12-26 | ES (sáb) | operadores | ruta TES | ruta TES (CO MX ES CL PE) | Pautas Listas para Urgencias ES 50 [conocida] | — |
+| 2026-12-26 | ES (sáb) | operadores | juego sobremesa preguntas | juego sobremesa preguntas (CO MX ES CL PE) | Alicia Collins 20-44 [conocida] · Sobremesa. 18-20 [conocida] · Academia Digital MX 24 [no verificada: duda] | — |
+| 2026-12-26 | ES (sáb) | exploración-huella | pdf descargable | pdf descargable (CO MX ES CL PE) | Lumen Akasha ES 18 [conocida] · Macro Aula 9 [no verificada: cursos grabados] · Vekino CL 12 [<4: 12-22] | — |
+| 2026-12-26 | ES (sáb) | exploración-huella | lactancia guía | lactancia guía (CO MX ES CL PE) | Mariana Castillo CO 26 [pasa: 47 / 47] · Marly Lactancia 15 [<4: 12-21] | familia/lactancia-guia-visual |
+| 2026-12-26 | ES (sáb) | exploración-huella | fichas imprimibles | fichas imprimibles (CO MX ES CL PE) | Lumen Akasha 7-8 [conocida] · Cursa y Aprende CO 11 [no verificada: ⭐ sin oferta] · Mentalimon PE 8 [cerca] | — |
+| 2026-12-26 | ES (sáb) | exploración-huella | biblioteca terapéutica | biblioteca terapéutica (CO MX ES CL PE) | — (SANAR PASO A PASO 2, Recursos Psicología 2) [<4] | — |
+| 2026-12-26 | ES (sáb) | exploración-huella | kit contabilidad | kit contabilidad (CO MX ES CL PE) | Cifrato CO 9 [no verificada: servicio] · Contabilidad Fácil Colombia 7 [<4] | — |
+| 2026-12-26 | ES (sáb) | exploración-huella | mapas ilustrados bonos | mapas ilustrados bonos (CO MX ES CL PE) | Lectura para Sabios ~35 [no verificada: lead magnet gratis] · Mapas para Hablar ES 7 [<4] | — |
+| 2026-12-26 | ES (sáb) | exploración-huella | kit terapéutico adolescentes | kit terapéutico adolescentes (CO MX ES CL PE) | — (Marta Figueiredo ES 5) [<4] | — |
+| 2026-12-26 | ES (sáb) | exploración-huella | mapas mentales bonos | mapas mentales bonos (CO MX ES CL PE) | Aprendo Facil ~30 [<4: 12-25] · Ingles en 15 minutos MX 13 [<4: 12-25] | — |
+| 2026-12-26 | ES (sáb) | exploración-molde | guiones atención cliente | guiones atención cliente (CO MX ES CL PE) | — (Guías Expertas Aprendia MX 4) [<4] | — |
+| 2026-12-26 | ES (sáb) | exploración-molde | códigos de error lavadoras | códigos de error lavadoras (CO MX ES CL PE) | Técnico Pro Lavadoras 5 [<4: 12-24] | — |
+| 2026-12-26 | ES (sáb) | exploración-momento | kit independizarse | kit independizarse (CO MX ES CL PE) | cero activo CO ES CL (ALL ES 7 sin confirmar) [no verificada] | — |
+| 2026-12-26 | ES (sáb) | exploración-momento | kit baby shower | kit baby shower (CO MX ES CL PE) | — (Baby Shower PRO 1, Evelyn Reed 3) [<4] | — |
