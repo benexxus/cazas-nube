@@ -167,6 +167,7 @@ Re-conteo de las 6 tarjetas y de las señales del día en la Library web ordenad
 - Zentra Digital (`1105623172639006`) 🇺🇸 PsychAtlas bajó a 7 activos (todos del 12-18 o después; era ≥ 20 / 64 el 12-07). Lamp and Leaf 🇺🇸 «Italian in Mind Maps» 11 / 14 (sin cambio). Fluent Maps 🇺🇸 ≥ 40 sobrev. de 61 est. en «Speak It. Don't Just Study It» (ya tarjeta) y SKU en portugués «Italiano Ilustrado» 5 ads del 12-26. Your Therapy Ally 🇨🇦 ≥ 25 sobrev. (50 visibles / 78 est.), sin título nuevo. Creativo Digital 🇺🇸 79 est., SKUs de planos (soldadura, muebles) con < 10 por título.
 - Digital Guides Store `1459694730571028` 🇺🇸 «80+ Engine Timing Guides» 18 ads, todos del 12-23/24 (0 sobrev.); Somos InfoProductos `1400877573102280` «150 Visual Maps of Exercise Anatomy» 7 ads del 12-23 (CA); Salud Didáctica `1060368773817749` «7 volumes, 5 bonuses» 26 US del 12-23; CMDigital `962417550298160` «6 volumes + 5 bonuses» drone / 3D printing; tanda nueva, 0 sobrev. por ahora. Re-conteo 2026-12-29 para Salud Didáctica y Digital Guides Store.
 - Gate A: Abby Lawson `134784953366415` y True Money Saver `303808416115` (planes de deuda con nombre propio) quedan fuera; The Ascent Club en lista negra.
+- **Re-conteo Opus 2026-12-26**: Ms. Claire PMHNP 🇺🇸 **9 / 12** (no 9 / 14), FNP 6 / 8 → las dos **🚫 local** (examen ANCC / AANPCB de EE. UU.). My Estate Kit 🇦🇺 **8 / 16 cerca** (advertoriales de `theaussieestatekit.com`, una sola oferta; adaptado al país, clasifica). Re-conteo 2026-12-29.
 
 ### 🎯 Pharmacology Simplified — Top 200 Drugs, libro visual para colorear + 100 tarjetas de interacciones (US$ 17 / US$ 37) — «Mayra Chacón» (marca visible: Pharmacology Studies) 🇺🇸🇬🇧🇨🇦🇦🇺 US·GB·CA·AU · `salud/farmacologia-visual` · 2026-12-25 · sesión EN
 - **Qué es:** PDF de 300+ páginas «Top 200 Drugs Simplified» (guía de estudio visual y libro para colorear: frase mnemotécnica por fármaco, mecanismo paso a paso, advertencias dibujadas) + 100 tarjetas visuales de interacciones + app de flashcards MedOne como bono, para estudiantes de enfermería, medicina y NP. Plan Essential US$ 17; plan Complete US$ 37 (tachado 82) con Anatomía y Fisiología 600+ págs, Drug Cards vol. 1 y 2, «Before You Give» (casos de enfermería) y el juego Drug Detective. Pago único, entrega por email, garantía 7 días. Landing `pharmacologysimplified.site`, checkout Hotmart.
@@ -608,6 +609,27 @@ EN 2026-11-20 (2ª corrida, B perforar `idiomas`): nada que pase la vara; se bar
 - **Landing:** https://colecaoterapeuticapremium.com/baralhos-constelacao-familiar/ (checkout `pay.hotmart.com/O108772884X`; R$ 37, tachado R$ 97)
 - **Evidencia:** API; snapshot (ad `2585646488598354`, solo links) y landing **verificados con Firecrawl** (contenido principal + encabezado y pie, 12-26). El snapshot listó 5 landings de la página; la de baralhos se asignó por título, no se confirmó ad por ad. Longevidad por API, snapshot no verificado desde la nube: 38 visibles de cartas, el más viejo creado 12-02 (24 d). Corte `search_terms: "Constelação"` (page_ids + BR, ACTIVE, est. 84, 50 devueltos); entró con la keyword `kit luto`. Reloj de entrega coincide (todos ≥ 7 d desde 12-09 a 12-15).
 - Score 1/4 (① < 45 d: ≈ 24 d · ② ≥ 38 < 50 · ③ ✅ mismo creativo ×20+ · ④ hueco en destino sin chequear) → observar · Decisión: —
+- **Re-conteo Opus 2026-12-26** (Library web, 219 de 250 tarjetas, corte 19-12): ✅ 🇧🇷 **≥ 62 / 62** (piso; 0 apagadas, no es zombi). Más viejo 02-12. Re-conteo 2026-12-29.
+
+### 🎯 Gerador de Relatório da Sessão de Reiki (planilla → informe de 12 páginas con la marca de la terapeuta + 5 bonos) — Reescrevendo seu Caminho 🇧🇷 BR · `terapias-holisticas/planillas-para-terapeutas` · 2026-12-26 · Barrido Opus (vuelve de «software, Filtro D»)
+- **Landing:** https://colecaoterapeuticapremium.com/gerador-de-relatorio-reiki/ (la landing dice «Planilha»: es planilla, no software)
+- **Re-conteo Opus 2026-12-26**: ✅ 🇧🇷 **30 / 30** (web, piso). Más viejo 02-12. Entregable: planilla que genera un PDF → decide Carlos. Re-conteo 2026-12-29.
+
+### 🎯 Gerador do Mapa Numerológico do Ano 2027 (planilla → previsión anual de 15 páginas) — Reescrevendo seu Caminho 🇧🇷 BR · `numerologia/planillas-para-terapeutas` · 2026-12-26 · Barrido Opus (vuelve de «software, Filtro D»)
+- **Landing:** https://aobjetivadigital.com/gerador-do-mapa-do-ano-2027/
+- **Re-conteo Opus 2026-12-26**: ✅ 🇧🇷 **28 / 46** (web, piso). Más viejo 14-11. Estacional (2027). Re-conteo 2026-12-29.
+
+### 🎯 Gerador do Mapa Energético Radiestésico (planilla de chakras con péndulo → mapa de 12 páginas + 5 bonos) — Reescrevendo seu Caminho 🇧🇷 BR · `terapias-holisticas/planillas-para-terapeutas` · 2026-12-26 · Barrido Opus (Sonnet no la evaluó)
+- **Landing:** https://caixadoterapeuta.com/mapa-energetico-radiestesico/
+- **Re-conteo Opus 2026-12-26**: ✅ 🇧🇷 **25 / 25** (web, piso). Más viejo 02-12. Re-conteo 2026-12-29.
+
+### 🎯 Sistema Automático de Numerologia Cabalística (planilla → informe de 15 páginas) — Reescrevendo seu Caminho 🇧🇷 BR · `numerologia/planillas-para-terapeutas` · 2026-12-26 · Barrido Opus (vuelve de «software, Filtro D»)
+- **Landing:** https://caixadoterapeuta.com/numerologia-cabalistica-pt/
+- **Re-conteo Opus 2026-12-26**: ✅ 🇧🇷 **20 / 20** (web, piso). Más viejo 28-11. Re-conteo 2026-12-29.
+
+### 🎯 Gerador de Relatório de Constelação com Bonecos (planilla → informe de 12 páginas + 5 bonos) — Reescrevendo seu Caminho 🇧🇷 BR · `terapias-holisticas/planillas-para-terapeutas` · 2026-12-26 · Barrido Opus (Sonnet no la evaluó)
+- **Landing:** https://caixadoterapeuta.com/constelacao-com-bonecos/
+- **Re-conteo Opus 2026-12-26**: ✅ 🇧🇷 **12 / 12** (web, piso). Más viejo 16-12. Re-conteo 2026-12-29. (Sistema Taro Terapêutico 6 / 6 🔵; numerología pitagórica 0 / 18.)
 
 **Señales del día BR (26-dic, sábado)**
 - **Observación · Nathalia Educa** (`1639716292551155`) 🇧🇷: **9 / 9 por creación (12-19) pero 0 por entrega** (inicio 12-19/20, < 7 d; gana el reloj que deja afuera); título único «(4.9) ⭐⭐⭐⭐⭐», oferta sin abrir (apareció en `mapas mentais anatomia`). **Re-conteo 2026-12-29 y 2027-01-02.**
@@ -620,6 +642,7 @@ EN 2026-11-20 (2ª corrida, B perforar `idiomas`): nada que pase la vara; se bar
 - **Huecos:** `códigos de erro inversor` solo Eletrônica de Bancada 4 ads (12-17), ninguna oferta con 7+ d · `scripts prontos cobrança` 2 ads de ImoTools (scripts WhatsApp para inmobiliarias, 36 scripts, 10-09) · `modelos de carta rescisão` 0 activos (ALL: solo Tempo de Advogada) · `resumos ilustrados odontologia` 0 activos (ALL est. 87, Debora Andrade 4 «Últimas Unidades», físico).
 - **Molde en otros países:** no se buscó fuera de BR (fuente); el molde «baraja imprimible + guiones para terapeutas» ya aparece en NeuroKit Clínico (`964287390098744`, fichas de luto y TCC) y en la red `kit luto` de la bandeja.
 - **Operadores (ronda):** Guedes Serviços 13 activos, todos «Apenas 10 reais» (WhatsApp) · NeuroKit Clínico 27 activos, «90 fichas de TCC» **11 con 7+ d** (era 10; tanda nueva 12-22), sin título nuevo con 3+ · 52 Estudos Bíblicos 0 activos · Obrino / HVAC Academy 0 activos · Packs & Moldes Pro 25 / 25 sin título nuevo.
+- **Re-conteo Opus 2026-12-26**: Nathalia Educa → **⏹️ / 🚫 WhatsApp** (la API da 9 / 9 activos; en la web las 9 están apagadas y van a WhatsApp). Vetor Concur → Cards GCM **11 / 11 🚫 local** (concurso de guarda municipal) · Caderno T.O. 0 / 5 · Caderno Espanhol 0 / 5.
 
 **BR 2026-12-25 (vie, C operadores → prueba 100 + embudo 20 keywords): nada que pase la vara; se barrió mente estoica, inglês em mapas, italiano ilustrado, veterinária, odontologia, eletricista ilustrado, terapêuticos, autoestima, ansiedade, dependência emocional, casal, esboços de sermões, mapa da bíblia, devocional, teologia, tarot, numerologia.**
 
@@ -716,6 +739,7 @@ BR 2026-12-05: nada que pase la vara; se barrió espanhol ilustrado, projetos de
 - **Re-conteo Opus 2026-12-04 (Library web):** ✅ 🇧🇷 **18 / 28** (baja de 21 / 21; más viejo 08-oct). TCC infantil 9 / 9 y luto 8 / 18 = 🟡. SKUs nuevos del 04-12 (ansiedad/pánico 7, dependencia química 16, regulación 7). Re-conteo 2026-12-07.
 - **Re-conteo Opus 2026-12-05 (Library web):** ✅ 🇧🇷 **18 / 28** · TCC infantil 9 / 9 🟡 · Luto 8 / 19 🟡 · SKUs del 04-12 (ansiedade 0 / 9, dependência 0 / 16, regulação 0 / 8). Re-conteo 2026-12-08.
 - **Re-conteo Opus 2026-12-07** (Library web, 74 tarjetas): ✅ 🇧🇷 Kit TCC **21 / 31** (sube de 18 / 28; más viejo 08-10) · TCC infantil 9 / 9 🟡 · SKUs del 04-12 sin sobrevivientes: ansiedad/pánico 0 / 9, dependencia química 0 / 16, regulación 0 / 9 · luto ya no aparece (0 activos). Re-conteo 2026-12-10.
+- **Re-conteo Opus 2026-12-26** (Library web): ✅ 🇧🇷 **10 / 17**, justo (antes 21 / 31). Más viejo 20-10. Re-conteo 2026-12-29.
 
 ### 🎯 Planner Digital 2027 (PDF interactivo para iPad / tablet, R$ 97,65) — Planner Lovers 🇧🇷 BR · `productividad-organizacion/planners-digitales` 🆕 molde nuevo · 2026-12-01 · sesión BR
 - **Qué es:** planner digital 2027 en PDF interactivo con pestañas e hipervínculos (1.500+ páginas clicables, 9 versiones de color, 45 portadas) para GoodNotes / Noteful / Samsung Notes; bonos: agenda 2027, planner de manifestación, planner de Navidad, 237 stickers; **R$ 97,65** (tachado R$ 174,75), Pix o tarjeta. También vende un «Caderno Digital de Estudos» (`/pt/studyplanner`, no contado).
@@ -886,6 +910,7 @@ BR 2026-11-20 (C operadores): nada que pase la vara; se barrió Packs & Moldes P
 - **Landing:** [lechesinfin.online/tsl-es-01](https://lechesinfin.online/tsl-es-01) → Hotmart `E108429733U` (esencial) y `E108782901H` (completo); la raíz `lechesinfin.online` dice 162 páginas (verificadas con Firecrawl, contenido principal y pie).
 - Score ≥ 1/4 (③ ✅ mismo creativo ×12 · ① más viejo 10-09 en CO = 78 d ✅ · ② 47 < 50 · ④ hueco por medir) · ⚠️ **Filtro A por verificar en la PC:** la página se llama «Mariana Castillo» y la raíz muestra ese nombre como autora, pero no hay cara, redes, About ni pie con persona (solo «Leche Sin Fin · 2026», privacidad y términos; testimonios genéricos «Mamá de Mateo»); puede ser una persona real o una marca ficticia · Original vs clon: por verificar (no se corrió `ALL` por el nombre del producto) · Decisión: —
 - Evidencia: API; snapshot (ad `1180283461596837`, solo links) y landing verificados con Firecrawl el 12-26. Longevidad por API, snapshot no verificado desde la nube. Conteo por `page_ids` + CO con `ACTIVE`, sin tope (47 devueltos).
+- **Re-conteo Opus 2026-12-26**: ✅ 🇨🇴 **44 / 47** (API; 3 entregados el 22-23-12) · 🇲🇽 **41 / 50** (web) · 🇨🇱 **10 / 12** · 🇵🇪 **11 / 11** · 🇪🇸 4 / 4. Más viejo **11-11** (no 10-09). Filtro A por verificar (firma «Mariana Castillo», cobra «Thiago H»). Re-conteo 2026-12-29.
 
 ### 🎯 Luisa — Pack Podología Profesional (15 libros de podología en PDF + 4 recursos, US$ 9,90) — Luisa 🇨🇴 CO · `salud/podologia-biblioteca-pdf` · 2026-12-25 · sesión ES
 - **Qué es:** biblioteca digital de podología: 15 libros en PDF (uña encarnada, onicomicosis, callosidades, pie diabético, bioseguridad, procedimientos clínicos…) + 4 recursos (Vademécum Podológico, Guía de Primeros Auxilios, Podología Pediátrica y Geriátrica, 2 fichas clínicas); US$ 9,90 pago único, no suscripción, acceso por correo; checkout Hotmart.
@@ -933,6 +958,7 @@ BR 2026-11-20 (C operadores): nada que pase la vara; se barrió Packs & Moldes P
 - Fichas Foto Pro `1393955837139841` 🇨🇴 0 activos (la tanda 13 / 13 del 12-24 se apagó). Venta Simple 🇵🇪 ≥ 18 / 112 y Buscador de Arquitectura 🇲🇽 sin título nuevo.
 - Hueco: «atlas anatomía masaje» 0 activos en CO ES (solo Vitta Library y dos páginas BRL con `ALL`; MX/CL/PE son chat) · «manual bpm cocina» 0 activos en CO ES CL PE (Aprende y Emprende «Paquete BPM» apagado) · «kit independizarse» 0 en CO ES CL · «fichas anatomía musculación» 0 en CO MX ES PE (ATLAS ADN 🇨🇱 2 ads).
 - Molde en otros países (Leche Sin Fin): Marly Lactancia 🇪🇸 (guía de destete, 15 ads, todos del 12-21+; 0 con 7+ d) y Soy Esa Mama 🇨🇱 🇵🇪 3 ads («Mejores noches en 3 días — $27»).
+- **Re-conteo Opus 2026-12-26**: Mentalimon 🇵🇪 → **🚫 WhatsApp** (en la web los 25 anuncios van a WhatsApp).
 
 **Señales del día ES (25-dic, vie — A huella + prueba 100)**
 - Cleones Vendas `1198404606697426` «Lleva tu estudio bíblico a otro nivel» 🇨🇴 **vigilancia 6 / 6** (todos del 12-05 al 12-07, BRL; mismo molde que Alpha Desbravador `913114855224790` y Jornada do Despertar); re-conteo 12-28 y 01-01. Gate sin abrir.
@@ -1011,6 +1037,7 @@ ES 2026-12-06: nada que pase la vara; se barrió planos camper / ahumador / gall
 - Score 1/4 (① 20 con 57 d ✅; ② ③ sin medir; ④ sin hueco medido) · Decisión: —
 - Evidencia: API; longevidad por API, snapshot no verificado desde la nube; snapshot (ad `4155917644707089`) y landing leídos con Firecrawl · keyword: `mapas mentales francés` (CO MX ES CL PE), motor espejo.
 - **Re-conteo Opus 2026-12-07** (Library web, 55 tarjetas): la página vende **5 productos**, no uno. Por landing en 🇨🇴: francés 5 / 12 · alemán 5 / 10 · italiano 4 / 15 · portugués 3 / 13 · inglés 2 / 5 → ninguno llega a 10: ✅ → 🔵 vigilancia. El «20 / 20» era el total de la página. Re-conteo 2026-12-10.
+- **Re-conteo Opus 2026-12-26** (Library web, 🇨🇴, por landing): francés ✅ **10 / 10** (antes 5 / 12) · italiano ✅ **11 / 11** · portugués ✅ **10 / 10** · alemán 6 / 6 🔵 · inglés 3 / 3. Más viejo 08-10. 🇲🇽 🇪🇸 🇨🇱 🇵🇪 sin re-contar. Re-conteo 2026-12-29.
 
 **Señales del día ES (5-dic, sáb — B perforar `contabilidad-cuadernos` + embudo 20)**
 - Cerca · OctoMaps `1156329057570447` «Aprende alemán con 300 mapas mentales» 🇨🇴 **9 / 11** (re-conteo 2026-12-08; también 10 ads en 🇪🇸 🇨🇱 🇵🇪 sin contar).
@@ -1210,6 +1237,7 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 - **Landing:** `mindmapsmathe.vercel.app` → checkout Hotmart `pay.hotmart.com/C107577254V` · sin persona en la landing (el nombre «Frau Anna Müller» es solo el de la página; testimonios genéricos) · sin WhatsApp.
 - Score 2/4 (① más viejo 26 d, no llega a 45 · ③ título único repetido ≥ 30 veces) · Filtros A parcial (nombre de página), B ✅, C ✅ (sin back-end), D ✅ · Original vs clon: por verificar · Decisión: —
 - Evidencia: API; snapshot (ad 1659794772560721) y landing verificados por Firecrawl; longevidad por API, snapshot no verificado desde la nube más allá del link; sin `ALL` corrido.
+- **Re-conteo Opus 2026-12-26**: ⏹️ **apagada**: 🇧🇪 0 activos por API, 1 tarjeta en la web; 🇩🇪 0 (la nube dio 32 / 36).
 
 ### 🎯 200 Cartes Visuelles de Neuropsychologie (PDF + 5 bonos, 14,99 €) — Thomas Bernard 🇫🇷🇧🇪 FR·BE · `salud/neurologia-visual-estudio` (🆕 SKU nuevo de una página ya cazada) · 2026-12-26 · sesión EU
 - **Qué es:** kit de 200 cartas visuales de neuropsicología (12 módulos: estructuras cerebrales, atención, memoria, lenguaje y afasias, funciones ejecutivas, agnosias, evaluación, rehabilitación, casos clínicos) para estudiantes de psicología, medicina y neurociencias + 5 bonos (atlas del cerebro, guía comparativa, evaluación, 50 casos clínicos, repaso exprés). **14,99 €** (29,90 € tachado) pago único, garantía 15 días, acceso digital inmediato.
@@ -1219,6 +1247,7 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 - **Landing:** `neuropsychologie.lovable.app` (autor «Prime Digital») → checkout Hotmart `pay.hotmart.com/S109024752I` · sin nombre ni foto de persona · sin WhatsApp · hermanas: neuroanatomie.netlify.app, informatique1.lovable.app, office-facile1.lovable.app.
 - Score 2/4 (③ título único repetido ≥ 30 veces · ① no: 9 d) · Filtros A parcial (nombre de página, ya anotado en la tarjeta del 28-11), B ✅, D ✅ · Original vs clon: por verificar · Decisión: —
 - Evidencia: API; snapshot (ad 1952834382764330) y landing verificados por Firecrawl; corte `search_terms` «Neuropsychologie» (FR y BE); `ALL` sin correr; longevidad por API, snapshot no verificado desde la nube más allá del link.
+- **Re-conteo Opus 2026-12-26** (API): ✅ 🇫🇷 **≥ 34 / 50** (56 est.) · 🇧🇪 **23 / 30** · 🇨🇭 **15 / 20**. Más viejo 17-12. Re-conteo 2026-12-29.
 
 ### 🎯 Anatomie appliquée au massage (PDF 305 páginas, 22,23 US$) — Little Atlas 🇫🇷 FR · `oficios-y-hobbies/anatomia-masaje` · 2026-12-26 · sesión EU
 - **Qué es:** «+60 maniobras de masaje» para masajistas: 305 páginas ilustradas a color, cada maniobra con el músculo en transparencia, la parte de la mano, presión de 1 a 10, dirección, ritmo, minutos, errores y qué hacer / evitar en embarazo, osteoporosis, varices, hernia e hipertensión; 4 bonos. **22,23 US$** (153,90 tachado, oferta de Navidad con reloj), PDF premium por e-mail, garantía 7 días.
@@ -1228,6 +1257,7 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 - **Landing:** `anatomie.learnillustrated.com` → checkout propio `/checkout` (red `easydigitalmedia`) · sin persona en la landing · sin WhatsApp · «learnillustrated.com» sugiere otras materias en subdominios (por abrir en la PC).
 - Score 1/4 (③ título repetido ≥ 10 veces) · Filtros A ✅, B ✅, C ✅, D ✅ (PDF) · Original vs clon: por verificar · Decisión: —
 - Evidencia: API; snapshot (ad 1644735617146858) y landing verificados por Firecrawl; sin corte (17 < 50); longevidad por API, snapshot no verificado desde la nube más allá del link.
+- **Re-conteo Opus 2026-12-26** (API): ✅ 🇫🇷 **12 / 17** · 🇧🇪 **12 / 17** (los mismos anuncios) · 🇨🇭 0. Más viejo 24-11. Re-conteo 2026-12-29.
 
 ### 🎯 Left Tidy — Die komplette Mappe, Ausgabe Schweiz (plan + 14 cartas, Word/PDF) — Left Tidy 🇨🇭 CH (alemán) · `herencia-y-papeles` (molde «kit de papeles de un momento de vida») · 2026-12-26 · sesión EU
 - **Qué es:** carpeta rellenable «qué hacer exactamente» tras un fallecimiento en Suiza: plan paso a paso para los primeros 2 días, el primer mes y los primeros 3 meses (fechas de derecho federal, válido en todos los cantones), 14 cartas ya escritas (banco, AHV, caja de pensiones, seguro médico, impuestos, aseguradoras), AHV / pensión / pilar 3a; ~20 min para rellenar, a pantalla o impresa, versiones Word, garantía 60 días. Precio **no leído** (página Shopify; la lectura dirigida no trajo el variante).
@@ -1237,6 +1267,7 @@ ES 2026-11-20 (A huella): nada que pase la vara; se barrió acceso inmediato PDF
 - **Landing:** `lefttidy.com/products/left-tidy-schweiz` (tienda Shopify, edición por país) · sin nombre de persona en la lectura dirigida (pie y redes **no revisados**: Filtro A por verificar en la PC) · sin WhatsApp.
 - Score 2/4 (① 39 d, no llega a 45 · ③ ganchos repetidos) · Filtros A por verificar, B ✅ (checkout no confirmado), C ✅, D ✅ (digital) · Original vs clon: por verificar (¿hermana de «Leave It Sorted»?) · Decisión: —
 - Evidencia: API; snapshot (ad 1572665658002109) y landing verificados por Firecrawl (lectura dirigida, sin pie de página); longevidad por API, snapshot no verificado desde la nube más allá del link; `ALL` sin correr.
+- **Re-conteo Opus 2026-12-26** (API): ✅ 🇨🇭 **10 / 10**, justo · 🇩🇪 🇦🇹 0. US$ 47. Filtro A por verificar (la tienda enlaza un Instagram «gracebennett.taichi»). Re-conteo 2026-12-29.
 
 **Señales del día EU 2026-12-26** (sáb, C agenda)
 - Re-conteo agenda: Thomas Bernard «200 Cartes Neuropsychologie» pasa (tarjeta arriba); Practical Guides IT «+100 Schede» 0 activos hoy (12-24: 10 / 10 por creación, 0 / 10 por entrega) → apagada, sin re-conteo.
@@ -1542,6 +1573,7 @@ EU 2026-11-21 (mañana, C operadores): nada que pase la vara como tarjeta nueva;
 - **Landing:** https://hartile-asistentului-medical.impultienda.ar/ (checkout `/checkout`; 79 lei, tachado 994 lei)
 - **Evidencia:** API; snapshot (ads `4234463570017014` y `1513471024008523`, solo links) y landing **verificados con Firecrawl** (landing completa + encabezado y pie, 12-26). Longevidad por API, snapshot no verificado desde la nube: 24 visibles, el más viejo creado 12-06 (20 d). Reloj de entrega coincide (todos ≥ 7 d desde 12-16). Cohorte 11 / 24 en RO.
 - Score ≥ 2/4 (① < 45 d: ≈ 20 d · ② 11 < 50 · ③ ✅ mismo creativo ×7 · ④ hueco PL/HU/CZ sin chequear) · Decisión: —
+- **Re-conteo Opus 2026-12-26** (Library web): ✅ 🇷🇴 **11 / 18** (6 de los 24 son otra oferta, `math-detectives`); la alerta de relanzamiento no se confirma (0 apagadas). Re-conteo 2026-12-29.
 
 ### 🎯 «Könnyű Office» (PDF ilustrado de Word, Excel y PowerPoint desde cero, +500 materiales con ejercicios) — Könnyű Office 🇭🇺 HU · `ofimatica-visual` (espejo en HU de Office Facile 🇫🇷 🇧🇪, ya cazado; molde material visual de profesión/herramienta) · 2026-12-25 · sesión ESTE
 - **Qué es:** un solo PDF de pago único con +500 materiales visuales «paso a paso» de Word (formato, estilos, índice automático), Excel (celdas, fórmulas húngaras `=SZUM`, `=ÁTLAG`, gráficos) y PowerPoint, más ejercicios guiados; apuntado a quien aprende desde cero y a docentes de informática («Informatikatanároknak», «Kész órai anyagok, egy PDF-ben»). Acceso por e-mail, descargable e imprimible, garantía 7 d. Landing Impultienda.
@@ -1859,6 +1891,7 @@ ESTE 2026-11-21 (A huella): nada que pase la vara; se barrió `PDF do druku`/`ka
 - **Ads Library:** 🇹🇼 https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=TW&view_all_page_id=1381571285048754
 - **Landing:** https://siwei-xianjing-tw.impultienda.ar/ (checkout `…/checkout`; hermana: https://rongge-tujian-tw.impultienda.ar/). Evidencia: API; longevidad por API, snapshot no verificado desde la nube (el link salió del snapshot con Firecrawl); embudo verificado con Firecrawl (landing; sin marca personal visible). Original vs clon: «Clon: por verificar» (sin script). El conteo es piso: 50 visibles sin cortar por oferta; todos los visibles viejos son de la oferta de sesgos.
 - Score 1/4 provisional (④ hueco: vende en TW, sin medir en Occidente; ① 12 d < 45; ② ≥ 19 < 50; ③ sin medir) · Decisión: —
+- **Re-conteo Opus 2026-12-26** (Library web, 81 tarjetas): ✅ 🇹🇼 **35 / 54**. La segunda oferta, 榮格心理學圖鑑 (Atlas de Jung, `rongge-tujian-tw.impultienda.ar`, NT$ 590) **15 / 15 ✅** (más vieja 10-12; no «0 con 7+ d»). 資訊 0 / 12. Re-conteo 2026-12-29.
 
 ### 🎯 임플란트 비주얼 카드 100 — 임플란트 비주얼 카드 🇰🇷 KR · `profesiones/odontologia-visual` (molde material de estudio visual de profesión) · 2026-12-26 · sesión ASIA
 - **Qué es:** PDF A4 de 115 páginas con 100 tarjetas visuales de implantología (evaluación pre-quirúrgica y CBCT, anatomía de riesgo, selección, cirugía, carga, injertos y seno, tejido blando, prótesis, complicaciones y periimplantitis, mantenimiento): ilustración dibujada, cifras clave, caso clínico con pasos ①~④, trampas y autoevaluación con respuestas; bono «tabla de cifras clave». Para dentistas y residentes. **₩26,900** (lista ₩69,000, oferta de lanzamiento «hasta hoy a medianoche»), pago único, garantía 7 días.
@@ -1867,6 +1900,7 @@ ESTE 2026-11-21 (A huella): nada que pase la vara; se barrió `PDF do druku`/`ka
 - **Ads Library:** 🇰🇷 https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=KR&view_all_page_id=1530117046847208
 - **Landing:** https://implantkr.impultienda.ar/ (checkout `…/checkout`). Evidencia: API; longevidad por API, snapshot no verificado desde la nube (el link salió del snapshot con Firecrawl); embudo verificado con Firecrawl (landing; sin marca personal visible). Original vs clon: «Clon: por verificar» (sin script).
 - Score 1/4 provisional (④ hueco: vende en KR, sin medir en Occidente; ① 22 d < 45; ② 28 < 50; ③ mismo creativo ~10 veces, por confirmar) · Decisión: —
+- **Re-conteo Opus 2026-12-26** (API): ✅ 🇰🇷 **28 / 34**. Más viejo 03-12. Re-conteo 2026-12-29.
 
 **Señales del día ASIA (2026-12-26)** — A huella (20 keywords: 3 espejo · 2 vecino · 1 vocabulario · 2 operadores · 12 exploración) + ronda de operadores.
 - **Northpage 🇯🇵** (`109412195383990`, 274 est., ronda): sin título nuevo; «練習メニュー大全500» (ソフトテニス / 卓球 / バドミントン) 12-21…12-23, todos < 7 d (re-conteo 12-27, ya en agenda); «救急の10領域…» 10 con 7+ d por creación pero < 7 d por entrega (12-19) y examen nacional de un solo país → no pasa; serie «無料診断» (lead gratis, posible LINE) en aumento.
