@@ -110,11 +110,15 @@ es «por ahora»: solo Carlos lo cambia. *Fuente única: la skill `cazar`; las c
 | **A-bis** | Marketplace de expertos | ¿Cada producto necesita un experto con credenciales a cámara? |
 | **B** | Embudo | ¿La página está diseñada para vender un infoproducto con checkout? **WhatsApp / mensaje directo = ⛔ sin excepciones (2026-11-23)** |
 | **C** | Back-end | ¿El front-end se sostiene solo o es carnada? |
-| **D** | **Entregable** | **¿Qué tendríamos que producir?** PDF / guía / plantilla ✅ · video con instructor, libro impreso, área de miembros, suscripción, app, software ⛔ |
+| **D** | **Entregable** | **¿Qué tendríamos que producir?** PDF / guía / plantilla / planilla ✅ · video con instructor, libro impreso, área de miembros, suscripción, app, software ⛔ |
 
 Patrones que ya cayeron: marca personal · marketplace de expertos · entregable que no
 producimos · lead-gen a llamada · catálogo de terceros · producto físico · PLR/reventa ·
 **ad arbitrage**.
+
+<!-- regla:planilla-es-plantilla -->
+3. **Una planilla es plantilla: ✅ modelable (Carlos, 2026-12-26: «Corregí todo lo que necesitamos para mejorar»; PC y nube).** Una planilla de Excel o Google Sheets, o un «gerador», «sistema» o «automático» que arma un PDF o un informe a partir de lo que carga el comprador, se entrega igual que una plantilla. **Software ⛔ es solo** un programa que se instala, una app de tienda o una web con usuario y contraseña. «Gerador», «sistema», «automático» o «app» en el título del anuncio no alcanzan para descartar: se abre la landing y se busca `planilha` · `planilla` · `spreadsheet` · `Excel` · `Google Sheets` · `template`. *Caso: Reescrevendo seu Caminho 🇧🇷 (26-12), 5 planillas para terapeutas que la nube tiró como «software» y pasaban con 12 a 30 sobrevivientes.*
+<!-- /regla:planilla-es-plantilla -->
 
 - **Falsa marca personal hecha con IA → el Filtro A PASA** (Carlos, 2026-11-21). Muchos
   operadores inventan una persona con IA (nombre, cara, Instagram) para que la oferta parezca de

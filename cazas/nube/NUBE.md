@@ -55,6 +55,10 @@ navegador; acá no hay navegador y el disco es un clon de git.
 - Varias rutinas escriben el mismo repo casi a la misma hora. Por eso: **inserciones chicas con Edit, nunca
   Write sobre un archivo que ya existe** (Write solo para tu informe nuevo en `RAW/cazas-auto/`). `log.md`
   se agrega al final con `>>`, nunca se reescribe.
+- **Control antes del cierre (Carlos, 2026-12-26: «Corregí todo lo que necesitamos para mejorar»):** `python3 cazas/nube/control_bandeja.py <XX>`. Si sale con
+  «✗», corregí en la bandeja cada línea que lista (landing que falta, link de WhatsApp, «cerca» sin landing) y volvé a
+  correrlo. Si a la segunda sigue con «✗», cerrá igual: no se pierde una caza por el control. Dejá en
+  `cazas/nube/log-nube.md` la línea «<fecha> <XX>: control no pasó: <qué quedó>».
 - Cierre, siempre en este orden y aunque la caza haya salido vacía:
   ```
   git add -A
@@ -107,6 +111,10 @@ navegador; acá no hay navegador y el disco es un clon de git.
   - **Si una parte vuelve vacía o con dudas** (no aparece el entregable, el precio o quién vende), recién ahí
     se trae la landing entera con `formats: ["markdown"]`. Nunca se descarta por un dato que la lectura
     dirigida no trajo.
+- **Ninguna señal «cerca» sin el link abierto (Carlos, 2026-12-26: «Corregí todo lo que necesitamos para mejorar»).** Antes de escribir una señal «cerca» o
+  «vigilancia», abrí el snapshot de un anuncio de esa oferta con `firecrawl_scrape` y `formats: ["links"]`. Si el link
+  va a `wa.me`, `api.whatsapp.com`, `m.me`, LINE o KakaoTalk, es `[gate: WhatsApp]` y no es señal. Si no, la línea lleva
+  el dominio de la landing al lado del número. Caso: Mentalimon 🇵🇪 (26-12), «cerca 8 / 25» con los 25 anuncios a WhatsApp.
 - **Embudo (Filtro B), con Firecrawl, no con WebFetch** (WebFetch no resuelve la mayoría de las landings
   desde la nube): con la landing que trajo `firecrawl_scrape`, anotá qué vende, el precio y el tipo
   (checkout / VSL; **WhatsApp = descarte `[gate: WhatsApp]`, sin excepciones**). Solo si Firecrawl falla en el snapshot y en la landing, la tarjeta dice
@@ -168,6 +176,10 @@ navegador; acá no hay navegador y el disco es un clon de git.
   línea por ítem. Para insertar sin leer la bandeja entera: `grep -n "TARJETAS-<XX>" cazas/bandeja.md`, Read de
   esas 5 líneas (con offset) y Edit. Lo mismo para la lista «Para re-contar» (`grep -n "RECONTAR:"`) y para
   agregar al final de `cazas/semillas-usadas.md` (Read de las últimas 5 líneas).
+- **Cada número va con la landing de su oferta (Carlos, 2026-12-26: «Corregí todo lo que necesitamos para mejorar»).** En tarjetas y señales, cada conteo lleva al
+  lado el dominio de la landing de esa oferta. Si los anuncios de la página no se pueden separar por landing, se
+  escribe «sin partir por oferta», sin número de vara, y la página va a «Para re-contar en la PC». Nunca el total de la
+  página como si fuera una oferta. Casos del 26-12: Mentalimon 🇵🇪 8 / 25 y Vetor Concur 🇧🇷 14 / 24 eran la página entera.
 - **Agenda de re-conteos (desde el 2026-12-03):** cada señal 🟡 🔵 u observación que lleve fecha de re-conteo
   suma además **una fila por oferta × país** al final de la tabla de `cazas/agenda-reconteos.md` (fecha ·
   `pendiente` · anunciante · page_id · país · oferta / search_terms · conteo de hoy · — · tu sesión y fecha).

@@ -48,7 +48,7 @@ cualquier otro («Asia es un mercado diferente»). Si pasan la vara y el gate, s
 🟣 «excluido en occidente, vende en Asia». En los demás mercados siguen excluidos.
 
 > 🔁 **Esta skill es la misma en la PC y en la nube** (`benexxus/cazas-nube`, `skills/cazar/SKILL.md`).
-> Se sincronizó el 2026-11-29 a pedido de Carlos. Si cambia un parámetro, cambia en los dos
+> Se sincronizó el 2026-11-29 a pedido de Carlos. Lo marcado «solo PC» o «la nube NO» no se aplica allá (el orden fijo del 25-12). Si cambia otro parámetro, cambia en los dos
 > lados y en `cazas/nube/CEREBRO.md`. Desde el mismo día barren también **los mismos mercados**
 > (22 hasta el 2026-12-01; 25 con ASIA).
 
@@ -124,7 +124,27 @@ Llamar a `ads_library_search` con:
 - `limit`: hasta 50.
 - `advertiser_request`: el pedido del usuario con sus palabras (ej: "cazá recetas keto").
 
-### 🎯 Cómo se eligen las keywords — 5 motores (Carlos, 2026-11-29; PC y nube)
+### 🚪 Orden fijo de la caza en la PC: primero, operadores nuevos (Carlos, 2026-12-25; la nube NO)
+
+> *«Pero quiero encontrar cosas nuevas, quiero encontrar tambien nuevo operadores, por estamos mirando siempre el mismo circulo.»* · *«Sí, hacela así»* · *«Sí, dejalo fijo»*
+
+**En la PC manda este orden sobre el reparto de los 5 motores**, que queda para la nube y para cuando Carlos pide un nicho, un país o un
+idioma puntual (ahí manda su pedido).
+
+1. **Meta: 10 productos por caza, y solo cuentan los de operadores nuevos** (página u operador sin ficha en el cerebro). Los productos nuevos de
+   operadores conocidos se entregan aparte y no suman.
+2. **Primero, 30 búsquedas fuera de Impultienda:** keywords nunca usadas (`ganadoras.py dup` = NUEVA), **formato + tema** (`budget
+   spreadsheet`, `couples workbook`), en temas que no sean estudio ni profesiones. **18 de las 30 en inglés** (la proporción de 12 de cada 20),
+   las otras en los demás idiomas.
+3. **Después, Impultienda en 3 países, solo páginas nunca vistas** (ver «Barrido por plataforma»).
+4. **Operadores conocidos: una vez por semana**, en la primera caza de la semana. Ahí van también las keywords de la lista única que cumplieron
+   15 días, porque casi siempre traen páginas ya vistas.
+5. Contar, abrir landings, gate, original o clon, score y guardar, como siempre. **La vara no baja para llegar a 10:** si salen 8, se
+   entregan 8 y se dice. El informe dice siempre cuántos operadores son nuevos.
+
+Sigue siendo **a pedido**: no corre sola. Primera corrida (25-12): 6 operadores nuevos, más 2 de la prueba anterior; sirvieron 4 de las 30 keywords, todas en inglés.
+
+### 🎯 Cómo se eligen las keywords — 5 motores (Carlos, 2026-11-29; en la PC, desde el 25-12, manda el orden fijo de arriba)
 
 **Rinde más buscar alrededor de lo que ya ganó que buscar mucho.** Medido sobre 709 semillas de la
 nube: las keywords al azar dieron «pasa» en el 0,7-1,6 % de los casos; perforar un nicho que ya dio
@@ -145,9 +165,9 @@ los motores 1 a 3 (espejo en los otros mercados, temas vecinos y su vocabulario)
 queda para cuando X no da nada.
 
 **🇺🇸 Inglés primero en la PC (Carlos, 2026-12-23):** *«Y las que esta en ingles quiero que las use mas a partir de
-ahora. Porque es de donde mas quiero buscar productos ganadores»*. **12 de las 20 keywords de cada caza en la PC van en
+ahora. Porque es de donde mas quiero buscar productos ganadores»*. **12 de cada 20 keywords de las cazas en la PC van en
 inglés** (🇺🇸 🇬🇧 🇨🇦 🇦🇺) y las otras 8 en los demás idiomas (aprobado: «Sí, las dos cosas»). El reparto por motores no
-cambia. Las inglesas salen primero de la lista única (`ganadoras.py lista EN`). Si Carlos pide un país o un idioma puntual, manda su pedido. **La nube no cambia:** ya tiene su corrida diaria EN.
+cambia. Con el orden fijo son 18 de 30, todas nuevas; las de la lista única (`ganadoras.py lista EN`) van en la pasada semanal. Si Carlos pide un país o un idioma puntual, manda su pedido. **La nube no cambia:** ya tiene su corrida diaria EN.
 
 **Los moldes que más ganaron hasta hoy:** material de estudio visual de carrera, profesión o examen
 (mapas mentales, fichas, atlas, «ilustrado») · kit de papeles de un momento de vida · planos para
@@ -160,8 +180,8 @@ nodo; se reparten **8 de la lista única** (las que ya trajeron productos y cump
 única») · 2 molde × tema · 2 momentos de vida. Si la lista no llega a 8, se completa con combinaciones nuevas,
 cambiando de grupo de temas cada corrida. Las de la lista pueden caer en un molde que ya ganó: por eso están ahí. **Un espejo que da cero es un hueco** para
 lanzar ahí, no una búsqueda fallida. Una oferta que pasa con un molde fuera de la lista lleva
-**🆕 molde nuevo** y desde ahí alimenta los motores 1 a 3. Es el mismo reparto en la PC y en las 6
-sesiones de la nube.
+**🆕 molde nuevo** y desde ahí alimenta los motores 1 a 3. Es el reparto de las 6
+sesiones de la nube; en la PC manda el orden fijo.
 
 <!-- regla:keywords-y-reconteo -->
 #### 🔁 La lista única: qué keywords se buscan y cuándo vuelven (Carlos, 2026-12-22 y 2026-12-25)
@@ -489,7 +509,7 @@ Buscar literalmente estas palabras en el texto de la página:
 
 | Formato detectado | Veredicto |
 |---|---|
-| `PDF` · `instant PDF download` · `printable` · `print-ready pages` · `worksheets` · `fillable PDF` · `ebook` · `guía` · `plantilla` · `imprimible` | ✅ **MODELABLE** |
+| `PDF` · `instant PDF download` · `printable` · `print-ready pages` · `worksheets` · `fillable PDF` · `ebook` · `guía` · `plantilla` · `imprimible` · `planilla` · `planilha` · `spreadsheet` · `Google Sheets` | ✅ **MODELABLE** |
 | `video lessons` · `video course` · `expert-led video` · `lecciones en video` | ⛔ no es nuestra producción |
 | `members area` · `personal account` · `ask the author` · `community` · `live events` · `login` | ⛔ infraestructura que no tenemos |
 | `paperback` · `hardcover` · `free shipping` · `tracking` · `estimated delivery` | ⛔ producto físico |
@@ -505,6 +525,9 @@ Buscar literalmente estas palabras en el texto de la página:
 **Ojo con dos confusiones habituales:**
 1. **El creativo es video pero el entregable es PDF.** Pasa siempre: los anuncios se filman y el producto se imprime. Mirar el entregable en la landing, no el formato del anuncio. *(Caso: The Ascent Club entrega "Instant PDF download, 300 print-ready pages" con creativos en video.)*
 2. **"Video" como tema adentro del producto.** Un módulo llamado "cómo dar tu sesión por videollamada" dentro de un PDF no lo convierte en curso de video.
+<!-- regla:planilla-es-plantilla -->
+3. **Una planilla es plantilla: ✅ modelable (Carlos, 2026-12-26: «Corregí todo lo que necesitamos para mejorar»; PC y nube).** Una planilla de Excel o Google Sheets, o un «gerador», «sistema» o «automático» que arma un PDF o un informe a partir de lo que carga el comprador, se entrega igual que una plantilla. **Software ⛔ es solo** un programa que se instala, una app de tienda o una web con usuario y contraseña. «Gerador», «sistema», «automático» o «app» en el título del anuncio no alcanzan para descartar: se abre la landing y se busca `planilha` · `planilla` · `spreadsheet` · `Excel` · `Google Sheets` · `template`. *Caso: Reescrevendo seu Caminho 🇧🇷 (26-12), 5 planillas para terapeutas que la nube tiró como «software» y pasaban con 12 a 30 sobrevivientes.*
+<!-- /regla:planilla-es-plantilla -->
 
 ### Chequeo fijo — ¿Escala a varios países? → si es local, DESCARTAR 🌍
 
