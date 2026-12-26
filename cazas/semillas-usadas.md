@@ -175,3 +175,23 @@ sacaron todas las que no habían traído nada (Carlos).
 | 2026-12-26 | EN (sáb) | exploración-molde | eviction letter templates | eviction letter templates (US GB CA AU) | cero activo en los 4 países | — |
 | 2026-12-26 | EN (sáb) | exploración-momento | wild edible plants guide | wild edible plants guide (US GB CA AU) | The Forager's Guide US 5 / 9 [vigilancia] | — |
 | 2026-12-26 | EN (sáb) | exploración-momento | first home buyer checklist | first home buyer checklist (US GB CA AU) | lead magnets de agentes inmobiliarios; Realtor Business Bundle 1 [<4] | — |
+| 2026-12-26 | EU (sáb) | espejo | Nachlass Ordner | Nachlass Ordner (DE AT CH) | Left Tidy CH 10 / 10 [pasa]; Focus Topics DE 2 [<4]; AT cero activo | — |
+| 2026-12-26 | EU (sáb) | espejo | mapas mentais italiano | mapas mentais italiano (PT) | Fluent Maps PT 3 [<4] | — |
+| 2026-12-26 | EU (sáb) | espejo | spaans mindmaps | spaans mindmaps (NL BE) | cero activo (Spaans in Beeld apagado desde 11-nov) | — |
+| 2026-12-26 | EU (sáb) | vecino | atlante veterinaria | atlante veterinaria (IT CH) | Laura Martinez IT 8 (22-dic) [<4]; CH cero activo | — |
+| 2026-12-26 | EU (sáb) | vecino | fiches anatomie vétérinaire | fiches anatomie vétérinaire (FR BE CH) | FemBooks FR 3 [<4]; BE CH cero activo | — |
+| 2026-12-26 | EU (sáb) | vocabulario | sei volumi bonus | sei volumi bonus (IT CH) | SmartNotes Lab CH 54 [vigilancia]; Download Studio IT 9, Studio Facile IT 3 [<4] | — |
+| 2026-12-26 | EU (sáb) | operadores | mappe visive caldaie | mappe visive caldaie (IT CH) | Giuseppe Motta IT 5 (22-dic) [<4]; CH cero activo | — |
+| 2026-12-26 | EU (sáb) | operadores | cartes visuelles neuropsychologie | cartes visuelles neuropsychologie (FR BE CH) | Thomas Bernard FR ≥ 23 · BE 19 / 29 [conocida] | — |
+| 2026-12-26 | EU (sáb) | exploración-molde | Hundetraining Plan | Hundetraining Plan (DE AT CH) | servicios y apps (PfotenPlan 2, Marc Welti CH 7 libro) [<4] | — |
+| 2026-12-26 | EU (sáb) | exploración-molde | Excel Vorlagen Handwerker | Excel Vorlagen Handwerker (DE AT CH) | cero activo (Baustellen-Paket apagado desde 03-dic) | — |
+| 2026-12-26 | EU (sáb) | exploración-momento | Hochzeit Planer Vorlage | Hochzeit Planer Vorlage (DE AT CH) | cero activo | — |
+| 2026-12-26 | EU (sáb) | exploración-momento | fiches bébé premier mois | fiches bébé premier mois (FR BE CH) | ruido (series, copywriters) [<4] | — |
+| 2026-12-26 | EU (sáb) | exploración-huella | cartes mentales | cartes mentales (FR BE CH) | Amonteiro FR 21 (24-dic) [<4]; Camille Dubois FR 16 «Italien» (24-dic) [vigilancia agenda] | — |
+| 2026-12-26 | EU (sáb) | exploración-huella | fiches de révision | fiches de révision (FR BE CH) | Pharmacologie Simplifiée BE 42 (22-dic), The Kit Library CH 10 [vigilancia], Mesa Ligera FR 10 [<4] | — |
+| 2026-12-26 | EU (sáb) | exploración-huella | fiches permis | fiches permis (FR BE CH) | Fenix Library BE 10 (22-dic) [<4]; ruido (lectura erótica, alternancia) | — |
+| 2026-12-26 | EU (sáb) | exploración-huella | pdf à télécharger | pdf à télécharger (FR BE CH) | Nick Chad FR 10 (25-dic) [<4]; Christian Knowledge BE 11 (23-dic) [<4] | — |
+| 2026-12-26 | EU (sáb) | exploración-huella | atlas anatomie | atlas anatomie (FR BE CH) | Little Atlas FR 12 / 17 [pasa]; Thomas Bernard FR 13 [conocida]; Paola Smith FR 8 (24-dic) [<4] | — |
+| 2026-12-26 | EU (sáb) | exploración-huella | classeur | classeur (FR BE CH) | Equilia CH 7+ [conocida]; ruido (novelas, ads de arbitraje) | — |
+| 2026-12-26 | EU (sáb) | exploración-huella | pdf scaricabile | pdf scaricabile (IT CH) | Studio Facile IT 47 (21-dic, 0 con 7+ d) [<4] | — |
+| 2026-12-26 | EU (sáb) | exploración-huella | mindmaps | mindmaps (NL BE) | Frau Anna Müller Mathematik BE 32 / 36 [pasa]; Sprachfluss-Karten, Visueller Therapie-Atlas [conocida] | — |

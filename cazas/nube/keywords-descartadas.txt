@@ -351,6 +351,7 @@ atlante illustrato vendite
 atlante illustrato veterinaria
 atlante illustrato yoga
 atlante podologia
+atlante veterinaria
 atlas anatomia
 atlas anatomia ioga
 atlas anatomie jógy
@@ -1505,6 +1506,7 @@ excel pymes
 excel tanfolyam
 excel template
 excel táblázat
+excel vorlagen handwerker
 excel 関数早見表
 excel-praktijk studiekaarten
 excel-praktijk werkbladen
@@ -1624,10 +1626,12 @@ fichas psicopatología
 fichas visuais psicologia
 fiches
 fiches agriculture
+fiches anatomie vétérinaire
 fiches anglais
 fiches architecture
 fiches barista
 fiches biologie médicale
+fiches bébé premier mois
 fiches chimie
 fiches clients esthétique
 fiches comptabilité
@@ -2339,6 +2343,7 @@ historia clínica psicología
 hno-heilkunde illustrierte anleitung
 hno-heilkunde merkblätter
 hno-heilkunde visueller leitfaden
+hochzeit planer vorlage
 hodowla koni atlas ilustrowany
 hodowla koni podsumowanie wizualne
 hodowla koni schematy wizualne
@@ -2392,6 +2397,7 @@ hundeerziehung lernkarten
 hundeerziehung ratgeber
 hundeerziehung visuelle zusammenfassung
 hundetraining anleitung
+hundetraining plan
 hvac certification study
 hvac cheat sheet
 hvac fault codes
@@ -3177,6 +3183,7 @@ mapas ilustrados bônus
 mapas mentais enem
 mapas mentais espanhol
 mapas mentais fisioterapia
+mapas mentais italiano
 mapas mentais neurologia
 mapas mentais odontologia
 mapas mentais veterinária
@@ -3190,6 +3197,7 @@ mapas visuais bônus
 mapas visuales
 mappe concettuali
 mappe mentali illustrate
+mappe visive caldaie
 mapy myśli
 marketing digital ghid vizual
 marketing digital planșe ilustrate
@@ -4543,6 +4551,7 @@ segeln visuelle zusammenfassung
 segeln visueller leitfaden
 segurança do trabalho concurso
 segurança no trabalho
+sei volumi bonus
 selbstliebe workbook
 selbstwert arbeitsbuch
 self defense
@@ -4611,6 +4620,7 @@ sourdough baking illustrated guide
 sourdough baking visual handbook
 spaans geïllustreerde atlas
 spaans in mindmaps
+spaans mindmaps
 spaans studiekaarten
 spaans visuele samenvatting
 spanisch illustriertes handbuch

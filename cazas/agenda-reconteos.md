@@ -193,3 +193,10 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-29 | pendiente | The Forager's Guide to Wild Foods | 152225927976428 | US | page_ids + US | 5 / 9 vigilancia (12-26) | | EN · 2026-12-26 |
 | 2026-12-29 | pendiente | Salud Didáctica · «7 volumes, 5 bonuses» | 1060368773817749 | US GB CA AU | page_ids + país | 0 / 26 US (tanda 12-23, 12-26) | | EN · 2026-12-26 |
 | 2026-12-29 | pendiente | Digital Guides Store · «80+ Engine Timing Guides» | 1459694730571028 | US | page_ids + US | 0 / 18 (tanda 12-23/24, 12-26) | | EN · 2026-12-26 |
+| 2026-12-29 | pendiente | Frau Anna Müller Mathematik · «Über 50 Mindmaps für den Mathematikunterricht» | 1302886019578019 | BE | page_ids + BE (y NL, DE, AT, CH sin medir) | 32 / 36 pasa (12-26, tarjeta) | | EU · 2026-12-26 |
+| 2026-12-29 | pendiente | Thomas Bernard · 200 Cartes Visuelles de Neuropsychologie | 1257844197417780 | FR BE | search_terms `Neuropsychologie` | FR ≥ 23 / 50 · BE 19 / 29 por entrega (12-26, tarjeta) | | EU · 2026-12-26 |
+| 2026-12-29 | pendiente | Little Atlas · Anatomie appliquée au massage | 1461972350327089 | FR | page_ids + FR (BE CH sin separar activos) | 12 / 17 pasa (12-26, tarjeta) | | EU · 2026-12-26 |
+| 2026-12-29 | pendiente | Left Tidy · Mappe Ausgabe Schweiz | 1222206180986857 | CH | page_ids + CH (DE AT sin medir) | 10 / 10 pasa, piso exacto (12-26, tarjeta) | | EU · 2026-12-26 |
+| 2026-12-29 | pendiente | SmartNotes Lab · Anestesia Kompass™ / Eine Seite pro Krise | 1437847442749851 | CH | page_ids + CH + search_terms `Kompass` | vigilancia: 5 por creación, 2 por entrega de 54 activos (12-26) | | EU · 2026-12-26 |
+| 2026-12-29 | pendiente | The Kit Library · 165 fiches visuelles (24,90 €) | 1440434845817613 | CH | page_ids + CH | 10 por creación (16-dic), 0 por entrega de 13 (12-26) | | EU · 2026-12-26 |
+| 2026-12-29 | pendiente | L'Année d'Éveil Prête | 1436576162862622 | FR | page_ids + FR | vigilancia 5 / 5 (12-26; era 11 / 21) | | EU · 2026-12-26 |
