@@ -137,3 +137,4 @@
 ## [2026-12-25] caza-auto | BR C operadores prueba100 embudo20 → 0 candidatos a bandeja (señales: Alpha Desbravador 9 / 10 cerca, gate D app, re-conteo 12-28; Larissa Lima 4 / 8; zombis Conceito Estoico y Mente Mulher Estoica; molde idiomas en mapas BR en ola 12-23/24)
 ## [2026-12-25] caza-auto | ES A huella prueba100 embudo20 → 1 candidato a bandeja (Luisa podología PDF 10 / 10 CO · 11 MX · 10 ES · 9 CL · 9 PE, probable clon; señales: Cleones Vendas 6 / 6, Bienestar Emocional Kit +200 9 por entrega cerca; gate D El Prediccador Certero)
 ## [2026-12-25] caza-auto | ASIA C operadores prueba100 embudo20 → 0 candidatos a bandeja (10 keywords cero activo; 윤미애 KR 43 gate marca personal; Northpage sin SKU 10+)
+## [2026-12-26] caza-auto | EN C agenda embudo20 → 0 candidatos a bandeja (señales: Ms. Claire PMHNP 9 / 14 y My Estate Kit AU 8 / 16 cerca; Sophia Mitchell, Forager's Guide y Ms. Claire FNP vigilancia; hueco podiatry visual guide; Zentra US bajó a 7)

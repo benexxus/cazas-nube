@@ -186,3 +186,10 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-28 | pendiente | Psicoideas Recursos Digitales · kits | 1497714856754943 | CO | page_ids + CO | 13 / 20 en ~8 kits, ninguna oferta ≥ 10 (12-25) | | ES · 2026-12-25 |
 | 2026-12-28 | pendiente | Bienestar Emocional · «Kit +200 recursos» | 1068310459696756 | CO | page_ids + CO | cerca 9 por entrega / 18 por creación de 31 (12-25) | | ES · 2026-12-25 |
 | 2026-12-28 | pendiente | Mente Académica · «200 Mapas Visuales de Neuropsicología» | 1239880759219492 | CO | page_ids + CO + search_terms «Neuropsicología» | 0 / ≈26, tanda 12-18 a 12-22 (observación) | | ES · 2026-12-25 |
+| 2026-12-29 | pendiente | Ms. Claire · «The PMHNP Blueprint» | 1252551921274691 | US | page_ids + US + search_terms «PMHNP» | 9 / 14 cerca (12-26) | | EN · 2026-12-26 |
+| 2026-12-29 | pendiente | Ms. Claire · «The FNP Blueprint» | 1252551921274691 | US | page_ids + US + search_terms «FNP» | 6 / 8 vigilancia (12-26) | | EN · 2026-12-26 |
+| 2026-12-29 | pendiente | My Estate Kit (fanpage AU) | 1504327432764443 | AU | page_ids + AU | 8 / 16 cerca (12-26) | | EN · 2026-12-26 |
+| 2026-12-29 | pendiente | Sophia Mitchell · Executor week one | 1056247540899360 | US | page_ids + US | 5 / 8 vigilancia (12-26) | | EN · 2026-12-26 |
+| 2026-12-29 | pendiente | The Forager's Guide to Wild Foods | 152225927976428 | US | page_ids + US | 5 / 9 vigilancia (12-26) | | EN · 2026-12-26 |
+| 2026-12-29 | pendiente | Salud Didáctica · «7 volumes, 5 bonuses» | 1060368773817749 | US GB CA AU | page_ids + país | 0 / 26 US (tanda 12-23, 12-26) | | EN · 2026-12-26 |
+| 2026-12-29 | pendiente | Digital Guides Store · «80+ Engine Timing Guides» | 1459694730571028 | US | page_ids + US | 0 / 18 (tanda 12-23/24, 12-26) | | EN · 2026-12-26 |

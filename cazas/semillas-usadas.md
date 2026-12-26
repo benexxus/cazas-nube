@@ -155,3 +155,23 @@ sacaron todas las que no habían traído nada (Carlos).
 | 2026-12-25 | ESTE (vie) | operadores | könnyű office | könnyű office (HU) | Könnyű Office ≥ 37 / 58 [pasa → tarjeta] | Könnyű Office (HU) |
 | 2026-12-25 | ESTE (vie) | operadores | śpiewnik bez barre | śpiewnik bez barre (PL) | Vivian Hartwell [recontar PC: ACTIVE 0 con ads del 12-19] | — |
 | 2026-12-25 | BR (vie) | espejo | inglês em mapas | inglês em mapas (BR) | Biblioteca Mapeada 13 [<4: 3 con 7+ d] | — |
+| 2026-12-26 | EN (sáb) | espejo | office made visual | office made visual (US GB CA AU) | Studio Facile (Medical Billing/Coding Made Visual US 4) [<4] | — |
+| 2026-12-26 | EN (sáb) | espejo | podiatry visual guide | podiatry visual guide (US GB CA AU) | cero activo en los 4 países (Élise Moreau, Dra. Mariana Alves inactivos) [<4] | — |
+| 2026-12-26 | EN (sáb) | espejo | psychopharmacology visual | psychopharmacology visual (US GB CA AU) | Psychology Made Visual [conocida] · Ms. Claire US 6 [cerca 9 / 14] · DigitalKitly 2 [<4] | — |
+| 2026-12-26 | EN (sáb) | vecino | dental visual atlas | dental visual atlas (US GB CA AU) | The knowledge vault 5 · ClinMaps 2 · The Ascent Club [lista negra] [<4] | — |
+| 2026-12-26 | EN (sáb) | vecino | equine anatomy atlas | equine anatomy atlas (US GB CA AU) | Fascialines 3-4 · FemBooks AU 2 [<4] | — |
+| 2026-12-26 | EN (sáb) | vocabulario | 7 volumes 5 bonuses | 7 volumes 5 bonuses (US GB CA AU) | Salud Didáctica US 26 (12-23) · CMDigital 5-9 · Labdigital [conocida] · Creativo Digital [conocida] [<4, < 7 d] | — |
+| 2026-12-26 | EN (sáb) | operadores | impultienda blueprint | impultienda blueprint (US GB CA AU) | Impulso Digital 5 [<4] | — |
+| 2026-12-26 | EN (sáb) | operadores | impultienda visual guide | impultienda visual guide (US GB CA AU) | Digital Guides Store 18 (12-23) · Maestrías Digitales [conocida] · Visual Skin Library [conocida] [<4, < 7 d] | — |
+| 2026-12-26 | EN (sáb) | exploración-huella | debt payoff planner | debt payoff planner (US GB CA AU) | Ultimate Budget Planner [conocida] · LogicExcel 6 [<4] | — |
+| 2026-12-26 | EN (sáb) | exploración-huella | part 107 study guide | part 107 study guide (US GB CA AU) | Checkride Study Guide [físico, visto] · Drone Launch Academy [marca] · GB CA AU cero activo | — |
+| 2026-12-26 | EN (sáb) | exploración-huella | couples budget planner | couples budget planner (US GB CA AU) | Ultimate Budget Planner [conocida] · Pact app [no] [<4] | — |
+| 2026-12-26 | EN (sáb) | exploración-huella | debt snowball spreadsheet | debt snowball spreadsheet (US GB CA AU) | Abby Lawson [gate A] · True Money Saver [gate A] · Ultimate Budget Planner [conocida] | — |
+| 2026-12-26 | EN (sáb) | exploración-huella | executor kit | executor kit (US GB CA AU) | My Estate Kit AU 8 / 16 [cerca] · My Executor Kit [conocida] · Sophia Mitchell 5 / 8 [vigilancia] · The Family Folder [ya visto] | — |
+| 2026-12-26 | EN (sáb) | exploración-huella | toolkit pdf | toolkit pdf (US GB CA AU) | Business Explained [conocida] · Co-Parenting Clarity Guide 4-5 [<4, < 7 d] | — |
+| 2026-12-26 | EN (sáb) | exploración-huella | field guide | field guide (US GB CA AU) | ruido (dramas y novelas); Mining & Petroleum 5-6 [no verificada] | — |
+| 2026-12-26 | EN (sáb) | exploración-huella | bass guitar made visual | bass guitar made visual (US GB CA AU) | musiciangoods.com 11 (libro con paperback) [gate D] | — |
+| 2026-12-26 | EN (sáb) | exploración-molde | landlord forms | landlord forms (US GB CA AU) | ruido: short dramas y novelas, 0 infoproductos | — |
+| 2026-12-26 | EN (sáb) | exploración-molde | eviction letter templates | eviction letter templates (US GB CA AU) | cero activo en los 4 países | — |
+| 2026-12-26 | EN (sáb) | exploración-momento | wild edible plants guide | wild edible plants guide (US GB CA AU) | The Forager's Guide US 5 / 9 [vigilancia] | — |
+| 2026-12-26 | EN (sáb) | exploración-momento | first home buyer checklist | first home buyer checklist (US GB CA AU) | lead magnets de agentes inmobiliarios; Realtor Business Bundle 1 [<4] | — |
