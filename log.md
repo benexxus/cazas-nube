@@ -139,3 +139,4 @@
 ## [2026-12-25] caza-auto | ASIA C operadores prueba100 embudo20 → 0 candidatos a bandeja (10 keywords cero activo; 윤미애 KR 43 gate marca personal; Northpage sin SKU 10+)
 ## [2026-12-26] caza-auto | EN C agenda embudo20 → 0 candidatos a bandeja (señales: Ms. Claire PMHNP 9 / 14 y My Estate Kit AU 8 / 16 cerca; Sophia Mitchell, Forager's Guide y Ms. Claire FNP vigilancia; hueco podiatry visual guide; Zentra US bajó a 7)
 ## [2026-12-26] caza-auto | EU C agenda embudo20 → 4 candidatos a bandeja (Frau Anna Müller Mathematik BE 32 / 36 · Thomas Bernard Neuropsychologie FR ≥ 23 / BE 19 · Little Atlas masaje FR 12 / 17 · Left Tidy CH 10 / 10; señales: SmartNotes Lab CH y L'Année vigilancia, The Kit Library 0 por entrega)
+## [2026-12-26] caza-auto | ESTE A huella embudo20 → 1 candidato a bandeja (Impulso Digital RO 11 / 24 ⚠️ relanzamiento; señales: Clear Guides HU 6 / 43 y 5, Kati néni HU 4 / 10, Lunara CZ 5 / 9 vigilancia)

@@ -200,3 +200,11 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-29 | pendiente | SmartNotes Lab · Anestesia Kompass™ / Eine Seite pro Krise | 1437847442749851 | CH | page_ids + CH + search_terms `Kompass` | vigilancia: 5 por creación, 2 por entrega de 54 activos (12-26) | | EU · 2026-12-26 |
 | 2026-12-29 | pendiente | The Kit Library · 165 fiches visuelles (24,90 €) | 1440434845817613 | CH | page_ids + CH | 10 por creación (16-dic), 0 por entrega de 13 (12-26) | | EU · 2026-12-26 |
 | 2026-12-29 | pendiente | L'Année d'Éveil Prête | 1436576162862622 | FR | page_ids + FR | vigilancia 5 / 5 (12-26; era 11 / 21) | | EU · 2026-12-26 |
+| 2026-12-29 | pendiente | Impulso Digital · Hărțile Asistentului Medical | 1339782509218557 | RO | page_ids + RO (títulos «300 de hărți mentale…», «Toată materia pe hărți») | 11 / 24 (12-26), relanzamiento 8 ads 12-25 | | ESTE · 2026-12-26 |
+| 2026-12-29 | pendiente | Clear Guides · ESP32 lépésről lépésre | 1510383748814586 | HU | page_ids + HU + search_terms `ESP32` | vigilancia 6 / 43 (12-26) | | ESTE · 2026-12-26 |
+| 2026-12-29 | pendiente | Clear Guides · A 2027-es változások térképeken | 1510383748814586 | HU | page_ids + HU + search_terms `2027-es` | vigilancia 5 / 43 (12-26) | | ESTE · 2026-12-26 |
+| 2026-12-29 | pendiente | Kati néni · Tippek szülőknek | 1579793158544837 | HU | page_ids + HU | vigilancia 4 / 10 (12-26) | | ESTE · 2026-12-26 |
+| 2026-12-29 | pendiente | Lunara · Tentokrát si zvol sebe | 1477176142147581 | CZ | page_ids + CZ | vigilancia 5 / 9 (12-26) | | ESTE · 2026-12-26 |
+| 2026-12-28 | pendiente | SuperPack Ready · erkölcstan / angol | 1334171523109137 | HU | page_ids + HU | lote de 11 ads del 12-20, 0 con 7+ d (12-26) | | ESTE · 2026-12-26 |
+| 2026-12-29 | pendiente | Fenix Library · lote 12-24/25 | 1455853117614278 | HU RO | page_ids + HU y RO | 0 con 7+ d de 50 / 41 visibles (12-26) | | ESTE · 2026-12-26 |
+| 2026-12-29 | pendiente | Edu Digital · SKUs en español | 100629922105479 | HU | page_ids + HU | 4 / 4 (12-26) | | ESTE · 2026-12-26 |

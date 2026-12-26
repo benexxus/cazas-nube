@@ -1135,6 +1135,7 @@ design sobrancelha
 design web rezumat vizual
 design web scheme vizuale
 desk reference
+deviz renovare
 devocional digital
 devocional para mujeres
 devocional para mulheres
@@ -1507,6 +1508,8 @@ excel tanfolyam
 excel template
 excel táblázat
 excel vorlagen handwerker
+excel w obrazkach
+excel în imagini
 excel 関数早見表
 excel-praktijk studiekaarten
 excel-praktijk werkbladen
@@ -1539,6 +1542,7 @@ farmakologia notatki
 farmakologia plansze edukacyjne
 farmakologia przewodnik wizualny
 farmakologie poznámky
+farmakologie v obrázcích
 fat 1급
 fehlercodes heizung
 fehlercodes waschmaschine
@@ -1674,6 +1678,7 @@ fizjologia poradnik w obrazach
 fizjoterapia fiszki do nauki
 fizjoterapia ilustrowany poradnik
 fizjoterapia poradnik w obrazach
+fizjoterapia w obrazkach
 fizyka szkolna podsumowanie wizualne
 fizyka szkolna przewodnik wizualny
 fizyka szkolna schematy wizualne
@@ -2685,6 +2690,7 @@ język włoski ilustrowany poradnik
 język włoski schematy ilustrowane
 k vytištění
 kalistenika pro začátečníky
+kalkulace rekonstrukce
 kaltakquise leitfaden
 kampfsport arbeitsblätter
 kampfsport illustriertes handbuch
@@ -2871,6 +2877,7 @@ labormedizin merkblätter
 labormedizin merkkarten
 lakiernictwo samochodowe plansze edukacyjne
 lakiernictwo samochodowe przewodnik wizualny
+lakásvásárlás ellenőrzőlista
 landkarten physiotherapie
 landlord forms
 landlord inspection checklist
@@ -4075,6 +4082,7 @@ protecția muncii manual ilustrat
 prova teórica cnh
 prueba paes
 první byt
+první byt checklist
 první pomoc příručka
 przedsiębiorczość fiszki do nauki
 przedsiębiorczość plansze edukacyjne
@@ -5440,6 +5448,7 @@ zł zamiast
 állatorvoslás oktatótáblák
 állatorvoslás áttekintő táblázatok
 ápolás jegyzet
+ápolás képekben
 ápolástan illusztrált kézikönyv
 ápolástan oktatótáblák
 ápolástan vizuális összefoglaló

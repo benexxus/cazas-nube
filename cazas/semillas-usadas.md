@@ -195,3 +195,23 @@ sacaron todas las que no habían traído nada (Carlos).
 | 2026-12-26 | EU (sáb) | exploración-huella | classeur | classeur (FR BE CH) | Equilia CH 7+ [conocida]; ruido (novelas, ads de arbitraje) | — |
 | 2026-12-26 | EU (sáb) | exploración-huella | pdf scaricabile | pdf scaricabile (IT CH) | Studio Facile IT 47 (21-dic, 0 con 7+ d) [<4] | — |
 | 2026-12-26 | EU (sáb) | exploración-huella | mindmaps | mindmaps (NL BE) | Frau Anna Müller Mathematik BE 32 / 36 [pasa]; Sprachfluss-Karten, Visueller Therapie-Atlas [conocida] | — |
+| 2026-12-26 | ESTE (sáb) | espejo | excel în imagini | excel în imagini (RO) | Studio Facile RO 1 [<4]; Excel 2 ads | — |
+| 2026-12-26 | ESTE (sáb) | espejo | excel w obrazkach | excel w obrazkach (PL) | cero activo (ALL: Mindora, Learny, Studio Facile 1232011766670582) [<4] | — |
+| 2026-12-26 | ESTE (sáb) | espejo | farmakologie v obrázcích | farmakologie v obrázcích (CZ) | cero activo (ALL: Nuvora Edu, Digital ebook worldwide) [no verificada] | — |
+| 2026-12-26 | ESTE (sáb) | vecino | fizjoterapia w obrazkach | fizjoterapia w obrazkach (PL) | Studio Facile 1 ad (12-23) [<4] | — |
+| 2026-12-26 | ESTE (sáb) | vecino | ápolás képekben | ápolás képekben (HU) | cero activo (ALL: Rowan House Press, Expert Guides) [no verificada] | — |
+| 2026-12-26 | ESTE (sáb) | vocabulario | w obrazkach | w obrazkach (PL) | Studio Facile (1514140218449201) 12 [conocida]; Recursos descargables 4 [<4]; Online Packages [conocida]; ruido de supermercados | — |
+| 2026-12-26 | ESTE (sáb) | operadores | mapylekcji | mapylekcji (PL) | Marta Kamińska 50 visibles [conocida] | — |
+| 2026-12-26 | ESTE (sáb) | operadores | czytamirysuje | czytamirysuje (PL) | Marta Kamińska 50 visibles [conocida] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-huella | caiet de exerciții | caiet de exerciții (RO) | Fenix Library 41 [recontar]; Skills Illustrated [conocida]; Pixpixels Edu [conocida] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-huella | ghid ilustrat | ghid ilustrat (RO) | Linkia 2 [conocida]; Studio Facile [conocida]; Pagina de Nursing 6 [<4] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-huella | ghid pdf | ghid pdf (RO) | Fenix Library 34 [recontar]; Digital As 12 [<4]; Clear Guides [vigilancia]; Northpage [conocida] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-huella | hărți mentale | hărți mentale (RO) | Impulso Digital 11 / 24 [pasa]; Digital Corner 18 [<4]; Daily Learn 2 [<4] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-huella | descărcare imediată | descărcare imediată (RO) | Download Studio 10 [conocida]; WITS Market 6 [<4]; Online Packages [conocida] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-huella | natychmiastowy dostęp | natychmiastowy dostęp (PL) | ProKit Digital 13 [conocida]; Emocjonalna Równowaga 22 [conocida] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-huella | pdf útmutató | pdf útmutató (HU) | Fenix Library 30 [recontar]; Clear Guides [vigilancia]; Visual Guides [conocida]; Northpage [conocida] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-huella | feladatlapok | feladatlapok (HU) | Trade Pro Kit 7 [conocida]; Kati néni 4 / 10 [vigilancia]; SuperPack Ready 11 (lote 12-20) [<4]; Gyakorlati Útmutatók (excluido) | — |
+| 2026-12-26 | ESTE (sáb) | exploración-molde | deviz renovare | deviz renovare (RO) | solo servicios (Busy Beaver, Revacon) [no verificada] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-molde | kalkulace rekonstrukce | kalkulace rekonstrukce (CZ) | solo servicios y productos físicos [no verificada] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-momento | první byt checklist | první byt checklist (CZ) | Vozum.cz (checklist de auto) [no verificada] | — |
+| 2026-12-26 | ESTE (sáb) | exploración-momento | lakásvásárlás ellenőrzőlista | lakásvásárlás ellenőrzőlista (HU) | cero activo (ALL: Lakásirányító lead magnet) [no verificada] | — |
