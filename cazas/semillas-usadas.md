@@ -255,3 +255,23 @@ sacaron todas las que no habían traído nada (Carlos).
 | 2026-12-26 | ES (sáb) | exploración-molde | códigos de error lavadoras | códigos de error lavadoras (CO MX ES CL PE) | Técnico Pro Lavadoras 5 [<4: 12-24] | — |
 | 2026-12-26 | ES (sáb) | exploración-momento | kit independizarse | kit independizarse (CO MX ES CL PE) | cero activo CO ES CL (ALL ES 7 sin confirmar) [no verificada] | — |
 | 2026-12-26 | ES (sáb) | exploración-momento | kit baby shower | kit baby shower (CO MX ES CL PE) | — (Baby Shower PRO 1, Evelyn Reed 3) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | espejo | ヨガ 解剖学 図解 | ヨガ 解剖学 図解 (JP) | ヨガ解剖学ノート 1 [<4] | — |
+| 2026-12-26 | ASIA (sáb) | espejo | 瑜珈 解剖 圖解 | 瑜珈 解剖 圖解 (TW) | cero activo (ALL 0) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | espejo | ベース 指板 図解 | ベース 指板 図解 (JP) | Música Sin Vueltas 3 [<4] | — |
+| 2026-12-26 | ASIA (sáb) | vecino | 箱庭療法 ワークシート | 箱庭療法 ワークシート (JP) | cero activo (ALL 0) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | vecino | 言語聴覚士 教材 | 言語聴覚士 教材 (JP) | NeuroBridge 7 (12-24) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | vocabulario | ドリル大全 | ドリル大全 (JP) | Northpage 1 [conocida] | — |
+| 2026-12-26 | ASIA (sáb) | operadores | impultienda 圖鑑 | impultienda 圖鑑 (TW) | Abnormal Psychology One-Pagers ≥ 19 / 50 [pasa] · Ecom-Digiital 4 [<4] · Taller Creativo Digital 3 [<4] | — |
+| 2026-12-26 | ASIA (sáb) | operadores | impultienda 비주얼 | impultienda 비주얼 (KR) | 임플란트 비주얼 카드 28 / 34 [pasa] · 비주얼 심리치료 아틀라스 [conocida] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-huella | impultienda 大全 | impultienda 大全 (JP) | Northpage [conocida] · レザークラフト型紙大全 3 / 15 [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-huella | impultienda 아틀라스 | impultienda 아틀라스 (KR) | 비주얼 심리치료 아틀라스 [conocida] · Bookbay Digital 25 [conocida] · Kit Digital 4 [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-huella | impultienda 心智圖 | impultienda 心智圖 (TW) | Abnormal Psychology One-Pagers [pasa] · Coach Valentina Ruiz 20 (< 7 d) [<4] · 英文不繞路 [conocida] · Miss. Patricia Brune 9 (< 7 d) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-momento | 引っ越し 手続き チェックリスト | 引っ越し 手続き チェックリスト (JP) | — (1 ad inmobiliaria) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-momento | 退職 手続き ガイド | 退職 手続き ガイド (JP) | — (1 ad) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-momento | 入院 準備 ノート | 入院 準備 ノート (JP) | — (46 mini-dramas) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-momento | 相続 手続き チェックリスト | 相続 手続き チェックリスト (JP) | cero activo (ALL 0) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-molde | 編み図 テンプレート | 編み図 テンプレート (JP) 🟣 | cero activo (ALL 0) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-molde | 鉤針 編織圖 | 鉤針 編織圖 (TW) 🟣 | 韓系編織 Banul Story 17 [gate: A] · 毛線球牧場 12 [no verificada] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-molde | 레크리에이션 어르신 활동지 | 레크리에이션 어르신 활동지 (KR) 🟣 | cero activo (ALL 0) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-molde | 療育 教材 プリント | 療育 教材 プリント (JP) 🟣 | — (2 ads) [<4] | — |
+| 2026-12-26 | ASIA (sáb) | exploración-molde | 퇴사 체크리스트 | 퇴사 체크리스트 (KR) | — (1 ad) [<4] | — |

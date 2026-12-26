@@ -214,3 +214,6 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-29 | pendiente | Mentalimon · TCC +250 Herramientas Clínicas | 937628419441570 | PE | page_ids + PE | 8 / 25 (12-26) | | ES · 2026-12-26 |
 | 2026-12-29 | pendiente | Técnico Pro Lavadoras · +140 Fichas de Fallas de Lavadoras | 1510007592188201 | CO MX CL | page_ids + país | 0 / 5 por país, tanda 12-24 (12-26) | | ES · 2026-12-26 |
 | 2026-12-29 | pendiente | Aprendo Facil · Conoce nuestro pack | 579021191969932 | ES CL PE CO | page_ids + país | 0 / ~30, tanda 12-25 (12-26) | | ES · 2026-12-26 |
+| 2026-12-29 | pendiente | Coach Valentina Ruiz · 國中三年歷史 100 張心智圖 / EMT 彩色救護圖解 | 1165478763310188 | TW | page_ids + TW | 0 / 20, tanda 12-21…12-25 (12-26) | | ASIA · 2026-12-26 |
+| 2026-12-29 | pendiente | NeuroBridge｜療育教材 · 活動100以上 4,380円 | 1559570857231474 | JP | page_ids + JP | 0 / 7, tanda 12-24 (12-26) | | ASIA · 2026-12-26 |
+| 2026-12-29 | pendiente | Miss. Patricia Brune · 100 張歷史心智圖 | 1384944414708276 | TW | page_ids + TW | 0 / 9, tanda 12-23 (12-26) | | ASIA · 2026-12-26 |
