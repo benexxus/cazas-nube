@@ -208,3 +208,6 @@ Lista única de lo que tiene fecha de re-conteo. La rutina **RECONTEOS** (nube, 
 | 2026-12-28 | pendiente | SuperPack Ready · erkölcstan / angol | 1334171523109137 | HU | page_ids + HU | lote de 11 ads del 12-20, 0 con 7+ d (12-26) | | ESTE · 2026-12-26 |
 | 2026-12-29 | pendiente | Fenix Library · lote 12-24/25 | 1455853117614278 | HU RO | page_ids + HU y RO | 0 con 7+ d de 50 / 41 visibles (12-26) | | ESTE · 2026-12-26 |
 | 2026-12-29 | pendiente | Edu Digital · SKUs en español | 100629922105479 | HU | page_ids + HU | 4 / 4 (12-26) | | ESTE · 2026-12-26 |
+| 2026-12-29 | pendiente | Nathalia Educa · «(4.9) ⭐» (oferta sin abrir) | 1639716292551155 | BR | page_ids + BR | 9 / 9 por creación, 0 por entrega (12-26) | | BR · 2026-12-26 |
+| 2026-12-29 | pendiente | Turminha da Bíblia · 600 desenhos / biblioteca cristã | 1522484204281087 | BR | page_ids + BR | 0 / 27, tanda del 12-22 al 12-26 (12-26) | | BR · 2026-12-26 |
+| 2026-12-29 | pendiente | Mapinhavisual · R$ 7,90 acesso vitalício | 290223020843119 | BR | page_ids + BR | 0 / 13, tanda del 12-22 al 12-26 (12-26) | | BR · 2026-12-26 |

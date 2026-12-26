@@ -595,6 +595,7 @@ badania laboratoryjne podsumowanie wizualne
 badania laboratoryjne schematy wizualne
 baixe agora
 baixo escala visual
+baixo mapa braço
 banco de preguntas
 banco de questões
 banho tosa
@@ -1073,6 +1074,7 @@ cybersicherheit schautafeln
 cybersicherheit visuelle zusammenfassung
 cyclist exercises
 códigos de erro ar condicionado
+códigos de erro inversor
 códigos de erro lavadora
 códigos erro caldeira
 códigos erro lavadora
@@ -1627,6 +1629,8 @@ fichas listas
 fichas para imprimir
 fichas pediatría
 fichas psicopatología
+fichas veterinária
+fichas visuais enfermagem
 fichas visuais psicologia
 fiches
 fiches agriculture
@@ -3025,6 +3029,7 @@ macskatartás illusztrált kézikönyv
 macskatartás oktatótáblák
 macskatartás vizuális összefoglaló
 magistério concurso
+mais de 300 mapas
 makeup techniques illustrated handbook
 makeup techniques visual flashcards
 makeup techniques visual workbook
@@ -3349,6 +3354,7 @@ modelo pronto
 modelos contrato aluguel
 modelos de carta aluguel
 modelos de carta cobrança
+modelos de carta rescisão
 modelos de contrato prontos
 modelos de contratos
 modelos de currículo
@@ -3870,6 +3876,7 @@ planilha pronta
 planner nuntă printabil
 planner printabil
 plano 12 semanas corrida
+plano de 12 semanas emagrecimento
 planos ahumador
 planos asador pdf
 planos camper
@@ -3885,6 +3892,7 @@ planowanie projektów atlas ilustrowany
 planowanie projektów przewodnik wizualny
 plans de meubles
 plans menuiserie pdf
+planta casa container
 plantas de interior
 plantas medicinais apostila
 plantas medicinales guía
@@ -4371,6 +4379,7 @@ resumo visual treinamento físico
 resumo visual urgências médicas
 resumo visual vendas
 resumo visual violão
+resumos ilustrados odontologia
 resumos jurisprudência
 resumos técnico enfermagem
 resurse umane ghid vizual
@@ -4549,6 +4558,7 @@ script vânzări
 scripts atendimento clínica
 scripts de vendas
 scripts de vente
+scripts prontos cobrança
 scripts prontos vendas
 scripturi de vânzări
 securitate cibernetică scheme vizuale

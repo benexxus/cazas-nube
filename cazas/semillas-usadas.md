@@ -215,3 +215,23 @@ sacaron todas las que no habían traído nada (Carlos).
 | 2026-12-26 | ESTE (sáb) | exploración-molde | kalkulace rekonstrukce | kalkulace rekonstrukce (CZ) | solo servicios y productos físicos [no verificada] | — |
 | 2026-12-26 | ESTE (sáb) | exploración-momento | první byt checklist | první byt checklist (CZ) | Vozum.cz (checklist de auto) [no verificada] | — |
 | 2026-12-26 | ESTE (sáb) | exploración-momento | lakásvásárlás ellenőrzőlista | lakásvásárlás ellenőrzőlista (HU) | cero activo (ALL: Lakásirányító lead magnet) [no verificada] | — |
+| 2026-12-26 | BR (sáb) | exploración-huella | precificação marcenaria | precificação marcenaria (BR) | Marcos Vinicius 7 [conocida] | — |
+| 2026-12-26 | BR (sáb) | exploración-huella | resumos prontos | resumos prontos (BR) | Biblioteca dos Professores 32 [recontar PC] | — |
+| 2026-12-26 | BR (sáb) | exploración-huella | mapas mentais anatomia | mapas mentais anatomia (BR) | Nathalia Educa 9 [cerca] | — |
+| 2026-12-26 | BR (sáb) | exploración-huella | mapas mentais farmácia | mapas mentais farmácia (BR) | Farmácia Mapeada 9 [gate: A] | — |
+| 2026-12-26 | BR (sáb) | exploración-huella | atlas anatomia yoga | atlas anatomia yoga (BR) | KINEA 13 [conocida] | — |
+| 2026-12-26 | BR (sáb) | exploración-huella | caderno terapia ocupacional | caderno terapia ocupacional (BR) | Notion Estudos 10 [conocida] · Vetor Concur 5 [recontar PC] | — |
+| 2026-12-26 | BR (sáb) | exploración-huella | dinâmicas de grupo | dinâmicas de grupo (BR) | Movimenta Treinos 13 [no verificada: idosos] · Turminha da Bíblia 4 [<4] | — |
+| 2026-12-26 | BR (sáb) | exploración-huella | kit luto | kit luto (BR) | Reescrevendo seu Caminho 9 [pasa] · Jose Roberto 11 [no verificada: zombi] | alta nodo `terapias-holisticas/baralhos-constelacao` |
+| 2026-12-26 | BR (sáb) | exploración-molde | códigos de erro inversor | códigos de erro inversor (BR) | — (Eletrônica de Bancada 4) | — |
+| 2026-12-26 | BR (sáb) | exploración-molde | scripts prontos cobrança | scripts prontos cobrança (BR) | — (ImoTools 2) | — |
+| 2026-12-26 | BR (sáb) | exploración-momento | modelos de carta rescisão | modelos de carta rescisão (BR) | cero activo (ALL: Tempo de Advogada) | — |
+| 2026-12-26 | BR (sáb) | exploración-molde | plano de 12 semanas emagrecimento | plano de 12 semanas emagrecimento (BR) | clínicas de emagrecimento [no verificada] | — |
+| 2026-12-26 | BR (sáb) | espejo | baixo mapa braço | baixo mapa braço (BR) | series dubladas [no verificada] | — |
+| 2026-12-26 | BR (sáb) | espejo | planta casa container | planta casa container (BR) | — (ArteAqui 4) | — |
+| 2026-12-26 | BR (sáb) | espejo | fichas visuais enfermagem | fichas visuais enfermagem (BR) | Pro AI APPFARMA 11 [gate: app] | — |
+| 2026-12-26 | BR (sáb) | vecino | resumos ilustrados odontologia | resumos ilustrados odontologia (BR) | cero activo (ALL est. 87) | — |
+| 2026-12-26 | BR (sáb) | vecino | fichas veterinária | fichas veterinária (BR) | — (Atlas Medicina 6 [<4]) | — |
+| 2026-12-26 | BR (sáb) | vocabulario | mais de 300 mapas | mais de 300 mapas (BR) | concursos, ≤ 6 ads por página [no verificada] | — |
+| 2026-12-26 | BR (sáb) | operadores | caderno do acadêmico | caderno do acadêmico (BR) | Biblioteca dos Professores 46 [recontar PC] | — |
+| 2026-12-26 | BR (sáb) | operadores | fichas tcc | fichas tcc (BR) | Biblioteca dos Professores 32 [recontar PC] · NeuroKit Clínico 8 [conocida] | — |
